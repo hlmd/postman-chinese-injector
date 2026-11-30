@@ -6,6 +6,7 @@
     "action_btn": "告诉我怎么做"
   },
   "history_sidebar_menu": {
+    "options_button_label": "查看更多操作",
     "clear_all": {
       "text": "全部清除",
       "disabled_text": {
@@ -115,7 +116,11 @@
       },
       "monitor_existing": {
         "tab_label": "监控现有集合",
-        "intro_text": "选择您想要监控的集合"
+        "intro_text": "选择您想要监控的集合",
+        "disabled_card_tooltip": {
+          "no_permission": "你没有为此集合创建监控的权限。",
+          "unsupported_type": "此类型的集合不支持监控。"
+        }
       },
       "footer_help_text": {
         "question": "什么是监控？",

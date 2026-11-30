@@ -696,6 +696,50 @@
     "cloud_only_title": "此執行不支援“測試 vs VU”網格",
     "cloud_only_description": "斷言網格資料僅針對在 Postman Cloud 上的執行進行儲存。執行摘要、指標和失敗趨勢仍可檢視。"
   },
+  "run_place": {
+    "cloud_button": {
+      "run": "在雲端執行",
+      "run_static_ip": "在雲端執行（靜態 IP）",
+      "upgrade": "升級以使用雲端執行"
+    },
+    "local_button": {
+      "run": "本地執行"
+    },
+    "not_entitled_notice": "Postman Cloud 在 Postman 的基礎設施上執行效能測試，因此你可以生成更大的負載，且不會佔用你的計算機資源。升級套餐即可在雲端執行。",
+    "desktop_required": {
+      "description": "在應用中執行需要使用桌面應用。",
+      "download_button": "下載桌面應用"
+    },
+    "convert_notice": {
+      "title": "資料檔案僅支援本地執行",
+      "description": "資料檔案無法在雲端執行。將此資料檔案轉換為資料集即可在雲端執行。",
+      "cta": "轉換為資料集",
+      "tooltip": "資料檔案無法在雲端執行。將其轉換為資料集即可在雲端執行。",
+      "success_toast": "已轉換為資料集「{dataset}」。",
+      "error_toast": "無法將資料檔案轉換為資料集。"
+    },
+    "datafile_local_only": "僅本地",
+    "small_load": {
+      "title": "小負載更適合本地執行",
+      "description": "雲端測試至少需要 {count} 個虛擬{count, plural, one {使用者} other {使用者}}。請在本地執行此測試，或增加虛擬使用者數以在雲端執行。",
+      "run_button": "本地執行"
+    },
+    "egress_local_hint": "出口路由僅適用於雲端執行。",
+    "ci_cd": {
+      "toggle_button": "新增到 CI/CD",
+      "panel_aria_label": "新增到 CI/CD",
+      "install": {
+        "heading": "安裝 Postman CLI",
+        "description": "在執行該命令的機器上<Link><Text>安裝 Postman CLI</Text></Link>。",
+        "copy_tooltip": "複製安裝命令"
+      },
+      "run": {
+        "heading": "執行命令",
+        "docs_link": "在 CI/CD 流水線中執行效能測試",
+        "copy_tooltip": "複製執行命令"
+      }
+    }
+  },
   "run_report": {
     "actions_menu_button_label": "檢視更多操作"
   }

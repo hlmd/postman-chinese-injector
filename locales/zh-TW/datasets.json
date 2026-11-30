@@ -141,7 +141,36 @@
       "url_placeholder": "https://example.com/data.csv",
       "choose_file": "選擇檔案",
       "change_file": "更改",
-      "remote_file": "遠端檔案"
+      "remote_file": "遠端檔案",
+      "connection_properties_label": "連線屬性"
+    },
+    "tls": {
+      "description": "選擇與資料庫連線的加密方式。未設定的項將使用驅動預設值。",
+      "not_set": "未設定",
+      "postgres": {
+        "sslmode": "SSL 模式",
+        "sslmode_help": "prefer 會嘗試 SSL，失敗時回退為未加密連線；require 始終加密；verify-ca 和 verify-full 還會校驗伺服器證書。"
+      },
+      "mysql": {
+        "tls": "TLS",
+        "tls_help": "preferred 在伺服器支援時加密；true 要求 TLS 並校驗伺服器證書；skip-verify 要求 TLS 但不校驗證書。"
+      },
+      "sqlserver": {
+        "enable": "配置 SSL/TLS",
+        "encrypt": "加密",
+        "trust_server_certificate": "信任伺服器證書",
+        "host_name_in_certificate": "證書中的主機名",
+        "host_name_in_certificate_placeholder": "db.example.com",
+        "tls_min": "最低 TLS 版本",
+        "tunnel_host_name_hint": "通過 SSH 隧道連線時，請將「證書中的主機名」設為伺服器證書上的名稱，否則證書校驗會失敗。"
+      },
+      "other_properties": "其他連線屬性",
+      "other_properties_note": "在資料集檔案中設定。",
+      "validation": {
+        "postgres_verify_full_over_ssh": "SSL 模式 verify-full 無法通過 SSH 隧道使用，因為證書主機名校驗會與隧道的本地地址不匹配。請改用 require 或 verify-ca。",
+        "mysql_verify_over_ssh": "TLS true 無法通過 SSH 隧道使用，因為證書主機名校驗會與隧道的本地地址不匹配。請改用 skip-verify 或 preferred。",
+        "host_name_invalid": "證書中的主機名必須是主機名，例如 db.example.com。"
+      }
     }
   },
   "secret_field": {
@@ -191,7 +220,16 @@
     "connection_refused": "無法連線到資料庫主機。請檢查主機和埠，並確認主機可訪問。",
     "postman_cloud_file_requires_cloud_workspace": "Postman Cloud File 資料來源僅在雲端工作區中可用。",
     "sync_local_load_failed": "已儲存到雲端，但本地引擎無法載入：{reason}",
-    "invalid_dataset_yaml": "此資料集的 YAML 檔案無效（第 {line} 行），Postman 無法對其進行更改。請在 YAML 編輯器中修復該檔案後重試。"
+    "invalid_dataset_yaml": "此資料集的 YAML 檔案無效（第 {line} 行），Postman 無法對其進行更改。請在 YAML 編輯器中修復該檔案後重試。",
+    "conn_requires_ssl": "資料庫伺服器要求加密連線。請在連線設定中將 SSL 模式設為 require（或 verify-ca/verify-full）。",
+    "conn_auth_failed": "資料庫拒絕了憑據。請檢查使用者名稱、密碼和資料庫名稱。",
+    "server_refused_tls": "資料庫伺服器不接受加密連線。請在連線設定中將 SSL 模式設為 prefer 或 disable。",
+    "tls_certificate_untrusted": "此計算機不信任資料庫伺服器的證書，或證書與主機名不匹配。請使用 SSL 模式 require 進行加密而不校驗證書，或使用與證書匹配的主機名。",
+    "mysql_requires_tls": "資料庫伺服器要求加密連線。請在連線設定中將 TLS 設為 preferred、true 或 skip-verify。",
+    "mysql_server_refused_tls": "資料庫伺服器不接受加密連線。請在連線設定中將 TLS 設為 preferred 或 false。",
+    "mysql_tls_certificate_untrusted": "此計算機不信任資料庫伺服器的證書，或證書與主機名不匹配。請使用 TLS skip-verify 進行加密而不校驗證書，或使用與證書匹配的主機名。",
+    "sqlserver_tls_certificate_untrusted": "此計算機不信任資料庫伺服器的證書，或證書與主機名不匹配。請在 SSL/TLS 下開啟「信任伺服器證書」，或將「證書中的主機名」設為證書上的名稱。",
+    "sqlserver_tls_handshake_closed": "資料庫伺服器關閉了加密連線，可能不支援所選的「加密」或「最低 TLS 版本」設定。請嘗試將加密設為 true，或將最低 TLS 版本設為 1.2。"
   },
   "workbench_header": {
     "button": {

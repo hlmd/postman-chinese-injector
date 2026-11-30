@@ -5,7 +5,11 @@
     "request_name_fallback": "请求",
     "allowlist_menu_aria_label": "批准并始终允许选项",
     "allowlist_option_tooltip": "在此对话中跳过匹配请求的审批",
-    "show_raw_arguments": "显示原始参数"
+    "show_raw_arguments": "显示原始参数",
+    "browser_target_resolved": "{ref} 是页面上的 {element}",
+    "browser_target_unresolved": "在页面上找不到 {ref}，因此不会执行此操作",
+    "browser_target_not_ref": "{ref} 不是最新快照中的引用，因此不会执行此操作",
+    "browser_evaluate_filename": "将结果保存到 {filename}"
   },
   "rules": {
     "always_allow_domain": "始终允许 {value}"

@@ -461,6 +461,70 @@
         "apiKeyRequired": "請輸入您的 New Relic API 金鑰",
         "regionLabel": "區域",
         "regionHelper": "用於確定要使用的 New Relic 區域"
+      },
+      "statuspage": {
+        "apiKeyLabel": "Statuspage API 金鑰",
+        "apiKeyPlaceholder": "貼上你的 Statuspage API 金鑰",
+        "apiKeyHelper": "輸入在 Statuspage 中生成的 API 金鑰，或",
+        "apiKeyAgainHelper": "重新輸入 Statuspage API 金鑰以修改此整合，或",
+        "apiKeyHelperLink": "在此生成",
+        "verifySubmit": "驗證並繼續",
+        "verifyRefused": "Statuspage 未接受此金鑰。請檢查後重試。",
+        "verifyRateLimited": "Statuspage 目前正在限制請求。請稍候再試。",
+        "verifyFailed": "無法通過 Statuspage 驗證此金鑰。請重試。",
+        "nextStepHint": "接下來，你將選擇一個狀態頁以及要在其上更新的內容。",
+        "verifiedKey": "API 金鑰 {maskedKey}",
+        "verified": "已驗證",
+        "changeKey": "更改",
+        "changeKeyLabel": "更改 Statuspage API 金鑰",
+        "pageLabel": "狀態頁",
+        "pageHelper": "監控更新的傳送目標",
+        "pagePlaceholder": "輸入以篩選頁面",
+        "pageEmpty": "未找到頁面",
+        "actionsLabel": "Statuspage 操作",
+        "updateComponentLabel": "更新元件狀態",
+        "updateComponentHelper": "每次監控執行後，元件狀態會根據該次執行的測試是否通過而變化。",
+        "componentsLink": "瞭解有關元件的更多資訊",
+        "componentLabel": "元件",
+        "componentNeedsPage": "選擇一個狀態頁以載入其元件",
+        "componentPlaceholder": "輸入以篩選元件",
+        "componentEmpty": "未找到元件",
+        "componentsError": "無法載入元件。",
+        "successStatusLabel": "測試通過時的狀態",
+        "failureStatusLabel": "測試失敗時的狀態",
+        "statusPlaceholder": "選擇狀態",
+        "createIncidentLabel": "監控執行失敗時建立事件",
+        "createIncidentHelper": "監控執行中的測試失敗時，會在 Statuspage 上建立一個事件。",
+        "incidentsLink": "瞭解有關事件的更多資訊",
+        "incidentNameLabel": "事件名稱",
+        "incidentNamePlaceholder": "例如：API 請求超時",
+        "incidentNameRequired": "請輸入事件名稱",
+        "incidentStatusLabel": "事件狀態",
+        "incidentImpactLabel": "事件影響",
+        "impactPlaceholder": "選擇影響程度",
+        "actionRequired": "請至少選擇一項操作",
+        "options": {
+          "componentStatus": {
+            "operational": "正常執行",
+            "under_maintenance": "維護中",
+            "degraded_performance": "效能下降",
+            "partial_outage": "部分中斷",
+            "major_outage": "嚴重中斷"
+          },
+          "incidentStatus": {
+            "investigating": "調查中",
+            "identified": "已確認",
+            "monitoring": "觀察中",
+            "resolved": "已解決"
+          },
+          "impact": {
+            "none": "無",
+            "minor": "輕微",
+            "major": "重大",
+            "critical": "嚴重",
+            "maintenance": "維護"
+          }
+        }
       }
     }
   },

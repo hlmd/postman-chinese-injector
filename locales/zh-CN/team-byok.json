@@ -1,0 +1,20 @@
+{
+  "tab_label": "BYOK",
+  "enable_heading": "自带密钥（BYOK）",
+  "heading": "配置团队密钥",
+  "description": "在此连接的提供商密钥将供整个团队使用，且不会消耗 Postman AI 额度。凭据静态加密存储，保存后不会再返回给客户端。用量由所连接的提供商直接计费。",
+  "enable": "启用",
+  "disable": "停用",
+  "loading": "正在加载团队提供商设置",
+  "require_description": "启用后，如果没有可用的团队提供商密钥，AI 功能将无法回退到 Postman AI 或个人密钥。",
+  "no_keys_warning": "尚未配置提供商密钥，请连接一个提供商密钥以恢复团队对 AI 功能的访问。",
+  "load_error": "无法加载团队提供商设置。",
+  "save_error": "无法更新团队提供商要求。请重试。",
+  "retry": "重试",
+  "delete_description": "移除 {provider} 密钥会影响团队中的所有人。如果要求使用团队提供商密钥，则在连接替代密钥之前，依赖此提供商的 AI 功能将不可用。",
+  "no_providers_warning": "当前无法通过 BYOK 设置配置任何提供商。请联系支持团队获取帮助。",
+  "confirm_enable_heading": "在团队级别启用 BYOK？",
+  "confirm_enable_description": "尚未连接任何提供商密钥。启用 BYOK 后，在连接提供商密钥之前，团队中所有人都将无法使用 AI 功能。",
+  "confirm_enable": "启用 BYOK",
+  "cancel": "取消"
+}

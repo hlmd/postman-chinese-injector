@@ -696,6 +696,50 @@
     "cloud_only_title": "此运行不支持“测试 vs VU”网格",
     "cloud_only_description": "断言网格数据仅针对在 Postman Cloud 上的运行进行保存。运行摘要、指标和失败趋势仍可查看。"
   },
+  "run_place": {
+    "cloud_button": {
+      "run": "在云端运行",
+      "run_static_ip": "在云端运行（静态 IP）",
+      "upgrade": "升级以使用云端运行"
+    },
+    "local_button": {
+      "run": "本地运行"
+    },
+    "not_entitled_notice": "Postman Cloud 在 Postman 的基础设施上运行性能测试，因此你可以生成更大的负载，且不会占用你的计算机资源。升级套餐即可在云端运行。",
+    "desktop_required": {
+      "description": "在应用中运行需要使用桌面应用。",
+      "download_button": "下载桌面应用"
+    },
+    "convert_notice": {
+      "title": "数据文件仅支持本地运行",
+      "description": "数据文件无法在云端运行。将此数据文件转换为数据集即可在云端运行。",
+      "cta": "转换为数据集",
+      "tooltip": "数据文件无法在云端运行。将其转换为数据集即可在云端运行。",
+      "success_toast": "已转换为数据集「{dataset}」。",
+      "error_toast": "无法将数据文件转换为数据集。"
+    },
+    "datafile_local_only": "仅本地",
+    "small_load": {
+      "title": "小负载更适合本地运行",
+      "description": "云端测试至少需要 {count} 个虚拟{count, plural, one {用户} other {用户}}。请在本地运行此测试，或增加虚拟用户数以在云端运行。",
+      "run_button": "本地运行"
+    },
+    "egress_local_hint": "出口路由仅适用于云端运行。",
+    "ci_cd": {
+      "toggle_button": "添加到 CI/CD",
+      "panel_aria_label": "添加到 CI/CD",
+      "install": {
+        "heading": "安装 Postman CLI",
+        "description": "在运行该命令的机器上<Link><Text>安装 Postman CLI</Text></Link>。",
+        "copy_tooltip": "复制安装命令"
+      },
+      "run": {
+        "heading": "运行命令",
+        "docs_link": "在 CI/CD 流水线中运行性能测试",
+        "copy_tooltip": "复制运行命令"
+      }
+    }
+  },
   "run_report": {
     "actions_menu_button_label": "查看更多操作"
   }

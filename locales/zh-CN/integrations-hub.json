@@ -461,6 +461,70 @@
         "apiKeyRequired": "请输入您的 New Relic API 密钥",
         "regionLabel": "区域",
         "regionHelper": "用于确定要使用的 New Relic 区域"
+      },
+      "statuspage": {
+        "apiKeyLabel": "Statuspage API 密钥",
+        "apiKeyPlaceholder": "粘贴你的 Statuspage API 密钥",
+        "apiKeyHelper": "输入在 Statuspage 中生成的 API 密钥，或",
+        "apiKeyAgainHelper": "重新输入 Statuspage API 密钥以修改此集成，或",
+        "apiKeyHelperLink": "在此生成",
+        "verifySubmit": "验证并继续",
+        "verifyRefused": "Statuspage 未接受此密钥。请检查后重试。",
+        "verifyRateLimited": "Statuspage 当前正在限制请求。请稍候再试。",
+        "verifyFailed": "无法通过 Statuspage 验证此密钥。请重试。",
+        "nextStepHint": "接下来，你将选择一个状态页以及要在其上更新的内容。",
+        "verifiedKey": "API 密钥 {maskedKey}",
+        "verified": "已验证",
+        "changeKey": "更改",
+        "changeKeyLabel": "更改 Statuspage API 密钥",
+        "pageLabel": "状态页",
+        "pageHelper": "监控更新的发送目标",
+        "pagePlaceholder": "输入以筛选页面",
+        "pageEmpty": "未找到页面",
+        "actionsLabel": "Statuspage 操作",
+        "updateComponentLabel": "更新组件状态",
+        "updateComponentHelper": "每次监控运行后，组件状态会根据该次运行的测试是否通过而变化。",
+        "componentsLink": "了解有关组件的更多信息",
+        "componentLabel": "组件",
+        "componentNeedsPage": "选择一个状态页以加载其组件",
+        "componentPlaceholder": "输入以筛选组件",
+        "componentEmpty": "未找到组件",
+        "componentsError": "无法加载组件。",
+        "successStatusLabel": "测试通过时的状态",
+        "failureStatusLabel": "测试失败时的状态",
+        "statusPlaceholder": "选择状态",
+        "createIncidentLabel": "监控运行失败时创建事件",
+        "createIncidentHelper": "监控运行中的测试失败时，会在 Statuspage 上创建一个事件。",
+        "incidentsLink": "了解有关事件的更多信息",
+        "incidentNameLabel": "事件名称",
+        "incidentNamePlaceholder": "例如：API 请求超时",
+        "incidentNameRequired": "请输入事件名称",
+        "incidentStatusLabel": "事件状态",
+        "incidentImpactLabel": "事件影响",
+        "impactPlaceholder": "选择影响程度",
+        "actionRequired": "请至少选择一项操作",
+        "options": {
+          "componentStatus": {
+            "operational": "正常运行",
+            "under_maintenance": "维护中",
+            "degraded_performance": "性能下降",
+            "partial_outage": "部分中断",
+            "major_outage": "严重中断"
+          },
+          "incidentStatus": {
+            "investigating": "调查中",
+            "identified": "已确认",
+            "monitoring": "观察中",
+            "resolved": "已解决"
+          },
+          "impact": {
+            "none": "无",
+            "minor": "轻微",
+            "major": "重大",
+            "critical": "严重",
+            "maintenance": "维护"
+          }
+        }
       }
     }
   },

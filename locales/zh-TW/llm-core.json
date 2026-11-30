@@ -43,6 +43,10 @@
       }
     }
   },
+  "address_bar": {
+    "provider_list_label": "提供商",
+    "model_list_label": "模型"
+  },
   "errors": {
     "model_not_selected": "選擇傳送 AI 請求的模型。"
   },

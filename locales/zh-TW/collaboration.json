@@ -158,6 +158,16 @@
             "description": "重新開啟執行緒時發生錯誤。",
             "title": "無法重新開啟評論"
           }
+        },
+        "open_comment_link": {
+          "load_failed": {
+            "description": "載入評論時出錯，請重試。",
+            "title": "無法開啟評論"
+          },
+          "not_available": {
+            "description": "該評論可能已被刪除，或相關資源已更新。",
+            "title": "評論已不可用"
+          }
         }
       }
     },

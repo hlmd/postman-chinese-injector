@@ -158,6 +158,16 @@
             "description": "重新打开线程时发生错误。",
             "title": "无法重新打开评论"
           }
+        },
+        "open_comment_link": {
+          "load_failed": {
+            "description": "加载评论时出错，请重试。",
+            "title": "无法打开评论"
+          },
+          "not_available": {
+            "description": "该评论可能已被删除，或相关资源已更新。",
+            "title": "评论已不可用"
+          }
         }
       }
     },

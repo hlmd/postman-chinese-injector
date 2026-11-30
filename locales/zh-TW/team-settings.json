@@ -276,6 +276,14 @@
         "save": "儲存"
       }
     },
+    "local_vault_persistence_management": {
+      "off": "關閉",
+      "off_description": "登出時刪除本地保險庫中的機密。已儲存在成員計算機上的副本會在其保險庫下次解鎖時移回應用中，並在登出時刪除。",
+      "on": "開啟",
+      "on_description": "每位成員的桌面應用都會保留加密副本，因此登出時只會鎖定保險庫。成員無法關閉此項。",
+      "members_choose": "由成員選擇",
+      "members_choose_description": "每位成員在保險庫設定中自行選擇，每臺裝置單獨設定。"
+    },
     "vault_management": {
       "title": "保險庫",
       "description": "管理團隊的保險庫設定、控制訪問並確保工作區中敏感資訊的安全。",
@@ -420,6 +428,10 @@
         "vault": {
           "title": "匯出保險庫資料",
           "description": "定義是否可以匯出保險庫資料。"
+        },
+        "local_vault_persistence": {
+          "title": "登出後保留本地保險庫機密",
+          "description": "設定成員登出後，其桌面應用是否在計算機上保留本地保險庫的加密副本。"
         },
         "sandbox_team": {
           "title": "管理沙箱團隊",

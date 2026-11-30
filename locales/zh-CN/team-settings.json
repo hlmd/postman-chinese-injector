@@ -276,6 +276,14 @@
         "save": "保存"
       }
     },
+    "local_vault_persistence_management": {
+      "off": "关闭",
+      "off_description": "登出时删除本地保险库中的机密。已保存在成员计算机上的副本会在其保险库下次解锁时移回应用中，并在登出时删除。",
+      "on": "开启",
+      "on_description": "每位成员的桌面应用都会保留加密副本，因此登出时只会锁定保险库。成员无法关闭此项。",
+      "members_choose": "由成员选择",
+      "members_choose_description": "每位成员在保险库设置中自行选择，每台设备单独设置。"
+    },
     "vault_management": {
       "title": "保险库",
       "description": "管理团队的保险库设置、控制访问并确保工作区中敏感信息的安全。",
@@ -420,6 +428,10 @@
         "vault": {
           "title": "导出保险库数据",
           "description": "定义是否可以导出保险库数据。"
+        },
+        "local_vault_persistence": {
+          "title": "登出后保留本地保险库机密",
+          "description": "设置成员登出后，其桌面应用是否在计算机上保留本地保险库的加密副本。"
         },
         "sandbox_team": {
           "title": "管理沙箱团队",
