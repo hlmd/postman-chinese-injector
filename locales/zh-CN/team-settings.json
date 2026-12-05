@@ -682,6 +682,9 @@
       "save_button_label": "保存",
       "save_button_pending_label": "正在保存…"
     },
+    "emoji_picker": {
+      "trigger_label": "选择表情"
+    },
     "delete_modal": {
       "heading": "删除标签",
       "description": "<bold>{tagName}</bold> 将被永久删除{count, plural, =0 {} one {，并从 # 个元素中移除} other {，并从 # 个元素中移除}}。",

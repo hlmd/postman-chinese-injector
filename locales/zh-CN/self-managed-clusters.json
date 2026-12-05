@@ -40,7 +40,8 @@
     "unavailableWorkspaceTooltip": "该工作区可能是私有或已被删除。您无权访问其详细信息。",
     "created_by": "创建者：",
     "created_on": "创建于",
-    "modified_on": "修改于"
+    "modified_on": "修改于",
+    "runner_actions": "运行器操作"
   },
   "dropdown": {
     "rotate_key": "轮换密钥",
@@ -101,7 +102,8 @@
       "install_title": "安装运行器",
       "update_title": "已更新运行器密钥",
       "next_button": "下一步：安装运行器 →",
-      "edit_title": "编辑运行器"
+      "edit_title": "编辑运行器",
+      "close_button": "关闭"
     },
     "form": {
       "name_label": "姓名",

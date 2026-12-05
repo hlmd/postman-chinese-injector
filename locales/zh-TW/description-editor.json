@@ -112,7 +112,8 @@
       "edit_button": "儲存",
       "embed_button": "嵌入",
       "unsupported_media_platform": "不受支援的媒體平臺。但是，您可以選擇<Link><Text>新增 URL 作為連結。</Text></Link>",
-      "delete_button": "刪除媒體"
+      "delete_button": "刪除媒體",
+      "close": "關閉"
     },
     "table_options": {
       "add_row": "新增行",

@@ -644,7 +644,8 @@
             "pretty": "格式化",
             "raw": "原始資料",
             "preview": "預覽",
-            "visualize": "視覺化"
+            "visualize": "視覺化",
+            "visualization": "視覺化"
           }
         },
         "sse_stream_viewer": {

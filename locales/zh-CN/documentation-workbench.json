@@ -245,5 +245,42 @@
       "already_claimed": "这些文档已被认领。",
       "generic": "无法发起认领，请重试。"
     }
+  },
+  "fern_docs_claim_page": {
+    "working": "正在前往 Fern…",
+    "invalid_link": {
+      "heading": "此链接不完整",
+      "body": "请重新打开邮件中的“认领”按钮，或在 Postman 中认领你的文档。"
+    },
+    "other_team": {
+      "heading": "此链接属于另一个团队",
+      "body": "你当前登录的账号不属于这些文档所在的团队。请使用接收邮件的账号登录，然后重新打开链接。"
+    },
+    "no_docs": {
+      "heading": "此团队没有 Fern 文档站点",
+      "body": "没有可认领的内容。该站点可能在邮件发送后已被下线。"
+    },
+    "claimed": {
+      "heading": "这些文档已被认领",
+      "body": "你团队中的某位成员已认领这些文档。你仍可以查看它们。"
+    },
+    "cannot_claim": {
+      "heading": "请让管理员认领这些文档",
+      "body": "只有团队管理员和团队公共工作区的编辑者才能认领这些文档。"
+    },
+    "unavailable": {
+      "heading": "认领功能暂不可用",
+      "body": "你现在可以查看文档，认领功能即将推出。"
+    },
+    "failed": {
+      "heading": "无法开始认领",
+      "body": "我们这边出了点问题，请稍后重试。"
+    },
+    "button": {
+      "view_docs": "查看文档",
+      "ask_admin": "联系管理员",
+      "ask_admin_soon": "即将推出",
+      "try_again": "重试"
+    }
   }
 }

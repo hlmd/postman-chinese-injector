@@ -5,5 +5,10 @@
     "raw": "原始"
   },
   "item_beta": "测试版",
-  "refresh_visualization_tooltip": "刷新可视化"
+  "refresh_visualization_tooltip": "刷新可视化",
+  "toolbar": {
+    "wrap_lines_label": "自动换行",
+    "copy_label": "复制",
+    "search_label": "搜索"
+  }
 }

@@ -925,7 +925,8 @@
       "body_or_url": "请求请求体 / 请求 URL",
       "headers": "请求头"
     },
-    "var_validation_msg": "使用变量来保证敏感数据的安全。"
+    "var_validation_msg": "使用变量来保证敏感数据的安全。",
+    "auth_item_options_button": "查看更多操作"
   },
   "headers_editor": {
     "preview_header_warning": "这是重复的标头，将被您添加的 {headerKey} 标头覆盖。",
@@ -1443,9 +1444,13 @@
       "title": "直播会话",
       "subtitle": "与您的队友实时协作。",
       "start": "开始",
+      "start-session": "开始实时会话",
       "end": "结束",
+      "end-session": "结束实时会话",
       "leave": "离开",
+      "leave-session": "离开实时会话",
       "copy-link": "复制链接",
+      "copy-session-link": "复制会话链接",
       "start-toast": {
         "success": {
           "title": "直播会话已开始",

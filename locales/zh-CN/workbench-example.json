@@ -644,7 +644,8 @@
             "pretty": "格式化",
             "raw": "原始数据",
             "preview": "预览",
-            "visualize": "可视化"
+            "visualize": "可视化",
+            "visualization": "可视化"
           }
         },
         "sse_stream_viewer": {

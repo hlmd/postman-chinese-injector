@@ -10,6 +10,11 @@
   "selected_panel": {
     "close_button": {
       "label": "關閉"
+    },
+    "run_details": {
+      "open_in_collections_button": {
+        "label": "在集合中開啟"
+      }
     }
   },
   "table": {

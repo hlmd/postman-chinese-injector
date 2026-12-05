@@ -1,0 +1,12 @@
+{
+  "nudge": {
+    "heading": "让团队及时了解动态",
+    "description": "设置自动向 Slack 或 Microsoft Teams 频道发送工作区通知，让团队随时掌握变更。",
+    "button": {
+      "connect": "连接",
+      "maybe_later": "稍后再说",
+      "dismiss": "忽略",
+      "close": "忽略"
+    }
+  }
+}

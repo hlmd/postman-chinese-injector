@@ -50,6 +50,10 @@
     }
   },
   "activity_feed": {
+    "header": {
+      "title": "工作區動態",
+      "refresh_button_label": "重新整理動態"
+    },
     "item": {
       "agent_attribution": "通過 {agentName}"
     }

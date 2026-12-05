@@ -124,6 +124,7 @@
         "blocked_tooltip": "您的瀏覽器攔截了登入視窗。點選以開啟。",
         "desktop_app_only": "僅在桌面應用中可用",
         "update_desktop_agent": "更新 Desktop Agent 以登入",
+        "update_postman": "請更新 Postman 以登入 {provider}",
         "use_desktop_agent": "使用 Desktop Agent 登入"
       }
     }
@@ -232,6 +233,42 @@
         "secretIdentifier": {
           "label": "金鑰識別符號",
           "help": "從 Azure 門戶中該金鑰處複製 \"Secret Identifier\"。省略末尾的版本號即可始終讀取最新值。"
+        }
+      }
+    },
+    "gsm": {
+      "label": "Google Secret Manager",
+      "fields": {
+        "projectId": {
+          "label": "專案 ID",
+          "help": "存放金鑰的 Google Cloud 專案的 ID（小寫，例如 acme-prod-1234）。這裡填寫的是專案 ID，而不是專案名稱或編號。"
+        }
+      },
+      "auth": {
+        "google_user": {
+          "label": "Google 使用者（在此裝置上登入）",
+          "clientId": {
+            "label": "自訂 OAuth 客戶端 ID",
+            "help": "使用你自己的“Desktop app”型別 Google OAuth 客戶端。如果留空，將在可用時使用 Postman 的客戶端。"
+          },
+          "clientSecret": {
+            "label": "自訂 OAuth 客戶端金鑰",
+            "help": "同一 Desktop OAuth 客戶端的客戶端金鑰。設定了自訂客戶端 ID 時必填。"
+          }
+        }
+      },
+      "reference": {
+        "secretId": {
+          "label": "金鑰名稱",
+          "help": "Secret Manager 中金鑰的名稱（字母、數字、連字元和下劃線）。"
+        },
+        "version": {
+          "label": "版本",
+          "help": "版本號，或填寫“latest”以始終讀取最新的已啟用版本。"
+        },
+        "selector": {
+          "label": "欄位選擇器",
+          "help": "對於 JSON 金鑰，填寫指向單個欄位的 JSON Pointer（例如 /password）。留空則使用整個值。"
         }
       }
     },
@@ -546,7 +583,8 @@
       "azure_vault": "Azure Key Vault",
       "hashicorp_vault": "HashiCorp Vault",
       "secrets_manager": "AWS Secrets Manager",
-      "1password_vault": "1Password 帳戶"
+      "1password_vault": "1Password 帳戶",
+      "google_secret_manager": "Google Secret Manager"
     },
     "provider_menu": {
       "not_admin": {
@@ -990,6 +1028,7 @@
   "toast": {
     "feature_not_available": "{feature} 不可用",
     "no_active_workspace": "無法建立保險庫：無活動工作區",
+    "managed_secrets_disabled": "你的團隊已關閉 Postman 保險庫金鑰。請改用外部保險庫中的金鑰。",
     "personal": {
       "create_vault": {
         "success": "個人保險庫建立成功",
@@ -1062,6 +1101,8 @@
       "save_changes": "儲存更改",
       "save_failed": "金鑰建立失敗。",
       "scope_label": "誰可以訪問此金鑰",
+      "scope_private": "個人",
+      "scope_private_desc": "僅你本人可在任意工作區中使用。",
       "scope_team": "整個團隊",
       "scope_team_desc": "本團隊的每位成員都可以使用此金鑰。",
       "scope_user": "與指定使用者及源工作區成員共享",
@@ -1093,6 +1134,7 @@
       "request_not_grantable": "此金鑰的作用域為工作區，因此無法申請訪問。",
       "request_sent": "已申請訪問 {key}",
       "scope_people": "{count, plural, one {# 人} other {# 人}}",
+      "scope_personal": "個人",
       "scope_restricted": "受限",
       "scope_team_wide": "全團隊",
       "share_button": "共享",
@@ -1169,6 +1211,8 @@
       "creator_already_has_access": "建立者已擁有此金鑰的訪問權限。請將其移除後再儲存更改。",
       "creator_already_has_access_named": "{name} 建立了此金鑰，已擁有訪問權限。請將其移除後再儲存更改。",
       "loading_grants": "正在載入目前共享設定…",
+      "personal_title": "個人",
+      "personal_unavailable_desc": "個人金鑰僅其建立者可以使用。請在建立金鑰時選擇“個人”。",
       "pick_at_least_one_user": "請至少選擇一位要共享的團隊成員。",
       "save": "儲存更改",
       "save_failed": "共享設定儲存失敗。",

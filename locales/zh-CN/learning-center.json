@@ -1,7 +1,8 @@
 {
   "header": {
     "heading": "快速帮助",
-    "open_lc_tooltip": "在学习中心中打开"
+    "open_lc_tooltip": "在学习中心中打开",
+    "close_button_label": "关闭"
   },
   "error_state": {
     "heading": "无法加载信息",

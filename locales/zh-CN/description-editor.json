@@ -112,7 +112,8 @@
       "edit_button": "保存",
       "embed_button": "嵌入",
       "unsupported_media_platform": "不受支持的媒体平台。但是，您可以选择<Link><Text>添加 URL 作为链接。</Text></Link>",
-      "delete_button": "删除媒体"
+      "delete_button": "删除媒体",
+      "close": "关闭"
     },
     "table_options": {
       "add_row": "添加行",

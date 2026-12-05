@@ -151,26 +151,9 @@
     }
   },
   "popover": {
-    "nudges": {
-      "heading": "跟蹤並修復 Jira 中的故障",
-      "actions": {
-        "log_issue": "記錄問題",
-        "dismiss": "忽略"
-      },
-      "collection_run": {
-        "description": "建立 Jira 問題以與您的團隊共享執行結果、分配任務並更快地解決故障。"
-      },
-      "monitor": {
-        "description": "建立 Jira 問題以與您的團隊共享監控結果、分配任務並更快地解決故障。"
-      }
-    },
     "meta_actions": {
       "heading": "遇到意外錯誤？",
       "description": "通過將此請求和回應附加到 Jira Cloud 上的新問題，幫助團隊快速重現問題。"
-    },
-    "context_bar": {
-      "heading": "這可能是一個已知問題",
-      "description": "您的團隊已將一個或多個 Jira 問題與此請求相關聯。檢視目前問題以獲取可能的解決方法，或者在遇到不同情況時報告新問題。"
     },
     "cta_button": "知道了"
   }

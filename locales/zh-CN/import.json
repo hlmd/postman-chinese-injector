@@ -184,8 +184,17 @@
       "header": "从",
       "grouped_option": {
         "soapui": "SoapUI",
+        "jmeter": "JMeter (.jmx)",
+        "readyapi": "ReadyAPI / SoapUI (.xml)",
         "other": "其他"
-      }
+      },
+      "jmeter_import_success": "JMeter 测试计划已导入到你的工作区。",
+      "jmeter_import_failed": "无法导入 JMeter 测试计划。",
+      "readyapi_import_success": "ReadyAPI / SoapUI 项目已导入到你的工作区。",
+      "readyapi_import_failed": "无法导入 ReadyAPI / SoapUI 项目。",
+      "readyapi_import_partial_agent_unavailable": "已导入。Groovy 脚本保留为占位符——开启 Agent Mode 即可将其转换为 JavaScript。",
+      "readyapi_import_partial_workspace_changed": "已导入到原工作区。由于工作区已切换，Groovy 脚本保留为占位符——请打开该集合并使用 Agent Mode 进行转换。",
+      "readyapi_import_partial_agent_open_failed": "已导入。无法打开 Agent Mode，因此 Groovy 脚本保留为占位符——请打开该集合，尝试使用 Agent Mode 进行转换。"
     },
     "shortcut_text": "<0>{shortcutKey}</0> 导入",
     "helper_link_text": "了解有关<1>导入数据</1>的更多信息",

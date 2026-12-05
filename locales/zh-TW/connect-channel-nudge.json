@@ -1,0 +1,12 @@
+{
+  "nudge": {
+    "heading": "讓團隊及時瞭解動態",
+    "description": "設定自動向 Slack 或 Microsoft Teams 頻道傳送工作區通知，讓團隊隨時掌握變更。",
+    "button": {
+      "connect": "連線",
+      "maybe_later": "稍後再說",
+      "dismiss": "忽略",
+      "close": "忽略"
+    }
+  }
+}

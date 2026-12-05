@@ -1,7 +1,8 @@
 {
   "header": {
     "heading": "快速幫助",
-    "open_lc_tooltip": "在學習中心中開啟"
+    "open_lc_tooltip": "在學習中心中開啟",
+    "close_button_label": "關閉"
   },
   "error_state": {
     "heading": "無法載入資訊",

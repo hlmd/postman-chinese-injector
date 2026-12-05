@@ -50,6 +50,10 @@
     }
   },
   "activity_feed": {
+    "header": {
+      "title": "工作区动态",
+      "refresh_button_label": "刷新动态"
+    },
     "item": {
       "agent_attribution": "通过 {agentName}"
     }

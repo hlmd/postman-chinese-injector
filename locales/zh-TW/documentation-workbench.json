@@ -245,5 +245,42 @@
       "already_claimed": "這些文件已被認領。",
       "generic": "無法發起認領，請重試。"
     }
+  },
+  "fern_docs_claim_page": {
+    "working": "正在前往 Fern…",
+    "invalid_link": {
+      "heading": "此連結不完整",
+      "body": "請重新開啟郵件中的“認領”按鈕，或在 Postman 中認領你的文件。"
+    },
+    "other_team": {
+      "heading": "此連結屬於另一個團隊",
+      "body": "你目前登入的帳號不屬於這些文件所在的團隊。請使用接收郵件的帳號登入，然後重新開啟連結。"
+    },
+    "no_docs": {
+      "heading": "此團隊沒有 Fern 文件站點",
+      "body": "沒有可認領的內容。該站點可能在郵件傳送後已被下線。"
+    },
+    "claimed": {
+      "heading": "這些文件已被認領",
+      "body": "你團隊中的某位成員已認領這些文件。你仍可以檢視它們。"
+    },
+    "cannot_claim": {
+      "heading": "請讓管理員認領這些文件",
+      "body": "只有團隊管理員和團隊公共工作區的編輯者才能認領這些文件。"
+    },
+    "unavailable": {
+      "heading": "認領功能暫不可用",
+      "body": "你現在可以檢視文件，認領功能即將推出。"
+    },
+    "failed": {
+      "heading": "無法開始認領",
+      "body": "我們這邊出了點問題，請稍後重試。"
+    },
+    "button": {
+      "view_docs": "檢視文件",
+      "ask_admin": "聯絡管理員",
+      "ask_admin_soon": "即將推出",
+      "try_again": "重試"
+    }
   }
 }

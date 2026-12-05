@@ -97,6 +97,8 @@
       "autosave": "自动保存",
       "autosave_explanation_only_requests": "自动保存对您的请求的更改。",
       "send_anonymous_data": "将匿名使用数据发送至 Postman",
+      "report_crash_data": "向 Postman 报告崩溃数据",
+      "report_crash_data_managed": "已被组织的 Postman 安装设置关闭。",
       "send_anonymous_data_managed": "已被你所在组织的 Postman 安装设置关闭。",
       "connection_mode": "连接方式",
       "connection_mode_explanation": "配置应用程序连接到 Postman 服务器的方式。",

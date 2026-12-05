@@ -33,6 +33,16 @@
       }
     }
   },
+  "modal_header": {
+    "close_button": {
+      "label": "关闭"
+    }
+  },
+  "schema_generator": {
+    "close_button": {
+      "label": "关闭"
+    }
+  },
   "slides": {
     "next_button": {
       "label": "下一张幻灯片"
@@ -49,6 +59,14 @@
     },
     "save_title_button": {
       "label": "保存幻灯片标题"
+    }
+  },
+  "user_queries": {
+    "add_button": {
+      "label": "添加条件"
+    },
+    "delete_button": {
+      "label": "删除条件"
     }
   }
 }

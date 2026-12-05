@@ -67,7 +67,20 @@
   "download_desktop_app": {
     "title": "完整的 Postman 体验，包括 Git 同步",
     "description": "下载桌面应用以连接你的仓库，畅享 Postman 的全部功能。",
-    "button": "下载桌面应用",
+    "agreement": "下载并使用 Postman 即表示你同意<privacy_policy>隐私政策</privacy_policy>和<terms>条款</terms>。",
+    "download_for": {
+      "mac_arm64": "下载 Apple 芯片版",
+      "mac_x64": "下载 Mac Intel 芯片版",
+      "windows_x64": "下载 Windows x64 版",
+      "windows_arm64": "下载 Windows ARM64 版",
+      "linux_x64": "下载 Linux x64 版",
+      "linux_arm64": "下载 Linux ARM64 版"
+    },
+    "other_os": {
+      "mac": "<bold>不是你的操作系统？</bold>下载 Windows 版（<windows_x64>x64</windows_x64>、<windows_arm64>ARM64</windows_arm64>）或 Linux 版（<linux_x64>x64</linux_x64>、<linux_arm64>ARM64</linux_arm64>）",
+      "windows": "<bold>不是你的操作系统？</bold>下载 Mac 版（<mac_arm64>Apple 芯片</mac_arm64>、<mac_x64>Intel 芯片</mac_x64>）或 Linux 版（<linux_x64>x64</linux_x64>、<linux_arm64>ARM64</linux_arm64>）",
+      "linux": "<bold>不是你的操作系统？</bold>下载 Mac 版（<mac_arm64>Apple 芯片</mac_arm64>、<mac_x64>Intel 芯片</mac_x64>）或 Windows 版（<windows_x64>x64</windows_x64>、<windows_arm64>ARM64</windows_arm64>）"
+    },
     "continue_with_web": "改为继续使用网页版",
     "started": {
       "title": "在桌面应用中继续注册",

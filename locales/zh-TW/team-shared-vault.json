@@ -6,12 +6,8 @@
   "settings_page": {
     "heading": "共享保險庫",
     "description": "安全地與團隊共享敏感資料。除公開工作區外，共享保險庫在每個工作區中預設可用。可按工作區單獨覆蓋設定，以貫徹最小權限原則。",
-    "update_error": "無法更新共享保險庫設定。請稍後重試。",
-    "toast_enabled": "為您的團隊啟用共享保險庫",
-    "toast_disabled": "已為您的團隊關閉共享保險庫",
+    "toast_enabled": "已為團隊開啟 Shared Vault。",
     "button_switch_on": "開啟",
-    "button_switch_off": "關",
-    "global_switch_off_tooltip": "對於某些工作區，移動到共享保險庫策略處於活動狀態。請更改策略以關閉共享保險庫。",
     "tabs": {
       "workspaces": "工作區",
       "integrations": "外部保險庫整合"
@@ -28,6 +24,21 @@
       "label": "對保險庫金鑰脫敏",
       "description": "自動在控制台中對金鑰脫敏，使其無法以明文讀取。建議保持開啟。"
     },
+    "managed_secrets": {
+      "label": "允許使用 Postman 保險庫金鑰",
+      "description": "允許團隊將金鑰儲存在 Postman 保險庫中。關閉後，將只允許引用外部保險庫中的金鑰。",
+      "secrets_present_error": "你的團隊仍有 Postman 保險庫金鑰。關閉此選項前，請先刪除這些金鑰，或將其替換為外部保險庫引用。",
+      "external_integrations_required": "團隊需要先配置外部保險庫整合，才能關閉 Postman 保險庫金鑰。",
+      "requirements": {
+        "title": "關閉 Postman 保險庫金鑰前需滿足以下條件",
+        "external_integrations": "團隊已啟用外部保險庫整合",
+        "no_move_to_shared_vault_policy": "沒有工作區使用“移至共享保險庫”策略",
+        "no_managed_secrets": "團隊沒有 Postman 保險庫金鑰",
+        "managed_secrets_present": "團隊在 Postman 保險庫中仍有金鑰。請刪除這些金鑰，或將其替換為外部保險庫引用。",
+        "checking": "正在檢查…",
+        "check_failed": "檢查失敗。請重新開啟設定後重試。"
+      }
+    },
     "support_in_scripts": {
       "label": "允許腳本使用保險庫金鑰",
       "description": "允許腳本在請求執行期間訪問保險庫金鑰。"
@@ -38,29 +49,33 @@
     },
     "save": "儲存設定",
     "cancel": "取消",
-    "save_success": "保險庫設定已儲存",
-    "save_error": "保險庫設定儲存失敗，請重試。",
-    "load_error": "保險庫設定載入失敗。在此問題解決前無法儲存。",
-    "admin_required_error": "只有團隊管理員才能更新保險庫設定。",
+    "rate_limited_error": "請求過多。請等待一分鐘後再次儲存。",
+    "admin_required_error": "只有團隊管理員可以更改此設定。",
     "mask_confirm": {
       "title": "關閉金鑰脫敏？",
       "description": "關閉此設定後，保險庫金鑰將在控制台中以明文顯示，任何能訪問控制台的團隊成員都可以直接讀取金鑰值。確定要繼續嗎？",
       "confirm": "確定，關閉脫敏",
       "cancel": "保持開啟"
+    },
+    "managed_secrets_confirm": {
+      "title": "關閉 Postman 保險庫金鑰？",
+      "description": "團隊將只能使用外部保險庫中的金鑰。Postman 保險庫選項卡將被隱藏，團隊中的任何人都無法再向其中新增金鑰。",
+      "confirm": "關閉 Postman 保險庫",
+      "cancel": "保留 Postman 保險庫"
     }
   },
   "workspace_selector": {
     "column_enabled": "共享保險庫",
     "bulk_enable": "開啟",
     "bulk_disable": "關",
-    "toast_update_success": "已成功更新共享保險庫設定",
-    "toast_update_error": "無法更新工作區設定。請再試一次。",
     "empty_title": "未找到工作區",
     "empty_description": "嘗試調整過濾器或搜尋以查詢工作區。",
     "error_title": "無法載入工作區",
     "error_description": "我們無法載入您工作區的共享保險庫設定。請再試一次。",
     "error_retry": "重試",
     "public_workspace_disabled_tooltip": "出於安全原因，公開工作區不支援共享保險庫。",
-    "workspace_switch_off_tooltip": "移至共享保險庫策略對此工作區有效。請更改策略以關閉共享保險庫。"
+    "workspace_switch_off_tooltip": "移至共享保險庫策略對此工作區有效。請更改策略以關閉共享保險庫。",
+    "bulk_update_failed_title": "策略未更新",
+    "bulk_update_failed_body": "更新未執行，未做任何更改。"
   }
 }

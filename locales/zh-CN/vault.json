@@ -124,6 +124,7 @@
         "blocked_tooltip": "您的浏览器拦截了登录窗口。点击以打开。",
         "desktop_app_only": "仅在桌面应用中可用",
         "update_desktop_agent": "更新 Desktop Agent 以登录",
+        "update_postman": "请更新 Postman 以登录 {provider}",
         "use_desktop_agent": "使用 Desktop Agent 登录"
       }
     }
@@ -232,6 +233,42 @@
         "secretIdentifier": {
           "label": "密钥标识符",
           "help": "从 Azure 门户中该密钥处复制 \"Secret Identifier\"。省略末尾的版本号即可始终读取最新值。"
+        }
+      }
+    },
+    "gsm": {
+      "label": "Google Secret Manager",
+      "fields": {
+        "projectId": {
+          "label": "项目 ID",
+          "help": "存放密钥的 Google Cloud 项目的 ID（小写，例如 acme-prod-1234）。这里填写的是项目 ID，而不是项目名称或编号。"
+        }
+      },
+      "auth": {
+        "google_user": {
+          "label": "Google 用户（在此设备上登录）",
+          "clientId": {
+            "label": "自定义 OAuth 客户端 ID",
+            "help": "使用你自己的“Desktop app”类型 Google OAuth 客户端。如果留空，将在可用时使用 Postman 的客户端。"
+          },
+          "clientSecret": {
+            "label": "自定义 OAuth 客户端密钥",
+            "help": "同一 Desktop OAuth 客户端的客户端密钥。设置了自定义客户端 ID 时必填。"
+          }
+        }
+      },
+      "reference": {
+        "secretId": {
+          "label": "密钥名称",
+          "help": "Secret Manager 中密钥的名称（字母、数字、连字符和下划线）。"
+        },
+        "version": {
+          "label": "版本",
+          "help": "版本号，或填写“latest”以始终读取最新的已启用版本。"
+        },
+        "selector": {
+          "label": "字段选择器",
+          "help": "对于 JSON 密钥，填写指向单个字段的 JSON Pointer（例如 /password）。留空则使用整个值。"
         }
       }
     },
@@ -546,7 +583,8 @@
       "azure_vault": "Azure Key Vault",
       "hashicorp_vault": "HashiCorp Vault",
       "secrets_manager": "AWS Secrets Manager",
-      "1password_vault": "1Password 账户"
+      "1password_vault": "1Password 账户",
+      "google_secret_manager": "Google Secret Manager"
     },
     "provider_menu": {
       "not_admin": {
@@ -990,6 +1028,7 @@
   "toast": {
     "feature_not_available": "{feature} 不可用",
     "no_active_workspace": "无法创建保险库：无活动工作区",
+    "managed_secrets_disabled": "你的团队已关闭 Postman 保险库密钥。请改用外部保险库中的密钥。",
     "personal": {
       "create_vault": {
         "success": "个人保险库创建成功",
@@ -1062,6 +1101,8 @@
       "save_changes": "保存更改",
       "save_failed": "密钥创建失败。",
       "scope_label": "谁可以访问此密钥",
+      "scope_private": "个人",
+      "scope_private_desc": "仅你本人可在任意工作区中使用。",
       "scope_team": "整个团队",
       "scope_team_desc": "本团队的每位成员都可以使用此密钥。",
       "scope_user": "与指定用户及源工作区成员共享",
@@ -1093,6 +1134,7 @@
       "request_not_grantable": "此密钥的作用域为工作区，因此无法申请访问。",
       "request_sent": "已申请访问 {key}",
       "scope_people": "{count, plural, one {# 人} other {# 人}}",
+      "scope_personal": "个人",
       "scope_restricted": "受限",
       "scope_team_wide": "全团队",
       "share_button": "共享",
@@ -1169,6 +1211,8 @@
       "creator_already_has_access": "创建者已拥有此密钥的访问权限。请将其移除后再保存更改。",
       "creator_already_has_access_named": "{name} 创建了此密钥，已拥有访问权限。请将其移除后再保存更改。",
       "loading_grants": "正在加载当前共享设置…",
+      "personal_title": "个人",
+      "personal_unavailable_desc": "个人密钥仅其创建者可以使用。请在创建密钥时选择“个人”。",
       "pick_at_least_one_user": "请至少选择一位要共享的团队成员。",
       "save": "保存更改",
       "save_failed": "共享设置保存失败。",

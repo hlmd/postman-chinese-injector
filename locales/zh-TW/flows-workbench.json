@@ -33,6 +33,16 @@
       }
     }
   },
+  "modal_header": {
+    "close_button": {
+      "label": "關閉"
+    }
+  },
+  "schema_generator": {
+    "close_button": {
+      "label": "關閉"
+    }
+  },
   "slides": {
     "next_button": {
       "label": "下一張幻燈片"
@@ -49,6 +59,14 @@
     },
     "save_title_button": {
       "label": "儲存幻燈片標題"
+    }
+  },
+  "user_queries": {
+    "add_button": {
+      "label": "新增條件"
+    },
+    "delete_button": {
+      "label": "刪除條件"
     }
   }
 }

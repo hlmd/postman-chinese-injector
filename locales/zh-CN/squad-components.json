@@ -115,6 +115,7 @@
       "role": "角色",
       "membership": "会员资格"
     },
+    "role_select_label": "{name} 的角色",
     "empty": {
       "no_members": {
         "title": "没有会员",

@@ -89,6 +89,30 @@
         "body": "在恢復訪問之前，您將無法訪問監控詳細資訊。請聯絡您的團隊管理員尋求幫助。"
       }
     },
+    "run_limit_error": {
+      "title": "監控已暫停",
+      "free_body": "你已達到免費計劃的上限。請升級以恢復監控。",
+      "paid_manage_body": "請開啟按量付費或購買額度包以恢復監控。",
+      "paid_upgrade_body": "升級計劃以執行更多監控。",
+      "paid_ask_admin_body": "請聯絡管理員開啟按量付費或購買額度包以恢復監控。",
+      "upgrade": "升級",
+      "manage": "管理",
+      "upgrade_heading": "升級以保持監控持續執行",
+      "manage_modal": {
+        "title": "管理帳單",
+        "description": "由於已達到計劃上限，你的監控已暫停。請選擇繼續監控的方式。",
+        "payg": {
+          "title": "開啟按量付費",
+          "point_1": "超出團隊每月上限後監控仍可繼續執行。",
+          "point_2": "額外用量將在帳單週期結束時計費。"
+        },
+        "blocks": {
+          "title": "購買額度包",
+          "point_1": "通過監控額度包提高團隊的每月上限。",
+          "point_2": "新增到訂閱中的額度包將隨計劃一併計費。"
+        }
+      }
+    },
     "user_visible_action": {
       "update": "編輯了此監控",
       "update_roles": "已編輯此監控上的角色",
@@ -602,6 +626,7 @@
         "environment": "環境",
         "iteration_data": "資料"
       },
+      "open_in_panel": "在面板中開啟",
       "environment_preview": {
         "save": "儲存",
         "saving": "正在儲存...",
@@ -617,6 +642,7 @@
         "unavailable": "此環境在此工作區中不可用。",
         "vault_value_warning": "監控無法使用本地保險庫中的值，請改為關聯 Shared Vault 金鑰。",
         "unshared_value_warning": "未共享的值僅對你本地可見。共享此值後監控才能使用它。",
+        "empty_value_warning": "已定義，但值為空。",
         "save_confirm_modal": {
           "title": "確認",
           "description": "更新此環境也會影響其他使用它的實體和服務。確定要繼續嗎？",
@@ -653,6 +679,28 @@
       "multiple_requests": "缺少檔案的請求",
       "multiple_requests_info": "這些請求使用了本地檔案，請上傳以避免監控執行期間發生錯誤。"
     }
+  },
+  "quick_create": {
+    "heading": "建立監控",
+    "intro": "使用監控按計劃執行此請求，並將執行結果傳送到已配置的通知渠道。你之後可以進一步編輯和自訂。",
+    "intro_many": "使用監控按計劃執行這些請求，並將執行結果傳送到已配置的通知渠道。你之後可以進一步編輯和自訂。",
+    "request_to_monitor": "要監控的請求",
+    "requests_to_monitor": "要監控的請求（{count}）",
+    "open_request": "在新標籤頁中開啟",
+    "name_default": "{host} 的監控",
+    "schedule": "計劃",
+    "checks": "檢查項",
+    "checks_info": "將作為測試新增到請求中。任一檢查項失敗，監控執行即失敗。",
+    "checks_info_many": "將作為測試新增到每個請求中。任一檢查項失敗，監控執行即失敗。",
+    "status_code_check": "狀態碼為",
+    "response_time_check": "回應時間低於",
+    "response_time_unit": "ms",
+    "whole_number_error": "請輸入整數",
+    "cancel": "取消",
+    "confirm": "確認",
+    "retry": "重試",
+    "offline": "恢復聯網後即可建立監控。",
+    "create_error": "無法建立監控，請重試。"
   },
   "delete_confirmation": {
     "monitor": "刪除監控",
@@ -1036,25 +1084,10 @@
       "debug_prompt": "幫我除錯並修復監控 {name} 最近一次執行中的錯誤和失敗。",
       "debug_prompt_multiple": "幫我除錯並修復以下監控最近一次執行中的錯誤和失敗：{names}。"
     },
-    "usage": {
-      "stopped_title": "你的監控已停止執行！",
-      "free_body": "你本月已達到免費計劃的監控呼叫上限。立即升級即可恢復監控。",
-      "free_member_body": "你本月已達到免費計劃的監控呼叫上限。請聯絡管理員升級計劃以恢復監控。",
-      "paid_body": "你已達到付費計劃的上限，且未開啟按量付費。開啟後即可立即恢復監控。",
-      "paid_member_body": "你已達到付費計劃的上限，且未開啟按量付費。請聯絡管理員開啟以恢復監控。",
-      "plan_limit_body": "你本月已達到目前計劃的監控呼叫上限。立即升級即可恢復監控。",
-      "plan_limit_member_body": "你本月已達到目前計劃的監控呼叫上限。請聯絡管理員升級計劃以恢復監控。",
-      "upgrade_heading": "升級以保持監控執行"
-    },
     "actions": {
       "debug_with_ai": "使用 AI 除錯",
       "view_failed_run": "檢視失敗的執行",
-      "view_monitors": "檢視監控",
-      "upgrade_plan": "升級計劃",
-      "start_trial": "開始試用",
-      "turn_on_pay_as_you_go": "開啟按量付費",
-      "manage_billing": "管理帳單",
-      "contact_admin": "聯絡管理員"
+      "view_monitors": "檢視監控"
     }
   },
   "monitoring_usage": {

@@ -1,0 +1,12 @@
+{
+  "fern_docs_sign_in": {
+    "status": {
+      "signing_in": "正在登录文档…"
+    },
+    "error": {
+      "no_access": "你无权访问这些文档",
+      "invalid_link": "此登录链接无效。",
+      "failed": "无法登录这些文档，请稍后重试。"
+    }
+  }
+}

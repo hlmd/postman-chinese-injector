@@ -351,7 +351,8 @@
     "delete": "删除",
     "message_title": "消息标题",
     "tooltip_is_offline": "恢复联网后即可执行此操作。",
-    "tooltip_no_permission": "您没有权限执行此操作。"
+    "tooltip_no_permission": "您没有权限执行此操作。",
+    "view_more_actions": "查看更多操作"
   },
   "websocket_documentation_view": {
     "title": "文档",

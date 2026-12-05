@@ -877,6 +877,7 @@
     "auto_update": {
       "description": "<branch></branch> 合併後，自動更新你的雲端工作區。",
       "branch_picker_label": "自動更新的目標分支：{branch}",
+      "branch_picker_no_results": "未找到分支",
       "step_authorize": {
         "title": "授權",
         "body": "將你的 <generate></generate> 以 POSTMAN_API_KEY 為名新增到 <secrets></secrets>。",

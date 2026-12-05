@@ -350,6 +350,9 @@
   "reset_layout": {
     "label": "重置版面配置"
   },
+  "toggle_layouts": {
+    "label": "版面配置選項"
+  },
   "tools_menu": {
     "label": "工具"
   },

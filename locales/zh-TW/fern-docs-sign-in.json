@@ -1,0 +1,12 @@
+{
+  "fern_docs_sign_in": {
+    "status": {
+      "signing_in": "正在登入文件…"
+    },
+    "error": {
+      "no_access": "你無權訪問這些文件",
+      "invalid_link": "此登入連結無效。",
+      "failed": "無法登入這些文件，請稍後重試。"
+    }
+  }
+}

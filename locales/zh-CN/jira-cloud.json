@@ -151,26 +151,9 @@
     }
   },
   "popover": {
-    "nudges": {
-      "heading": "跟踪并修复 Jira 中的故障",
-      "actions": {
-        "log_issue": "记录问题",
-        "dismiss": "忽略"
-      },
-      "collection_run": {
-        "description": "创建 Jira 问题以与您的团队共享运行结果、分配任务并更快地解决故障。"
-      },
-      "monitor": {
-        "description": "创建 Jira 问题以与您的团队共享监控结果、分配任务并更快地解决故障。"
-      }
-    },
     "meta_actions": {
       "heading": "遇到意外错误？",
       "description": "通过将此请求和响应附加到 Jira Cloud 上的新问题，帮助团队快速重现问题。"
-    },
-    "context_bar": {
-      "heading": "这可能是一个已知问题",
-      "description": "您的团队已将一个或多个 Jira 问题与此请求相关联。查看当前问题以获取可能的解决方法，或者在遇到不同情况时报告新问题。"
     },
     "cta_button": "知道了"
   }

@@ -10,6 +10,13 @@
     "tags_group": "标签",
     "create_status": "创建状态 <0>“{name}”</0>",
     "create_tag": "创建 <0>\"{name}\"</0>",
-    "status_updated": "状态标签已更新为“{name}”。"
+    "status_updated": "状态标签已更新为“{name}”。",
+    "custom_status_modal": {
+      "heading": "创建自定义状态",
+      "emoji_button_aria_label": "选择表情",
+      "status_input_placeholder": "输入状态",
+      "cancel_button_label": "取消",
+      "create_button_label": "创建"
+    }
   }
 }

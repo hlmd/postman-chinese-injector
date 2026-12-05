@@ -181,8 +181,6 @@
   "share": {
     "invite": {
       "label": "邀請",
-      "group_members_count_one": "1 成員",
-      "group_members_count_other": "{count} 成員",
       "invite_collaborator_warning": "您的團隊之外的人將被邀請作為合作者。",
       "dropdown_info": "該角色將設定在集合上。",
       "placeholder": "輸入姓名、群組名稱或電子郵件...",

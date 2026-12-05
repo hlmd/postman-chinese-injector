@@ -15,6 +15,7 @@
     "pattern": "图案",
     "pattern_placeholder": "[a-zA-Z0-9._%+-]",
     "pattern_info": "设置格式后无法使用",
+    "pattern_error": "无效的 JS 正则表达式",
     "min_length": "最小长度",
     "min_length_placeholder": "<=x",
     "max_length": "最大长度",
@@ -52,5 +53,11 @@
     "placeholder": "进入",
     "helper_text": "粘贴多个，以逗号分隔",
     "duplicate_error": "该值已经存在"
+  },
+  "type_save": {
+    "error_toast": {
+      "title": "类型未保存",
+      "description": "无法保存你对类型的更改。请再次保存以重试。"
+    }
   }
 }

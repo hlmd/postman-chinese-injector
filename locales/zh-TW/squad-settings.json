@@ -252,7 +252,8 @@
       "rename_disabled_tooltip": "您沒有權限重新命名此團隊。",
       "delete": "刪除",
       "delete_disabled_tooltip": "您沒有權限刪除此團隊。",
-      "delete_has_workspaces_tooltip": "您需要先刪除此團隊中的所有工作區，然後再刪除它。"
+      "delete_has_workspaces_tooltip": "您需要先刪除此團隊中的所有工作區，然後再刪除它。",
+      "team_actions": "團隊操作"
     },
     "members": {
       "table": {

@@ -9,5 +9,9 @@
     "heading_with_org": "您可以从 @{orgName} 加入的团队",
     "subheading": "加入团队即可访问 API 资源并立即开始与您的队友协作。",
     "no_teams": "您还不是任何团队的一员。"
+  },
+  "edit_user_profile": {
+    "edit_cover_photo": "编辑封面照片",
+    "edit_profile_photo": "编辑头像"
   }
 }

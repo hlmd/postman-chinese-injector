@@ -343,6 +343,20 @@
       "heading": "{teamName}（{count}）",
       "fallback_heading": "团队成员（{count}）"
     },
+    "access_summary": {
+      "you": "你",
+      "more_people": "{count, plural, one {+# 人} other {+# 人}}",
+      "people": "{count, plural, one {# 人} other {# 人}}",
+      "teams": "{count, plural, one {# 个团队} other {# 个团队}}",
+      "groups": "{count, plural, one {# 个群组} other {# 个群组}}",
+      "list_comma": "{before}、{next}",
+      "list_and": "{before}和{last}",
+      "users_heading": "用户（{count}）",
+      "teams_heading": "团队（{count}）",
+      "teams_heading_after": "团队（{count}）",
+      "groups_heading": "群组（{count}）",
+      "groups_heading_after": "群组（{count}）"
+    },
     "partner_list": {
       "heading": "合作伙伴（{count}）",
       "team_heading": "{teamName}（{count}）",

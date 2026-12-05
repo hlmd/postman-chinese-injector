@@ -18,7 +18,8 @@
         "save": "保存",
         "delete": "删除",
         "cancel": "取消",
-        "create": "创建"
+        "create": "创建",
+        "view_more_actions": "查看更多操作"
       },
       "add_desciption_prompt": "单击此处添加描述",
       "conflict_message": "自你上次打开以来，此包已被修改。"

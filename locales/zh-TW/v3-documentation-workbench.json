@@ -94,8 +94,8 @@
       "json": "JSON",
       "xml": "XML",
       "html": "HTML",
-      "binary_base64": "Binary (Base64)",
-      "binary_hex": "Binary (Hexadecimal)"
+      "binary_base64": "二進位（Base64）",
+      "binary_hex": "二進位（十六進位制）"
     },
     "examples": {
       "messages_sent": "已傳送的訊息",

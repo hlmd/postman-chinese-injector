@@ -10,6 +10,13 @@
     "tags_group": "標籤",
     "create_status": "建立狀態 <0>“{name}”</0>",
     "create_tag": "建立 <0>\"{name}\"</0>",
-    "status_updated": "狀態標籤已更新為“{name}”。"
+    "status_updated": "狀態標籤已更新為“{name}”。",
+    "custom_status_modal": {
+      "heading": "建立自訂狀態",
+      "emoji_button_aria_label": "選擇表情",
+      "status_input_placeholder": "輸入狀態",
+      "cancel_button_label": "取消",
+      "create_button_label": "建立"
+    }
   }
 }

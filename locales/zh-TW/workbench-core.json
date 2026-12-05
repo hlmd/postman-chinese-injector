@@ -194,7 +194,9 @@
       "vault_inaccessible": "保險庫無法訪問",
       "vault_inaccessible_hint": "請解鎖保險庫以檢視和使用此金鑰。",
       "signin_required": "登入後才能解析此金鑰",
-      "desktop_only": "此金鑰僅在 Postman 桌面端可解析"
+      "update_required": "請更新 Postman 以登入 {provider}",
+      "desktop_only": "此金鑰僅在 Postman 桌面端可解析",
+      "update_desktop_agent": "請更新 Desktop Agent 以使用此金鑰"
     },
     "action": {
       "sign_in_on_device": "在此裝置上登入",

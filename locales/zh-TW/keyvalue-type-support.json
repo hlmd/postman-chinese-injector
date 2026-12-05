@@ -15,6 +15,7 @@
     "pattern": "圖案",
     "pattern_placeholder": "[a-zA-Z0-9._%+-]",
     "pattern_info": "設定格式後無法使用",
+    "pattern_error": "無效的 JS 正規表示式",
     "min_length": "最小長度",
     "min_length_placeholder": "<=x",
     "max_length": "最大長度",
@@ -52,5 +53,11 @@
     "placeholder": "進入",
     "helper_text": "貼上多個，以逗號分隔",
     "duplicate_error": "該值已經存在"
+  },
+  "type_save": {
+    "error_toast": {
+      "title": "型別未儲存",
+      "description": "無法儲存你對型別的更改。請再次儲存以重試。"
+    }
   }
 }

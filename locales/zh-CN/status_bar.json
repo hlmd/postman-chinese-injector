@@ -350,6 +350,9 @@
   "reset_layout": {
     "label": "重置布局"
   },
+  "toggle_layouts": {
+    "label": "布局选项"
+  },
   "tools_menu": {
     "label": "工具"
   },

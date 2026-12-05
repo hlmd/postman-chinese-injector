@@ -89,6 +89,30 @@
         "body": "在恢复访问之前，您将无法访问监控详细信息。请联系您的团队管理员寻求帮助。"
       }
     },
+    "run_limit_error": {
+      "title": "监控已暂停",
+      "free_body": "你已达到免费计划的上限。请升级以恢复监控。",
+      "paid_manage_body": "请开启按量付费或购买额度包以恢复监控。",
+      "paid_upgrade_body": "升级计划以运行更多监控。",
+      "paid_ask_admin_body": "请联系管理员开启按量付费或购买额度包以恢复监控。",
+      "upgrade": "升级",
+      "manage": "管理",
+      "upgrade_heading": "升级以保持监控持续运行",
+      "manage_modal": {
+        "title": "管理账单",
+        "description": "由于已达到计划上限，你的监控已暂停。请选择继续监控的方式。",
+        "payg": {
+          "title": "开启按量付费",
+          "point_1": "超出团队每月上限后监控仍可继续运行。",
+          "point_2": "额外用量将在账单周期结束时计费。"
+        },
+        "blocks": {
+          "title": "购买额度包",
+          "point_1": "通过监控额度包提高团队的每月上限。",
+          "point_2": "添加到订阅中的额度包将随计划一并计费。"
+        }
+      }
+    },
     "user_visible_action": {
       "update": "编辑了此监控",
       "update_roles": "已编辑此监控上的角色",
@@ -602,6 +626,7 @@
         "environment": "环境",
         "iteration_data": "数据"
       },
+      "open_in_panel": "在面板中打开",
       "environment_preview": {
         "save": "保存",
         "saving": "正在保存...",
@@ -617,6 +642,7 @@
         "unavailable": "此环境在此工作区中不可用。",
         "vault_value_warning": "监控无法使用本地保险库中的值，请改为关联 Shared Vault 密钥。",
         "unshared_value_warning": "未共享的值仅对你本地可见。共享此值后监控才能使用它。",
+        "empty_value_warning": "已定义，但值为空。",
         "save_confirm_modal": {
           "title": "确认",
           "description": "更新此环境也会影响其他使用它的实体和服务。确定要继续吗？",
@@ -653,6 +679,28 @@
       "multiple_requests": "缺少文件的请求",
       "multiple_requests_info": "这些请求使用了本地文件，请上传以避免监控运行期间发生错误。"
     }
+  },
+  "quick_create": {
+    "heading": "创建监控",
+    "intro": "使用监控按计划运行此请求，并将运行结果发送到已配置的通知渠道。你之后可以进一步编辑和自定义。",
+    "intro_many": "使用监控按计划运行这些请求，并将运行结果发送到已配置的通知渠道。你之后可以进一步编辑和自定义。",
+    "request_to_monitor": "要监控的请求",
+    "requests_to_monitor": "要监控的请求（{count}）",
+    "open_request": "在新标签页中打开",
+    "name_default": "{host} 的监控",
+    "schedule": "计划",
+    "checks": "检查项",
+    "checks_info": "将作为测试添加到请求中。任一检查项失败，监控运行即失败。",
+    "checks_info_many": "将作为测试添加到每个请求中。任一检查项失败，监控运行即失败。",
+    "status_code_check": "状态码为",
+    "response_time_check": "响应时间低于",
+    "response_time_unit": "ms",
+    "whole_number_error": "请输入整数",
+    "cancel": "取消",
+    "confirm": "确认",
+    "retry": "重试",
+    "offline": "恢复联网后即可创建监控。",
+    "create_error": "无法创建监控，请重试。"
   },
   "delete_confirmation": {
     "monitor": "删除监控",
@@ -1036,25 +1084,10 @@
       "debug_prompt": "帮我调试并修复监控 {name} 最近一次运行中的错误和失败。",
       "debug_prompt_multiple": "帮我调试并修复以下监控最近一次运行中的错误和失败：{names}。"
     },
-    "usage": {
-      "stopped_title": "你的监控已停止运行！",
-      "free_body": "你本月已达到免费计划的监控调用上限。立即升级即可恢复监控。",
-      "free_member_body": "你本月已达到免费计划的监控调用上限。请联系管理员升级计划以恢复监控。",
-      "paid_body": "你已达到付费计划的上限，且未开启按量付费。开启后即可立即恢复监控。",
-      "paid_member_body": "你已达到付费计划的上限，且未开启按量付费。请联系管理员开启以恢复监控。",
-      "plan_limit_body": "你本月已达到当前计划的监控调用上限。立即升级即可恢复监控。",
-      "plan_limit_member_body": "你本月已达到当前计划的监控调用上限。请联系管理员升级计划以恢复监控。",
-      "upgrade_heading": "升级以保持监控运行"
-    },
     "actions": {
       "debug_with_ai": "使用 AI 调试",
       "view_failed_run": "查看失败的运行",
-      "view_monitors": "查看监控",
-      "upgrade_plan": "升级计划",
-      "start_trial": "开始试用",
-      "turn_on_pay_as_you_go": "开启按量付费",
-      "manage_billing": "管理账单",
-      "contact_admin": "联系管理员"
+      "view_monitors": "查看监控"
     }
   },
   "monitoring_usage": {

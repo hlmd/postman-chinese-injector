@@ -925,7 +925,8 @@
       "body_or_url": "請求請求體 / 請求 URL",
       "headers": "請求頭"
     },
-    "var_validation_msg": "使用變數來保證敏感資料的安全。"
+    "var_validation_msg": "使用變數來保證敏感資料的安全。",
+    "auth_item_options_button": "檢視更多操作"
   },
   "headers_editor": {
     "preview_header_warning": "這是重複的標頭，將被您新增的 {headerKey} 標頭覆蓋。",
@@ -1443,9 +1444,13 @@
       "title": "直播會話",
       "subtitle": "與您的隊友即時協作。",
       "start": "開始",
+      "start-session": "開始即時會話",
       "end": "結束",
+      "end-session": "結束即時會話",
       "leave": "離開",
+      "leave-session": "離開即時會話",
       "copy-link": "複製連結",
+      "copy-session-link": "複製會話連結",
       "start-toast": {
         "success": {
           "title": "直播會話已開始",

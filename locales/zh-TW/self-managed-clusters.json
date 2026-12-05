@@ -40,7 +40,8 @@
     "unavailableWorkspaceTooltip": "該工作區可能是私有或已被刪除。您無權訪問其詳細資訊。",
     "created_by": "建立者：",
     "created_on": "建立於",
-    "modified_on": "修改於"
+    "modified_on": "修改於",
+    "runner_actions": "執行器操作"
   },
   "dropdown": {
     "rotate_key": "輪換金鑰",
@@ -101,7 +102,8 @@
       "install_title": "安裝執行器",
       "update_title": "已更新執行器金鑰",
       "next_button": "下一步：安裝執行器 →",
-      "edit_title": "編輯執行器"
+      "edit_title": "編輯執行器",
+      "close_button": "關閉"
     },
     "form": {
       "name_label": "姓名",

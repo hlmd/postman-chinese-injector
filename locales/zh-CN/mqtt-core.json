@@ -57,7 +57,7 @@
           "expiry_interval": {
             "label": "消息过期间隔",
             "placeholder": "添加间隔",
-            "unit": "ms"
+            "unit": "毫秒"
           },
           "content_type": {
             "label": "内容类型",

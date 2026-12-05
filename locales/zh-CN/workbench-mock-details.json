@@ -94,6 +94,7 @@
     "copy_url": "复制 URL",
     "copy_url_tooltip": "复制模拟服务器 URL",
     "view_collection_docs": "查看集合文档",
+    "view_collection_docs_error": "无法打开集合文档，请重试。",
     "inactive_mock_collection_deleted": "由于关联的集合已被删除，无法访问此文档。",
     "inactive_mock_collection_not_accessible": "由于关联的集合不可访问，此文档无法访问。",
     "offline_error": "恢复联网后即可执行此操作。",

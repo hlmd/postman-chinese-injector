@@ -21,5 +21,13 @@
     "confirm": "删除",
     "summary_label": "{count, plural, one {# 个规范} other {# 个规范}}",
     "summary_note": "删除后无法恢复"
+  },
+  "dependency_actions": {
+    "update": {
+      "label": "更新"
+    },
+    "delete": {
+      "label": "删除"
+    }
   }
 }
