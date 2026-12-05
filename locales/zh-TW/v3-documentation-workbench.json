@@ -66,9 +66,9 @@
   },
   "http": {
     "body": {
-      "raw_tab": "raw ({language})",
-      "schema_tab": "Schema",
-      "raw_label": "raw ({language})"
+      "raw_tab": "原始（{language}）",
+      "schema_tab": "架構",
+      "raw_label": "原始（{language}）"
     }
   },
   "examples": {
@@ -90,7 +90,7 @@
       "json": "JSON"
     },
     "content_types": {
-      "text": "Text",
+      "text": "文字",
       "json": "JSON",
       "xml": "XML",
       "html": "HTML",

@@ -170,7 +170,7 @@
     "options": {
       "api_key": "API 密钥",
       "access_token": "访问令牌",
-      "webhook_url": "Webhook URL",
+      "webhook_url": "Webhook 地址",
       "toasters": {
         "title": "会话已暂停",
         "is_interceptor_session": "已通过拦截器拦截的请求将继续显示在会话中。",

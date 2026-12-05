@@ -429,7 +429,7 @@
         "tokenPlaceholder": "例如 12345678-90ab-cdef-1234-567890abcdef",
         "tokenHelper": "輸入 Splunk 提供的 HEC 令牌。",
         "tokenRequired": "請輸入 HEC 令牌",
-        "hostLabel": "Splunk HEC URL",
+        "hostLabel": "Splunk HEC 地址",
         "hostPlaceholder": "例如 https://http-inputs-acme.splunkcloud.com",
         "hostHelper": "輸入 Splunk HEC URL。",
         "hostErrors": {

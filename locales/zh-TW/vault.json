@@ -171,10 +171,10 @@
             "label": "Vault 認證掛載路徑"
           },
           "roleId": {
-            "label": "Role ID"
+            "label": "角色 ID"
           },
           "secretId": {
-            "label": "Secret ID"
+            "label": "金鑰 ID"
           }
         }
       },

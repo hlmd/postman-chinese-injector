@@ -136,7 +136,7 @@
           "none_placeholder": "此请求没有请求体",
           "beautify_code": "美化",
           "type_selector": {
-            "none": "none",
+            "none": "无",
             "form_data": "form-data",
             "url_encoded": "x-www-form-urlencoded",
             "raw": "raw",

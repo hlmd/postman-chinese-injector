@@ -12,7 +12,7 @@
       "share_button": "分享",
       "copy_share_link": "複製分享連結",
       "copied_share_link": "已複製分享連結",
-      "copy_webhook_url": "Webhook URL",
+      "copy_webhook_url": "Webhook 地址",
       "copy_invoke_link": "複製呼叫連結",
       "copied_invoke_link": "已複製呼叫連結",
       "copy_error_toast": "無法複製 webhook 連結",

@@ -141,7 +141,7 @@
     },
     "cluster-watcher": {
       "page_title": "已连接的 Cluster Watcher 账户",
-      "breadcrumb_label": "Cluster Watcher"
+      "breadcrumb_label": "集群监视器"
     },
     "workspace": {
       "page_title": "已连接的 Postman 工作区账户",

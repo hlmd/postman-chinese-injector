@@ -35,7 +35,7 @@
     },
     "code_block": {
       "dialog_label": "编辑代码块",
-      "frontmatter": "Frontmatter",
+      "frontmatter": "前置元数据",
       "language_label": "代码块语言",
       "plain_text": "纯文本"
     },

@@ -419,7 +419,7 @@
     "spec_collection_failed": "無法根據該規範生成集合",
     "collection_monitor_select": "請選擇要監控的集合。",
     "multi_protocol_beta_banner": {
-      "beta_badge": "Beta",
+      "beta_badge": "測試版",
       "description": "<0></0> 對包含 <1>GraphQL</1> 和 <2>gRPC</2> 請求的集合的支援目前處於 Beta 階段。"
     },
     "collection_version_tag": "集合標籤",
@@ -640,7 +640,7 @@
         "no_create_permission": "你沒有在此工作區中建立環境的權限。",
         "load_error": "無法載入此環境。",
         "unavailable": "此環境在此工作區中不可用。",
-        "vault_value_warning": "監控無法使用本地保險庫中的值，請改為關聯 Shared Vault 金鑰。",
+        "vault_value_warning": "監控無法使用本地保險庫中的值，請改為關聯共享保險庫金鑰。",
         "unshared_value_warning": "未共享的值僅對你本地可見。共享此值後監控才能使用它。",
         "empty_value_warning": "已定義，但值為空。",
         "save_confirm_modal": {
@@ -1004,7 +1004,7 @@
     "command_instruction": "在終端中複製並執行此命令"
   },
   "agent_automation": {
-    "beta_label": "Beta",
+    "beta_label": "測試版",
     "menu": {
       "title": "Agent 自動化",
       "group_automations": "自動化",

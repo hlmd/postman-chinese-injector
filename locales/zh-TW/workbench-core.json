@@ -296,7 +296,7 @@
       "badge": {
         "user": "使用者",
         "current_user": "{name}（你）",
-        "agent": "Agent"
+        "agent": "智慧體"
       },
       "search_placeholder": "按操作、定位器或來源篩選",
       "clear": "清空",

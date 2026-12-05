@@ -19,7 +19,7 @@
         "heading": "启用 Live Insights",
         "description": "Live Insights 可让您实时监控 API 性能，并快速排查问题。<Link><Text>了解更多</Text></Link>",
         "enable_now_button": "立即启用",
-        "alpha": "alpha",
+        "alpha": "内测版",
         "system_compatibility": {
           "heading": "检查系统兼容性",
           "requirements": {

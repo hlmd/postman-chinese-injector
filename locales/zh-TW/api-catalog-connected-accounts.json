@@ -141,7 +141,7 @@
     },
     "cluster-watcher": {
       "page_title": "已連線的 Cluster Watcher 帳戶",
-      "breadcrumb_label": "Cluster Watcher"
+      "breadcrumb_label": "叢集監視器"
     },
     "workspace": {
       "page_title": "已連線的 Postman 工作區帳戶",

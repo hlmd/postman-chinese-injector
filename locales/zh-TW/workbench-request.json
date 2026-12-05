@@ -136,7 +136,7 @@
           "none_placeholder": "此請求沒有請求體",
           "beautify_code": "美化",
           "type_selector": {
-            "none": "none",
+            "none": "無",
             "form_data": "form-data",
             "url_encoded": "x-www-form-urlencoded",
             "raw": "raw",

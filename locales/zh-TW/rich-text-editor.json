@@ -35,7 +35,7 @@
     },
     "code_block": {
       "dialog_label": "編輯程式碼塊",
-      "frontmatter": "Frontmatter",
+      "frontmatter": "前置後設資料",
       "language_label": "程式碼塊語言",
       "plain_text": "純文字"
     },

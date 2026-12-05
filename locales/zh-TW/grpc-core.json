@@ -450,7 +450,7 @@
       "choose_file": "選擇一個檔案",
       "protobuf_url": {
         "placeholder": "輸入 URL",
-        "label": "Protobuf URL",
+        "label": "Protobuf 地址",
         "error": "無效 URL"
       },
       "import_paths": {

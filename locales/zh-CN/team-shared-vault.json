@@ -6,7 +6,7 @@
   "settings_page": {
     "heading": "共享保险库",
     "description": "安全地与团队共享敏感数据。除公开工作区外，共享保险库在每个工作区中默认可用。可按工作区单独覆盖设置，以贯彻最小权限原则。",
-    "toast_enabled": "已为团队开启 Shared Vault。",
+    "toast_enabled": "已为团队开启共享保险库。",
     "button_switch_on": "打开",
     "tabs": {
       "workspaces": "工作区",
