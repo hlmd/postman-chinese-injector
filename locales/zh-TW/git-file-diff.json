@@ -4,6 +4,8 @@
   },
   "error": "無法載入此檔案的更改。",
   "retry": "重試",
+  "git_not_installed": "安裝 Git 以檢視此檔案的更改。",
+  "install_git": "安裝 Git",
   "no_changes": "此檔案沒有未提交的更改。",
   "file_not_shown_binary": "此檔案是二進位檔案，無法顯示。",
   "file_not_shown_encoding": "此檔案不是 UTF-8 文字，無法顯示。",

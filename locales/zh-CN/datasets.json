@@ -64,6 +64,16 @@
       "mysql": "MySQL",
       "postgres": "PostgreSQL",
       "redis": "Redis"
+    },
+    "input_label": {
+      "local_file": "文件",
+      "remote_file": "URL"
+    },
+    "segment_label": {
+      "username": "用户名",
+      "host": "主机",
+      "port": "端口",
+      "database": "数据库"
     }
   },
   "cartographer": {
@@ -658,6 +668,7 @@
     "tabs": {
       "query": "查询",
       "authorization": "身份验证",
+      "visualize": "可视化",
       "settings": "设置"
     },
     "query_editor": {
@@ -693,6 +704,7 @@
     "response": {
       "heading": "响应",
       "view_tab": "视图",
+      "visualize_tab": "可视化",
       "empty": "运行查询以查看数据",
       "clear": "清除响应",
       "nothing_to_clear": "没有可清除的响应。",
@@ -746,6 +758,142 @@
         "failed": {
           "heading": "查询失败"
         }
+      }
+    },
+    "visualize": {
+      "add_button": "添加可视化",
+      "no_result": "运行查询以可视化数据",
+      "chart_label": "图表 {index}",
+      "chart_aria_label": "图表",
+      "null_category": "（空）",
+      "tooltip": {
+        "named_value": "{name}：{value}",
+        "cell": "{category} · {group}"
+      },
+      "copy_title": "{title} 副本",
+      "editor": {
+        "rename_tooltip": "重命名",
+        "name_input_label": "可视化名称",
+        "duplicate": "复制可视化",
+        "delete": "删除可视化"
+      },
+      "prompt": {
+        "heading": "可视化数据",
+        "description": "配置可视化样式，将返回的数据可视化",
+        "suggest_button": "推荐图表"
+      },
+      "types": {
+        "bar": "柱状图",
+        "line": "折线图",
+        "area": "面积图",
+        "radar": "雷达图",
+        "scatter": "散点图",
+        "heatmap": "热力图",
+        "pie": "饼图",
+        "polar": "极地面积图",
+        "counter": "计数器"
+      },
+      "type_requirements": {
+        "numeric": "需要一个数值列",
+        "heatmap": "需要三列，其中一列为数值列"
+      },
+      "type_select": {
+        "label": "图表类型",
+        "placeholder": "搜索样式",
+        "suggest_option": "推荐图表"
+      },
+      "config": {
+        "style": "样式",
+        "orientation": "方向",
+        "orientation_label": "柱形方向",
+        "orientation_vertical": "纵向",
+        "orientation_horizontal": "横向",
+        "title": "标题",
+        "title_placeholder": "图表标题",
+        "title_label": "图表标题",
+        "stacked": "堆叠",
+        "data_labels": "显示数据标签",
+        "value": "值",
+        "value_placeholder": "选择一个数值列",
+        "counter_value_label": "计数值列",
+        "counter_value_placeholder": "统计行数",
+        "value_label": "值列",
+        "value_name": "值名称",
+        "legend_title": "图例标题",
+        "category": "类别",
+        "category_label": "类别列",
+        "group": "分组",
+        "group_label": "分组列",
+        "column_placeholder": "选择一列",
+        "series": "系列",
+        "series_placeholder": "选择数值列",
+        "series_empty": "没有数值列",
+        "series_label": "值系列",
+        "size": "大小",
+        "size_placeholder": "固定大小",
+        "size_label": "大小列",
+        "sort": "类别排序",
+        "sort_none": "原始顺序",
+        "sort_asc": "升序",
+        "sort_desc": "降序",
+        "shared_color": "部分系列使用了相同的颜色，无法区分。请为每个系列设置不同的颜色。",
+        "show_legend": "显示图例",
+        "category_axis_title": "类别轴标签",
+        "group_axis_title": "分组轴标签",
+        "value_axis_title": "值轴标签",
+        "value_axis_placeholder": "值轴",
+        "category_axis_placeholder": "类别轴"
+      },
+      "series": {
+        "color_label": "{column} 的颜色：{color}",
+        "color_auto": "自动",
+        "color_custom": "自定义颜色…",
+        "colors": {
+          "blue": "蓝色",
+          "yellow": "黄色",
+          "pink": "粉色",
+          "green": "绿色",
+          "purple": "紫色",
+          "red": "红色"
+        },
+        "data_labels": "显示数据标签",
+        "data_labels_label": "显示 {column} 的数据标签",
+        "label_label": "{column} 的名称",
+        "duplicate": "复制系列",
+        "duplicate_label": "复制 {column}",
+        "copy_label": "{name} 副本",
+        "remove": "移除系列",
+        "remove_label": "移除 {column}"
+      },
+      "body": {
+        "no_numeric": "没有可绘制的数值列",
+        "select_columns": "选择要绘制的列",
+        "plotting": "正在绘制结果…",
+        "missing_one": "列“{column}”不在当前结果中",
+        "missing_many": "{count} 个已配置的列不在当前结果中",
+        "heatmap_duplicates": "{count, plural, one {# 行重复填充了单元格} other {# 行重复填充了单元格}}，因此热力图仅显示每个单元格的第一行。请按这两列对查询进行分组。",
+        "crowded": "{count} 个类别难以逐一阅读。请让查询仅返回前 {limit} 个，以便绘制图表。",
+        "truncated": {
+          "categories": "仅绘制了 {count} 个类别中的前 {limit} 个。请让查询返回更少的行以全部绘制。",
+          "points": "仅绘制了 {count} 个数据点中的前 {limit} 个。请让查询返回更少的行以全部绘制。",
+          "cells": "仅绘制了热力图的前 {limit} 列和前 {limit} 行。请将查询分组为更少的单元格以全部绘制。"
+        },
+        "unsupported": "无法显示此图表",
+        "unsupported_detail": "它可能来自较新版本的 Postman，或包含当前版本无法识别的设置。"
+      },
+      "preview": {
+        "unconfigured": "未配置可视化样式",
+        "configure_button": "可视化响应",
+        "edit": "编辑可视化",
+        "edit_named": "编辑 {name}",
+        "full_screen": "全屏",
+        "full_screen_named": "全屏显示 {name}",
+        "exit_full_screen": "退出全屏",
+        "switch": "切换可视化",
+        "export": "导出图表或数据",
+        "export_png": "下载图表（PNG）",
+        "copy_image": "复制图表到剪贴板",
+        "export_csv": "下载数据（CSV）"
       }
     }
   },

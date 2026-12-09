@@ -45,7 +45,8 @@
   },
   "address_bar": {
     "provider_list_label": "提供商",
-    "model_list_label": "模型"
+    "model_list_label": "模型",
+    "provider_placeholder": "选择提供商或输入 URL"
   },
   "errors": {
     "model_not_selected": "选择发送 AI 请求的模型。"

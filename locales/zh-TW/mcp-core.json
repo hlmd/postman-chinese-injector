@@ -397,5 +397,8 @@
     "pin_preview": "固定應用，使新事件不會替換它",
     "return_to_pinned_app": "返回已固定的應用",
     "unpin_preview": "取消固定應用"
+  },
+  "json_schema": {
+    "array_item_aria_label": "{name}，第 {position} 項"
   }
 }

@@ -24,6 +24,7 @@
   },
   "example_message_button": {
     "text": "使用示例消息",
+    "options_label": "从示例中选择消息",
     "examples_popover": {
       "error": {
         "text": "无法从示例加载消息。",
@@ -170,7 +171,10 @@
   },
   "status_code": {
     "label": "状态码",
-    "label_with_colon": "状态码："
+    "label_with_colon": "状态码：",
+    "select": {
+      "label": "状态码"
+    }
   },
   "results": {
     "save_example": {
@@ -290,6 +294,7 @@
     }
   },
   "method_combobox": {
+    "label": "方法",
     "footer": {
       "fetching": {
         "text": "加载服务器反射。"

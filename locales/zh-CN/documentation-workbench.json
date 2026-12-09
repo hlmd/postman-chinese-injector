@@ -46,6 +46,7 @@
           },
           "claim_error": {
             "not_admin": "只有团队管理员可以认领这些文档。",
+            "not_publisher": "只有发布这些文档的用户才能认领它们。",
             "already_claimed": "这些文档已被认领。",
             "generic": "无法发起认领，请重试。"
           },

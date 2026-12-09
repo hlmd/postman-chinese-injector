@@ -25,6 +25,8 @@
     "connecting": "正在連線...",
     "local_view": "本地檢視",
     "local_mode": "本地模式",
+    "git_not_installed": "安裝 Git 以切換分支",
+    "install_git": "安裝 Git",
     "switch_to": "切換到",
     "postman_cloud": "Postman 雲",
     "switch_to_cloud_failed": "切換到雲端檢視失敗",

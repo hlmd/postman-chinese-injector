@@ -1,0 +1,15 @@
+{
+  "run_metadata_filter": {
+    "aria_label": "執行後設資料篩選器",
+    "all_label": "所有執行後設資料",
+    "selected_count": "{count, plural, one {# 個後設資料篩選條件} other {# 個後設資料篩選條件}}",
+    "search_empty_message": "未找到執行後設資料",
+    "limit_note": "最多同時使用 {max} 個篩選條件",
+    "empty_tooltip": "尚未傳送執行後設資料",
+    "not_available_tooltip": "執行後設資料篩選暫不可用",
+    "error_tooltip": "執行後設資料載入失敗",
+    "empty_aria_label": "執行後設資料篩選器不可用，尚未傳送執行後設資料",
+    "not_available_aria_label": "執行後設資料篩選器不可用，執行後設資料篩選暫不可用",
+    "error_aria_label": "執行後設資料篩選器不可用，執行後設資料載入失敗"
+  }
+}

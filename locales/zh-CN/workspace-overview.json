@@ -457,6 +457,7 @@
       "contact_your_team_admin": "有关启用合作伙伴工作区的详情，请联系您的团队管理员。",
       "heading": "谁可以访问此工作区？",
       "team_visibility_disabled_text": "您需要加入某个团队才能创建团队工作区。",
+      "partner_visibility_no_team_text": "您需要加入团队才能创建合作伙伴工作区。",
       "developer_role_required_text": "您需要在团队中拥有开发者角色才能选择此选项。",
       "private_visibility_disabled_text": "升级到 {enterprisePlanName} 方案，以与成员进行私密协作。",
       "partner_visibility_disabled_text": "升级您的方案以与外部合作伙伴协作。",

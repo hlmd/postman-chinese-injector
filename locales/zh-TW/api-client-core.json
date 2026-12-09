@@ -1445,6 +1445,7 @@
       "subtitle": "與您的隊友即時協作。",
       "start": "開始",
       "start-session": "開始即時會話",
+      "starting-session": "正在開始即時會話…",
       "end": "結束",
       "end-session": "結束即時會話",
       "leave": "離開",

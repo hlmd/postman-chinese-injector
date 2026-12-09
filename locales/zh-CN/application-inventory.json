@@ -1,0 +1,286 @@
+{
+  "scorecard_view": {
+    "switch_label": "记分卡视图",
+    "health": "健康状况",
+    "coverage": "覆盖率"
+  },
+  "scorecard_coverage": {
+    "heading": "覆盖率",
+    "loading_label": "正在加载覆盖率",
+    "sub_view_switch_label": "覆盖率来源",
+    "sub_view": {
+      "e2e": "E2E",
+      "unit": "单元"
+    },
+    "metric": {
+      "lines": "行",
+      "branches": "分支",
+      "statements": "语句",
+      "functions": "函数",
+      "final": "综合"
+    },
+    "stat_card": {
+      "covered_of_total_label": "已覆盖 {covered} / {total}",
+      "final_description": "行、语句、函数和分支覆盖率的平均值"
+    },
+    "as_of": {
+      "commit": "截至 {branch} 上的提交 {sha}，{time}",
+      "latest_report": "截至 {branch} 上的最新报告，{time}",
+      "exact_time_prefix": "报告时间：{time}"
+    },
+    "table": {
+      "squad_column": "小组",
+      "folders_column": "文件夹",
+      "lines_pct_column": "行 %",
+      "statements_pct_column": "语句 %",
+      "functions_pct_column": "函数 %",
+      "branches_pct_column": "分支 %",
+      "final_column": "综合",
+      "expand_button_label": "显示 {squad} 的 {count, plural, one {# 个文件夹} other {# 个文件夹}}",
+      "collapse_button_label": "隐藏 {squad} 的 {count, plural, one {# 个文件夹} other {# 个文件夹}}",
+      "no_folders": "此小组未报告任何文件夹。",
+      "empty_title": "未找到小组",
+      "empty_description": "此分支上还没有小组报告单元覆盖率。",
+      "unassigned_note": "不属于任何小组：已覆盖 {pct} 的行（{covered} / {total}）。",
+      "no_data_folders": "{count, plural, one {# 个文件夹无覆盖率数据} other {# 个文件夹无覆盖率数据}}"
+    },
+    "unit": {
+      "heading": "单元和组件覆盖率",
+      "trend_title": "按月综合覆盖率",
+      "trend_subtitle": "每月月末情况：该月最新报告中行、语句、函数和分支覆盖率的平均值。",
+      "trend_empty": "暂无月度历史记录。",
+      "trend_bar_label": "{month}：{pct}",
+      "description": "按小组统计的单元测试和组件测试的行、语句、函数和分支覆盖率。",
+      "squads_heading": "小组"
+    },
+    "error": {
+      "title": "覆盖率加载失败",
+      "description": "无法读取覆盖率报告。健康状况视图不受影响。",
+      "retry_button": "重试"
+    },
+    "empty": {
+      "title": "此分支尚未报告覆盖率",
+      "description": "覆盖率来自 CI 在测试运行后上传的报告。{branch} 上的运行上传报告后，将显示在此处。",
+      "no_branch_description": "覆盖率按分支显示，当前未选择分支。请选择一个有运行记录的分支以查看其覆盖率。"
+    },
+    "not_available": {
+      "title": "覆盖率暂不可用",
+      "description": "报告覆盖率的服务尚未部署到此环境。你的账户没有问题，请在下次发布后再来查看。"
+    },
+    "e2e": {
+      "heading": "端到端功能覆盖率",
+      "description": "根据 E2E 信号与风险雷达报告，列出哪些产品功能具有通过的端到端规范。这是功能覆盖率，而非行覆盖率。",
+      "loading_label": "正在加载端到端覆盖率",
+      "snapshot": {
+        "label": "快照 {date}，{days, plural, =0 {今天} one {# 天前} other {# 天前}}",
+        "unknown": "快照日期未知",
+        "stale_badge": "已过时",
+        "stale_label": "此快照已超过 {days} 天。报告可能已停止更新。"
+      },
+      "stat": {
+        "coverage": "功能覆盖率",
+        "features": "功能",
+        "covered": "已覆盖",
+        "areas_to_test": "待测试区域",
+        "missing": "缺失",
+        "quarantined": "已隔离",
+        "covered_to_test": "已覆盖 {covered} / {features} 个功能 · {toTest} 个待测试"
+      },
+      "trend": {
+        "title": "每周功能覆盖率",
+        "subtitle": "全公司范围，每周一个柱形。",
+        "empty": "暂无每周历史记录。",
+        "bar_label": "{week} 当周：{pct}"
+      },
+      "squads": {
+        "heading": "投入方向",
+        "squad_column": "小组",
+        "coverage_column": "覆盖率",
+        "areas_to_test_column": "待测试区域",
+        "missing_column": "缺失",
+        "quarantined_column": "已隔离",
+        "tier_column": "层级",
+        "rank_column": "#",
+        "view_features_label": "查看 {squad} 的功能",
+        "empty_title": "此快照中没有小组",
+        "empty_description": "报告中未列出此快照的任何小组。",
+        "caption": "低覆盖率 + 高未解决客户痛点优先 — 点击某行可打开该小组",
+        "coverage_cell": "{covered}/{features}",
+        "incidents_column": "事故",
+        "cue_column": "升级（CUE）",
+        "fully_covered_heading": "已完全覆盖",
+        "fully_covered_chip": "{squad} {covered}/{features}",
+        "no_features_note": "{count, plural, one {# 个小组} other {# 个小组}}尚未注册任何功能：{squads}。"
+      },
+      "features": {
+        "heading": "功能",
+        "crumb_all_squads": "所有小组",
+        "subtitle": "快照中共 {count, plural, one {# 个功能} other {# 个功能}}，缺口最大的排在前面。",
+        "feature_column": "功能",
+        "priority_column": "优先级",
+        "suggested_action_column": "行动项",
+        "empty_title": "未列出功能",
+        "empty_description": "报告中未列出此快照中 {squad} 的任何功能。",
+        "spec_status_column": "规范状态",
+        "evidence_column": "证据",
+        "evidence": "{count, plural, one {# 个信号} other {# 个信号}}",
+        "spec_status": {
+          "has_spec": "有规范",
+          "skipped_spec": "规范已跳过",
+          "no_spec": "无规范",
+          "with_critical": "{status} · 关键"
+        },
+        "spec_files_more": "另外 {count} 个",
+        "spec_files_fewer": "收起",
+        "spec_files_more_label": "显示 {feature} 的{count, plural, one {另外 # 个规范文件} other {另外 # 个规范文件}}",
+        "spec_files_fewer_label": "收起 {feature} 的规范文件",
+        "search_label": "查找功能",
+        "search_placeholder": "查找功能",
+        "search_empty_title": "没有匹配的功能",
+        "search_empty_description": "{squad} 中没有与“{query}”匹配的功能。",
+        "sources_column": "来源",
+        "origin_codebase": "代码库",
+        "origin_learning_center": "学习中心",
+        "origin_product_updates": "产品更新",
+        "origins_prefix": "来源：{origins}",
+        "open_link": "打开{label}",
+        "ref_pr_one": "PR",
+        "ref_pr_many": "PR",
+        "ref_jira_one": "Jira 问题",
+        "ref_jira_many": "Jira 问题",
+        "ref_incident_one": "事故",
+        "ref_incident_many": "事故",
+        "ref_announcement_one": "产品更新",
+        "ref_announcement_many": "产品更新",
+        "ref_group_toggle": "{count} 个{kind}",
+        "spec_skipped_critical": "已跳过的关键规范",
+        "spec_critical_tip": "“关键”= 该功能有正在运行的 @critical/@smoke（业务关键）规范作为保障。“已跳过的关键规范”= 存在业务关键规范，但已被隔离（无保护）。",
+        "spec_title": "此区域的规范状态。{explainer}",
+        "spec_open": "打开 {path}（{state}）",
+        "spec_running": "运行中",
+        "spec_skipped_marker": "已跳过",
+        "spec_more": "{count, plural, one {另外 # 个规范} other {另外 # 个规范}}",
+        "spec_more_skipped": " · {count} 个已跳过",
+        "priority_tip": "优先级仅对缺少有效规范的区域进行排序（已覆盖的区域不分配优先级）。“证据”指任何关联的事故或 CUE 升级，或者三个及以上关联信号。P0 = 高风险且有证据。P1 = 高风险（无证据），或规范已隔离（仅有已跳过的规范），或任意层级有证据。P2 = 其他所有情况。",
+        "priority_label": "优先级 {priority}",
+        "evidence_summary": "{count, plural, one {# 个信号} other {# 个信号}} · {open} 个未解决",
+        "evidence_more": "另外 {count} 个",
+        "evidence_open": "未解决",
+        "evidence_resolved": "已解决",
+        "evidence_enterprise": "企业版",
+        "evidence_ent_badge": "企业",
+        "evidence_votes": "▲{count}",
+        "evidence_dupes": "+{count}",
+        "evidence_dupes_tip": "另在{count, plural, one { # 个其他来源} other { # 个其他来源}}中报告",
+        "evidence_chip_label": "{source}：{ref}（{state}{enterprise}{votes}{dupes}）",
+        "evidence_no_link": "{label} — {title}（无可用链接）",
+        "evidence_link": "{label} — {title}",
+        "action_suggested": "建议",
+        "action_suggested_tip": "根据规范匹配自动建议。编辑 feature-registry.csv 以进行调整。",
+        "action_none": "在 feature-registry.csv 中添加指导"
+      },
+      "error": {
+        "title": "端到端覆盖率加载失败",
+        "description": "无法读取报告。健康状况视图不受影响。",
+        "retry_button": "重试"
+      },
+      "not_available": {
+        "title": "端到端覆盖率暂不可用",
+        "description": "提供该报告的服务尚未部署到此环境。在此期间，可打开完整报告查看。"
+      },
+      "empty": {
+        "title": "暂无端到端覆盖率数据",
+        "description": "尚未导入任何报告快照。导入后将显示在此处。"
+      },
+      "health": {
+        "healthy": "健康",
+        "needs_work": "需改进",
+        "critical": "严重",
+        "label": "覆盖率状态：{status}"
+      },
+      "signals": {
+        "trend_title": "客户痛点趋势",
+        "trend_subtitle": "每周信号量 · 3 个月内共 {total} 个信号",
+        "chart_label": "过去 {weeks} 周按来源统计的每周信号量",
+        "chart_week_row": "{week} 当周：{total} 个信号，其中企业版 {enterprise} 个",
+        "momentum_signals": "信号 · 近 4 周",
+        "momentum_enterprise": "企业版 · 近 4 周",
+        "momentum_delta": "较前 4 周 {pct}%",
+        "momentum_new": "较前 4 周为新增",
+        "momentum_flat": "与前 4 周持平",
+        "direction_up": "上升",
+        "direction_down": "下降",
+        "series_github": "GitHub",
+        "series_incidentio": "incident.io",
+        "series_slack": "Slack",
+        "series_cue": "CUE 升级",
+        "source_github": "GitHub 问题",
+        "source_incidentio": "incident.io 事故",
+        "source_slack": "Slack 报告",
+        "source_jira": "Jira 工单",
+        "source_jira_cue": "CUE 客户升级",
+        "source_other": "信号",
+        "trend_company_wide": " · 全公司"
+      },
+      "invest": {
+        "owner": "负责人 {owner}",
+        "owner_not_set": "未设置负责人",
+        "cue_enterprise": "（企业 {count}）",
+        "ranking_info": "小组按两个维度排名 — 覆盖率（最低优先）和未解决的客户痛点（未解决信号最多优先，其次是未解决事故最多）。两个排名相加，总和最低的排在最前，因此小组必须在两方面都薄弱才会位居榜首；若并列，则覆盖率更低者优先，其次是未解决痛点更多者优先。仅对已跟踪、有负责人且至少有一个功能的小组进行排名。",
+        "ranking_info_label": "小组排名方式",
+        "signals_info": "过去约 3 个月内与各小组关联的客户痛点信号：incident.io 事故和 CUE 客户升级（括号内为企业版层级的占比）。这些是总量，而不仅仅是当前未解决的数量。",
+        "footnote": "覆盖率 = 至少有一个正在运行（未跳过）规范的功能数 / 负责的功能数，四舍五入到整数百分比。80% 及以上为健康，50% 及以上为需改进，否则为严重。CUE 显示升级总数，括号内为企业版层级的占比。",
+        "hidden_note": "已隐藏 {count, plural, one {# 个} other {# 个}}没有负责人或没有规范/信号的小组。",
+        "open_squad_row": "打开 {squad}"
+      },
+      "em": {
+        "squad_label": "小组",
+        "squad_option_to_test": "{squad} — {count, plural, one {# 个区域} other {# 个区域}}待测试",
+        "squad_option_covered": "{squad} — 已完全覆盖",
+        "squad_option_none": "{squad} — 暂无功能",
+        "search_label": "查找功能",
+        "search_placeholder": "按名称或 ID 搜索所有小组…",
+        "search_clear": "清除搜索",
+        "search_heading": "搜索结果",
+        "search_count": "所有小组中有 {count, plural, one {# 个功能} other {# 个功能}}与“{query}”匹配",
+        "search_loading": "正在搜索所有小组的功能",
+        "search_none": "没有与“{query}”匹配的功能。请尝试其他关键词，或者该功能可能尚未登记。",
+        "search_squad_column": "小组",
+        "search_open_squad": "打开 {squad}",
+        "nothing_label": "无需测试的小组",
+        "fully_covered": "已完全覆盖",
+        "no_features": "未注册功能",
+        "no_features_tip": "这些小组在功能注册表中尚无任何条目，因此无从衡量。将其功能添加到注册表以跟踪覆盖率。",
+        "open_signals": "{count, plural, one {# 个未解决信号} other {# 个未解决信号}}",
+        "no_owner": "未设置负责人",
+        "owner": "负责人 {owner}",
+        "kpi_coverage": "E2E 覆盖率",
+        "kpi_coverage_caption": "已覆盖 {covered} / {features} · {toTest} 个待测试",
+        "kpi_coverage_none": "注册表中暂无功能",
+        "kpi_high_priority": "高优先级",
+        "kpi_high_priority_sub": "P0 / P1 待测试区域",
+        "kpi_enterprise": "企业版升级",
+        "kpi_incidents": "事故",
+        "kpi_open_resolved": "未解决 · {resolved} 个已解决",
+        "features_summary": "负责 {owned} 个 · {covered} 个有有效规范 · {toTest} 个待测试",
+        "features_summary_skipped": " · {count} 个已跳过的规范文件",
+        "features_none": "此团队尚未负责任何注册表功能。"
+      },
+      "org": {
+        "group_label": "组织筛选",
+        "all": "所有小组",
+        "count": "· {count, plural, one {# 个小组} other {# 个小组}}",
+        "coverage_title": "{org} E2E 覆盖率"
+      }
+    },
+    "subtitle": {
+      "e2e": "按小组统计的功能覆盖率，来自 {date} 的 E2E 信号与风险雷达快照。",
+      "e2e_no_date": "按小组统计的功能覆盖率，来自 E2E 信号与风险雷达快照。",
+      "unit": "{branch} 上按小组统计的单元和组件测试覆盖率，来自最新报告（{date}）。",
+      "unit_no_date": "{branch} 上按小组统计的单元和组件测试覆盖率，来自最新报告。"
+    }
+  },
+  "system_environment_selector": {
+    "label": "系统环境"
+  }
+}

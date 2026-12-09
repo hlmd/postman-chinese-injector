@@ -568,7 +568,8 @@
       "save_as_dataset_error": "資料集建立失敗",
       "save_as_dataset_no_permission": "你沒有在此工作區中建立資料集的權限。",
       "save_as_dataset_upgrade_required": "升級您的套餐，即可將資料檔案儲存為資料集。",
-      "save_as_dataset_upgrade_aria_label": "另存為資料集。升級您的套餐，即可將資料檔案儲存為資料集。"
+      "save_as_dataset_upgrade_aria_label": "另存為資料集。升級您的套餐，即可將資料檔案儲存為資料集。",
+      "cloud_file_read_failed": "無法從 Postman Cloud 讀取此資料檔案。請重試，或從您的計算機中選擇檔案。"
     },
     "dataset_compat": {
       "mixed_sources": "此<view>檢視</view>同時使用了本地和 Postman 雲端資料來源。請選擇僅使用一種資料來源的檢視。",
@@ -591,11 +592,8 @@
       "search_placeholder": "搜尋",
       "none_placeholder": "無",
       "selected_view_fallback": "已選檢視",
-      "clear": "清除",
-      "upload_datafile": "上傳資料檔案...",
       "accepted_formats": "CSV、JSON",
-      "selected_pill": "已選資料檔案",
-      "upload_dataset": "上傳資料集...",
+      "select_from_computer": "從計算機中選擇",
       "new_dataset_no_permission": "你沒有在此工作區中建立資料集的權限。",
       "no_datasets": "此工作區中還沒有資料集。",
       "no_views": "還沒有檢視。",
@@ -618,7 +616,16 @@
       "upgrade": {
         "heading": "升級後即可使用資料集和資料檔案",
         "description": "資料集和資料檔案可以為監控提供測試資料，兩者均為付費方案功能。升級方案即可開始使用。"
-      }
+      },
+      "tabs": {
+        "datasets": "資料集",
+        "datafiles": "資料檔案"
+      },
+      "no_datafiles": "此工作區中尚未上傳任何資料檔案。",
+      "datafiles_load_failed": "資料檔案載入失敗。請切換標籤頁重試。",
+      "datasets_load_failed": "資料集載入失敗。",
+      "local_file_badge": "本地檔案",
+      "reading_datafile": "正在讀取資料檔案"
     },
     "preview_panel": {
       "tabs": {

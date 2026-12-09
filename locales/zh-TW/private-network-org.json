@@ -179,6 +179,7 @@
   },
   "workspaces": {
     "addedTo": "新增到",
+    "addedToPrivateApiNetwork": "已新增到私有 API 網路",
     "privateApiNetwork": "私有 API 網路",
     "noEntitiesFound": "在此工作區中找不到實體",
     "collections": "收藏",

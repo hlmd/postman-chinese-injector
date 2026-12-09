@@ -13,5 +13,43 @@
   "edit_user_profile": {
     "edit_cover_photo": "編輯封面照片",
     "edit_profile_photo": "編輯頭像"
+  },
+  "account_settings": {
+    "email_change": {
+      "confirm_banner": {
+        "title": "確認是您本人",
+        "body": "我們現在將向您帳戶的信箱傳送一個 6 位驗證碼。"
+      },
+      "reload_to_verify": "請重新載入頁面，以通過驗證碼更改信箱。",
+      "modal": {
+        "heading": "輸入郵件中的驗證碼",
+        "sending": "正在傳送驗證碼...",
+        "description": "我們已向 <bold>{currentEmail}</bold> 傳送了一個 6 位驗證碼。輸入驗證碼即可將信箱更改為 <bold>{newEmail}</bold>。",
+        "code_label": "驗證碼",
+        "code_length_error": "請輸入 6 位驗證碼。",
+        "code_expired": "此驗證碼已過期。請傳送新的驗證碼以繼續。",
+        "send_new_code_button": "傳送新驗證碼",
+        "cant_access_inbox": "無法訪問此信箱？",
+        "cancel_button": "取消",
+        "confirm_button": "更改信箱",
+        "done_heading": "信箱已更新，請重新登入。",
+        "done_description": "您的帳戶現在使用 <bold>{newEmail}</bold>。為了您的安全，我們已在所有裝置上將您退出登入。",
+        "sign_in_button": "重新登入"
+      },
+      "errors": {
+        "otp_invalid": "驗證碼不正確。{count, plural, one {還剩 # 次機會。} other {還剩 # 次機會。}}",
+        "otp_invalid_generic": "驗證碼不正確。請檢查郵件後重試。",
+        "rate_limited": "嘗試次數過多。請稍後再試。",
+        "email_taken": "該信箱已被使用。",
+        "invalid_email": "請輸入有效的信箱地址。",
+        "same_email": "這已經是您帳戶目前的信箱。",
+        "domain_not_allowed": "該信箱域名下的帳戶由某個組織管理。請使用其他信箱。",
+        "disposable_email": "請使用非一次性信箱地址。",
+        "managed_account": "您的帳戶信箱由組織管理，因此無法在此處更改。",
+        "session_expired": "您的會話已過期。請重新登入以更改信箱。",
+        "try_again": "暫時無法更改您的信箱。請過幾分鐘後重試。",
+        "generic": "出現錯誤，請重試。"
+      }
+    }
   }
 }

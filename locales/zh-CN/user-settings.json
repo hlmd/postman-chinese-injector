@@ -13,5 +13,43 @@
   "edit_user_profile": {
     "edit_cover_photo": "编辑封面照片",
     "edit_profile_photo": "编辑头像"
+  },
+  "account_settings": {
+    "email_change": {
+      "confirm_banner": {
+        "title": "确认是您本人",
+        "body": "我们现在将向您帐户的邮箱发送一个 6 位验证码。"
+      },
+      "reload_to_verify": "请重新加载页面，以通过验证码更改邮箱。",
+      "modal": {
+        "heading": "输入邮件中的验证码",
+        "sending": "正在发送验证码...",
+        "description": "我们已向 <bold>{currentEmail}</bold> 发送了一个 6 位验证码。输入验证码即可将邮箱更改为 <bold>{newEmail}</bold>。",
+        "code_label": "验证码",
+        "code_length_error": "请输入 6 位验证码。",
+        "code_expired": "此验证码已过期。请发送新的验证码以继续。",
+        "send_new_code_button": "发送新验证码",
+        "cant_access_inbox": "无法访问此邮箱？",
+        "cancel_button": "取消",
+        "confirm_button": "更改邮箱",
+        "done_heading": "邮箱已更新，请重新登录。",
+        "done_description": "您的帐户现在使用 <bold>{newEmail}</bold>。为了您的安全，我们已在所有设备上将您退出登录。",
+        "sign_in_button": "重新登录"
+      },
+      "errors": {
+        "otp_invalid": "验证码不正确。{count, plural, one {还剩 # 次机会。} other {还剩 # 次机会。}}",
+        "otp_invalid_generic": "验证码不正确。请检查邮件后重试。",
+        "rate_limited": "尝试次数过多。请稍后再试。",
+        "email_taken": "该邮箱已被使用。",
+        "invalid_email": "请输入有效的邮箱地址。",
+        "same_email": "这已经是您帐户当前的邮箱。",
+        "domain_not_allowed": "该邮箱域名下的帐户由某个组织管理。请使用其他邮箱。",
+        "disposable_email": "请使用非一次性邮箱地址。",
+        "managed_account": "您的帐户邮箱由组织管理，因此无法在此处更改。",
+        "session_expired": "您的会话已过期。请重新登录以更改邮箱。",
+        "try_again": "暂时无法更改您的邮箱。请过几分钟后重试。",
+        "generic": "出现错误，请重试。"
+      }
+    }
   }
 }

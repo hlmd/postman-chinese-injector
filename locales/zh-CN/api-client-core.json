@@ -1445,6 +1445,7 @@
       "subtitle": "与您的队友实时协作。",
       "start": "开始",
       "start-session": "开始实时会话",
+      "starting-session": "正在开始实时会话…",
       "end": "结束",
       "end-session": "结束实时会话",
       "leave": "离开",

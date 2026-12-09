@@ -46,6 +46,7 @@
           },
           "claim_error": {
             "not_admin": "只有團隊管理員可以認領這些文件。",
+            "not_publisher": "只有發布這些文件的使用者才能認領它們。",
             "already_claimed": "這些文件已被認領。",
             "generic": "無法發起認領，請重試。"
           },

@@ -1,6 +1,8 @@
 {
   "no_changed_files": "沒有新的更改",
   "not_a_git_repository": "此資料夾不是 git 儲存庫。",
+  "git_not_installed": "未安裝 Git。安裝後即可檢視已更改的檔案、提交和切換分支。推送到 Postman Cloud 和從中拉取仍可正常使用。",
+  "install_git": "安裝 Git",
   "tree_aria_label": "已更改的檔案",
   "include_file_label": "將 {name} 包含在提交中",
   "git_status_aria_label": "Git 狀態：{status}",

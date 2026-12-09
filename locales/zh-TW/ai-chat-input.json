@@ -1,0 +1,9 @@
+{
+  "send_button": {
+    "aria_label": "傳送訊息"
+  },
+  "stop_button": {
+    "aria_label": "停止對話",
+    "tooltip": "停止對話以傳送新訊息"
+  }
+}

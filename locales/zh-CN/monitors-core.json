@@ -568,7 +568,8 @@
       "save_as_dataset_error": "数据集创建失败",
       "save_as_dataset_no_permission": "你没有在此工作区中创建数据集的权限。",
       "save_as_dataset_upgrade_required": "升级您的套餐，即可将数据文件保存为数据集。",
-      "save_as_dataset_upgrade_aria_label": "另存为数据集。升级您的套餐，即可将数据文件保存为数据集。"
+      "save_as_dataset_upgrade_aria_label": "另存为数据集。升级您的套餐，即可将数据文件保存为数据集。",
+      "cloud_file_read_failed": "无法从 Postman Cloud 读取此数据文件。请重试，或从您的计算机中选择文件。"
     },
     "dataset_compat": {
       "mixed_sources": "此<view>视图</view>同时使用了本地和 Postman 云端数据源。请选择仅使用一种数据源的视图。",
@@ -591,11 +592,8 @@
       "search_placeholder": "搜索",
       "none_placeholder": "无",
       "selected_view_fallback": "已选视图",
-      "clear": "清除",
-      "upload_datafile": "上传数据文件...",
       "accepted_formats": "CSV、JSON",
-      "selected_pill": "已选数据文件",
-      "upload_dataset": "上传数据集...",
+      "select_from_computer": "从计算机中选择",
       "new_dataset_no_permission": "你没有在此工作区中创建数据集的权限。",
       "no_datasets": "此工作区中还没有数据集。",
       "no_views": "还没有视图。",
@@ -618,7 +616,16 @@
       "upgrade": {
         "heading": "升级后即可使用数据集和数据文件",
         "description": "数据集和数据文件可以为监控提供测试数据，两者均为付费方案功能。升级方案即可开始使用。"
-      }
+      },
+      "tabs": {
+        "datasets": "数据集",
+        "datafiles": "数据文件"
+      },
+      "no_datafiles": "此工作区中尚未上传任何数据文件。",
+      "datafiles_load_failed": "数据文件加载失败。请切换标签页重试。",
+      "datasets_load_failed": "数据集加载失败。",
+      "local_file_badge": "本地文件",
+      "reading_datafile": "正在读取数据文件"
     },
     "preview_panel": {
       "tabs": {

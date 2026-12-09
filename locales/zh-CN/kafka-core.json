@@ -111,7 +111,8 @@
     "empty_title": "暂无 Topic",
     "empty_description": "列出所有 Topic 以从 Broker 中选择，或添加一个 Topic 进行流式传输",
     "broker_empty_title": "未找到 Topic",
-    "broker_empty_description": "此 Broker 未报告任何 Topic"
+    "broker_empty_description": "此 Broker 未报告任何 Topic",
+    "topic_input_aria_label": "主题"
   },
   "status": {
     "idle": "空闲",

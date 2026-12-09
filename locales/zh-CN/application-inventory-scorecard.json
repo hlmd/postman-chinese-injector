@@ -1,0 +1,15 @@
+{
+  "run_metadata_filter": {
+    "aria_label": "运行元数据筛选器",
+    "all_label": "所有运行元数据",
+    "selected_count": "{count, plural, one {# 个元数据筛选条件} other {# 个元数据筛选条件}}",
+    "search_empty_message": "未找到运行元数据",
+    "limit_note": "最多同时使用 {max} 个筛选条件",
+    "empty_tooltip": "尚未发送运行元数据",
+    "not_available_tooltip": "运行元数据筛选暂不可用",
+    "error_tooltip": "运行元数据加载失败",
+    "empty_aria_label": "运行元数据筛选器不可用，尚未发送运行元数据",
+    "not_available_aria_label": "运行元数据筛选器不可用，运行元数据筛选暂不可用",
+    "error_aria_label": "运行元数据筛选器不可用，运行元数据加载失败"
+  }
+}

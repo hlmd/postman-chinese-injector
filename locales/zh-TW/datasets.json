@@ -64,6 +64,16 @@
       "mysql": "MySQL",
       "postgres": "PostgreSQL",
       "redis": "Redis"
+    },
+    "input_label": {
+      "local_file": "檔案",
+      "remote_file": "URL"
+    },
+    "segment_label": {
+      "username": "使用者名稱",
+      "host": "主機",
+      "port": "埠",
+      "database": "資料庫"
     }
   },
   "cartographer": {
@@ -658,6 +668,7 @@
     "tabs": {
       "query": "查詢",
       "authorization": "身份驗證",
+      "visualize": "視覺化",
       "settings": "設定"
     },
     "query_editor": {
@@ -693,6 +704,7 @@
     "response": {
       "heading": "回應",
       "view_tab": "檢視",
+      "visualize_tab": "視覺化",
       "empty": "執行查詢以檢視資料",
       "clear": "清除回應",
       "nothing_to_clear": "沒有可清除的回應。",
@@ -746,6 +758,142 @@
         "failed": {
           "heading": "查詢失敗"
         }
+      }
+    },
+    "visualize": {
+      "add_button": "新增視覺化",
+      "no_result": "執行查詢以視覺化資料",
+      "chart_label": "圖表 {index}",
+      "chart_aria_label": "圖表",
+      "null_category": "（空）",
+      "tooltip": {
+        "named_value": "{name}：{value}",
+        "cell": "{category} · {group}"
+      },
+      "copy_title": "{title} 副本",
+      "editor": {
+        "rename_tooltip": "重新命名",
+        "name_input_label": "視覺化名稱",
+        "duplicate": "複製視覺化",
+        "delete": "刪除視覺化"
+      },
+      "prompt": {
+        "heading": "視覺化資料",
+        "description": "配置視覺化樣式，將返回的資料視覺化",
+        "suggest_button": "推薦圖表"
+      },
+      "types": {
+        "bar": "柱狀圖",
+        "line": "折線圖",
+        "area": "面積圖",
+        "radar": "雷達圖",
+        "scatter": "散點圖",
+        "heatmap": "熱力圖",
+        "pie": "餅圖",
+        "polar": "極地面積圖",
+        "counter": "計數器"
+      },
+      "type_requirements": {
+        "numeric": "需要一個數值列",
+        "heatmap": "需要三列，其中一列為數值列"
+      },
+      "type_select": {
+        "label": "圖表型別",
+        "placeholder": "搜尋樣式",
+        "suggest_option": "推薦圖表"
+      },
+      "config": {
+        "style": "樣式",
+        "orientation": "方向",
+        "orientation_label": "柱形方向",
+        "orientation_vertical": "縱向",
+        "orientation_horizontal": "橫向",
+        "title": "標題",
+        "title_placeholder": "圖表標題",
+        "title_label": "圖表標題",
+        "stacked": "堆疊",
+        "data_labels": "顯示資料標籤",
+        "value": "值",
+        "value_placeholder": "選擇一個數值列",
+        "counter_value_label": "計數值列",
+        "counter_value_placeholder": "統計行數",
+        "value_label": "值列",
+        "value_name": "值名稱",
+        "legend_title": "圖例標題",
+        "category": "類別",
+        "category_label": "類別列",
+        "group": "分組",
+        "group_label": "分組列",
+        "column_placeholder": "選擇一列",
+        "series": "系列",
+        "series_placeholder": "選擇數值列",
+        "series_empty": "沒有數值列",
+        "series_label": "值系列",
+        "size": "大小",
+        "size_placeholder": "固定大小",
+        "size_label": "大小列",
+        "sort": "類別排序",
+        "sort_none": "原始順序",
+        "sort_asc": "升序",
+        "sort_desc": "降序",
+        "shared_color": "部分系列使用了相同的顏色，無法區分。請為每個系列設定不同的顏色。",
+        "show_legend": "顯示圖例",
+        "category_axis_title": "類別軸標籤",
+        "group_axis_title": "分組軸標籤",
+        "value_axis_title": "值軸標籤",
+        "value_axis_placeholder": "值軸",
+        "category_axis_placeholder": "類別軸"
+      },
+      "series": {
+        "color_label": "{column} 的顏色：{color}",
+        "color_auto": "自動",
+        "color_custom": "自訂顏色…",
+        "colors": {
+          "blue": "藍色",
+          "yellow": "黃色",
+          "pink": "粉色",
+          "green": "綠色",
+          "purple": "紫色",
+          "red": "紅色"
+        },
+        "data_labels": "顯示資料標籤",
+        "data_labels_label": "顯示 {column} 的資料標籤",
+        "label_label": "{column} 的名稱",
+        "duplicate": "複製系列",
+        "duplicate_label": "複製 {column}",
+        "copy_label": "{name} 副本",
+        "remove": "移除系列",
+        "remove_label": "移除 {column}"
+      },
+      "body": {
+        "no_numeric": "沒有可繪製的數值列",
+        "select_columns": "選擇要繪製的列",
+        "plotting": "正在繪製結果…",
+        "missing_one": "列“{column}”不在目前結果中",
+        "missing_many": "{count} 個已配置的列不在目前結果中",
+        "heatmap_duplicates": "{count, plural, one {# 行重複填充了單元格} other {# 行重複填充了單元格}}，因此熱力圖僅顯示每個單元格的第一行。請按這兩列對查詢進行分組。",
+        "crowded": "{count} 個類別難以逐一閱讀。請讓查詢僅返回前 {limit} 個，以便繪製圖表。",
+        "truncated": {
+          "categories": "僅繪製了 {count} 個類別中的前 {limit} 個。請讓查詢返回更少的行以全部繪製。",
+          "points": "僅繪製了 {count} 個資料點中的前 {limit} 個。請讓查詢返回更少的行以全部繪製。",
+          "cells": "僅繪製了熱力圖的前 {limit} 列和前 {limit} 行。請將查詢分組為更少的單元格以全部繪製。"
+        },
+        "unsupported": "無法顯示此圖表",
+        "unsupported_detail": "它可能來自較新版本的 Postman，或包含目前版本無法識別的設定。"
+      },
+      "preview": {
+        "unconfigured": "未配置視覺化樣式",
+        "configure_button": "視覺化回應",
+        "edit": "編輯視覺化",
+        "edit_named": "編輯 {name}",
+        "full_screen": "全螢幕",
+        "full_screen_named": "全螢幕顯示 {name}",
+        "exit_full_screen": "退出全螢幕",
+        "switch": "切換視覺化",
+        "export": "匯出圖表或資料",
+        "export_png": "下載圖表（PNG）",
+        "copy_image": "複製圖表到剪貼簿",
+        "export_csv": "下載資料（CSV）"
       }
     }
   },

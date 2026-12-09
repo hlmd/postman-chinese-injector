@@ -2,5 +2,10 @@
   "initializing": {
     "confirming_connect_message": "正在檢查你的 Wiz 連線…",
     "loading_posture_message": "正在載入你的安全態勢…"
+  },
+  "at_risk_services": {
+    "owner_filter": {
+      "label": "負責人"
+    }
   }
 }

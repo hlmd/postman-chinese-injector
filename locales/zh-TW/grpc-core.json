@@ -24,6 +24,7 @@
   },
   "example_message_button": {
     "text": "使用範例訊息",
+    "options_label": "從範例中選擇訊息",
     "examples_popover": {
       "error": {
         "text": "無法從範例載入訊息。",
@@ -170,7 +171,10 @@
   },
   "status_code": {
     "label": "狀態碼",
-    "label_with_colon": "狀態碼："
+    "label_with_colon": "狀態碼：",
+    "select": {
+      "label": "狀態碼"
+    }
   },
   "results": {
     "save_example": {
@@ -290,6 +294,7 @@
     }
   },
   "method_combobox": {
+    "label": "方法",
     "footer": {
       "fetching": {
         "text": "載入伺服器反射。"
