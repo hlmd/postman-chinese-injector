@@ -492,6 +492,9 @@
       "copy_failed_toast": "复制到剪贴板失败",
       "code_block": {
         "header": {
+          "language_select": {
+            "label": "代码语言"
+          },
           "options": {
             "wrap_button": {
               "tooltip": "换行代码"
@@ -563,7 +566,8 @@
               "add_note": "添加备注",
               "hide_diff": "隐藏此变更的差异",
               "show_diff": "向所有用户显示差异"
-            }
+            },
+            "actions_menu_label": "条目操作"
           },
           "tag": {
             "placeholder": "添加标签",

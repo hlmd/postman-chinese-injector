@@ -169,6 +169,12 @@
           "tooltips": {
             "empty_collection": "此工作区要么为空，要么您不是此处任何集合的编辑者。",
             "no_collections": "此工作区没有任何集合。"
+          },
+          "disabled_card_tooltip": {
+            "no_permission": "你没有为此集合编写文档的权限。"
+          },
+          "load_error": {
+            "title": "无法加载集合"
           }
         },
         "create_button": {

@@ -84,6 +84,10 @@
     "empty_state": {
       "description": "輸入 URL 或命令以從服務載入支援的工具、提示和資源。",
       "cta": "載入功能"
+    },
+    "skills": {
+      "tab": "技能",
+      "empty": "此伺服器上未找到技能"
     }
   },
   "connect_button": {
@@ -333,6 +337,42 @@
         "not_supported": "不支援",
         "unavailable": "不可用"
       }
+    }
+  },
+  "skills": {
+    "preview": {
+      "origin": "由此 MCP 伺服器在 {uri} 提供",
+      "dynamic": "此技能為動態生成，伺服器不發布摘要，因此無法驗證其檔案。",
+      "allowed_tools": "此技能請求 allowed-tools：{tools}。對於通過 MCP 提供的技能，除非使用者批准，否則宿主必須忽略此項。",
+      "limit_resources": "此技能列出了 {count} 個檔案，超過了所有宿主都必須接受的 {limit} 個上限。",
+      "limit_size": "此技能的檔案總計 {size} 位元組，超過了所有宿主都必須接受的 {limit} 位元組上限。",
+      "frontmatter": "前置後設資料",
+      "files": "檔案",
+      "files_count": "{count, plural, one {# 個檔案} other {# 個檔案}}",
+      "files_shown": "顯示 {count} 個檔案中的 {shown} 個",
+      "summary": "{total} 個檔案中有 {matched} 個與清單匹配",
+      "summary_failed": "{count} 個失敗",
+      "stale_manifest": "如果你在伺服器上修改了此檔案，請再次傳送 skills/get 以重新整理清單。",
+      "recheck": "重新檢查",
+      "recheck_tooltip": "從伺服器重新讀取所顯示的檔案，並與此 skills/get 結果進行核對",
+      "load_more": "載入{count, plural, one {另外 # 個檔案} other {另外 # 個檔案}}",
+      "unverified_content": "{reason}。以下是伺服器返回的內容。",
+      "skill_content": "SKILL.md",
+      "back_to_skill": "返回 SKILL.md",
+      "media_not_loaded": "圖片或影片未載入：{name}",
+      "size": "{size} 位元組"
+    },
+    "status": {
+      "pending": "未檢查",
+      "checking": "正在檢查…",
+      "verified": "與清單匹配",
+      "unverifiable": "無法驗證（動態技能）",
+      "read_error": "讀取失敗：{message}",
+      "unlisted": "未列在該技能的檔案中",
+      "missing_content": "伺服器未返回此檔案的內容",
+      "size": "大小不匹配：應為 {expected} 位元組，實際為 {actual}",
+      "digest": "摘要不匹配：實際為 {actual}",
+      "frontmatter": "前置後設資料與技能條目不匹配"
     }
   },
   "scripts": {

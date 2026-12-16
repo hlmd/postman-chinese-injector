@@ -1,0 +1,21 @@
+{
+  "copy_button": {
+    "label": "复制消息",
+    "copied_tooltip": "已复制！"
+  },
+  "thumbs_up_button": {
+    "label": "赞"
+  },
+  "thumbs_down_button": {
+    "label": "踩"
+  },
+  "options_menu": {
+    "trigger_label": "消息操作",
+    "report_issue": "报告问题"
+  },
+  "feedback_form": {
+    "placeholder": "帮助我们改进。哪里出了问题？",
+    "cancel_button": "取消",
+    "submit_button": "提交"
+  }
+}

@@ -16,5 +16,11 @@
   "fallback_original": "原始",
   "fallback_modified": "已修改",
   "revert": "还原",
-  "revert_tooltip": "丢弃此文件的本地更改"
+  "revert_tooltip": "丢弃此文件的本地更改",
+  "merge_current_change": "当前更改",
+  "merge_incoming_change": "传入更改",
+  "merge_accept_current": "接受当前更改",
+  "merge_accept_incoming": "接受传入更改",
+  "merge_accept_both": "接受两者",
+  "merge_conflict_actions": "冲突 {number} 操作"
 }

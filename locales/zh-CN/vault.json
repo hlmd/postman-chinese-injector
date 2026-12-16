@@ -126,6 +126,76 @@
         "update_desktop_agent": "更新 Desktop Agent 以登录",
         "update_postman": "请更新 Postman 以登录 {provider}",
         "use_desktop_agent": "使用 Desktop Agent 登录"
+      },
+      "discovery": {
+        "mode_label": "关联密钥的方式",
+        "mode_single": "单个密钥",
+        "mode_bulk": "批量发现",
+        "signed_in": "已通过 SSO 登录",
+        "prefix_label": "键前缀（可选）",
+        "prefix_placeholder": "例如 azure-",
+        "allowed_domains_label": "允许的域名（可选）",
+        "allowed_domains_placeholder": "api.example.com, *.internal.example.com",
+        "discover_button": "发现密钥",
+        "sign_in_prompt": "通过 SSO 登录 {provider} 以发现密钥。",
+        "sign_in_again": "你在此设备上的 {provider} 登录已失效。请重新登录以发现密钥。",
+        "sign_in_again_button": "重新登录",
+        "loading": "正在 {provider} 中发现密钥…",
+        "error_title": "无法发现密钥",
+        "empty": "此路径下未找到密钥。",
+        "truncated_title": "仅显示前面的结果",
+        "truncated_body": "此路径下的密钥未能全部列出。请输入更具体的路径以查看其余密钥。",
+        "references_note": "Postman 只存储引用。密钥值保留在你的提供商处，并在发送请求时解析。",
+        "link_none": "关联密钥",
+        "link_count": "{count, plural, one {关联 # 个密钥} other {关联 # 个密钥}}",
+        "linked_toast": "{count, plural, one {已从 {provider} 关联 # 个密钥。密钥值仍保留在你的保险库中。} other {已从 {provider} 关联 # 个密钥。密钥值仍保留在你的保险库中。}}",
+        "errors": {
+          "desktop_only": "发现密钥功能仅在 Postman 桌面应用中可用。",
+          "update_desktop_agent": "请更新 Postman Desktop Agent 以发现密钥。",
+          "update_postman": "请更新 Postman 以发现密钥。",
+          "not_supported": "此版本的 Postman 不支持在 {provider} 中发现密钥。",
+          "timeout": "发现耗时过长。请输入更具体的路径后重试。",
+          "feature_disabled": "你的团队未启用外部保险库集成。",
+          "generic": "无法在 {provider} 中发现密钥。请检查路径后重试。"
+        },
+        "table": {
+          "counts": "{found, plural, one {找到 # 个密钥} other {找到 # 个密钥}} · 已选 {selected} 个",
+          "filter_label": "筛选已发现的密钥",
+          "filter_placeholder": "按名称筛选",
+          "select_all": "选择所有可选密钥",
+          "aria_select": "选择 {name}",
+          "aria_linked": "{name} 已关联",
+          "aria_expired": "{name} 已过期，无法选择",
+          "aria_disabled": "{name} 已停用，无法选择",
+          "aria_invalid_key": "{name} 的键包含空格或花括号，无法选择",
+          "column_name": "名称",
+          "column_type": "类型",
+          "column_expires": "过期时间",
+          "no_type": "无",
+          "no_expiry": "永不过期",
+          "expires_today": "今天过期",
+          "expired": "已于 {date} 过期",
+          "disabled": "已停用",
+          "invalid_key": "键无效",
+          "already_linked": "已关联",
+          "expired_note": "已过期的密钥无法关联。请在 {provider} 中续期后重新发现。",
+          "linked_note": "标记为“已关联”的密钥已在共享保险库中。如果无法使用，请在共享保险库中搜索其键并申请访问权限。",
+          "invalid_key_note": "标记为“键无效”的密钥名称中包含空格或花括号，不能用作变量键。请逐个使用其他键进行关联。"
+        },
+        "result": {
+          "heading": "关联结果",
+          "summary": "已关联 {created} 个 · 已跳过 {duplicate} 个 · 失败 {failed} 个",
+          "linked": "已关联",
+          "already_linked": "已关联",
+          "linked_by_teammate": "已由团队成员关联",
+          "request_access": "申请访问权限",
+          "requested": "已申请访问权限",
+          "failed": "失败",
+          "no_result": "此密钥未返回任何结果。",
+          "retry_failed": "重试失败项",
+          "done": "完成",
+          "link_failed": "无法关联所选密钥，请重试。"
+        }
       }
     }
   },
@@ -236,6 +306,102 @@
         }
       }
     },
+    "conjur": {
+      "label": "CyberArk Conjur · SaaS",
+      "choice_label": "SaaS",
+      "choice_description": "Conjur Cloud，CyberArk Secrets Manager SaaS 的一部分。",
+      "fields": {
+        "url": {
+          "label": "Conjur 地址",
+          "help": "你的 Conjur SaaS 地址，必须可通过 HTTPS 访问。"
+        },
+        "account": {
+          "label": "账户"
+        }
+      },
+      "auth": {
+        "api_key": {
+          "label": "主机 API 密钥（机器）",
+          "when": "支持无人值守运行（监控、定时运行的集合、CI）以及从 Postman CLI 运行。使用工作负载自身的身份和权限解析，而非某个具体用户。",
+          "hostId": {
+            "label": "工作负载 ID",
+            "help": "工作负载在 Conjur 中的 ID（也称主机 ID），以 host/ 开头。"
+          },
+          "apiKey": {
+            "label": "API 密钥",
+            "help": "只写。如果你在 Conjur 中轮换了该密钥，请在此处替换。"
+          }
+        },
+        "identity_oauth": {
+          "label": "CyberArk Identity 用户（在此设备上登录）",
+          "when": "每个人在自己的设备上使用自己的 CyberArk Identity 账户登录，并以该用户的 Conjur 权限进行解析。",
+          "applicationId": {
+            "label": "应用程序 ID",
+            "help": "你为 Postman 创建的 OAuth2 Client 应用的应用程序 ID（Settings → General）。"
+          },
+          "scope": {
+            "label": "Scope",
+            "help": "你在该应用的 Scope 标签页中添加的 Scope 名称。"
+          }
+        }
+      },
+      "reference": {
+        "variableId": {
+          "label": "变量 ID",
+          "help": "变量的完整 ID。对于已同步的 Safe：data/vault/SafeName/AccountName/PropertyName。"
+        },
+        "version": {
+          "label": "版本",
+          "help": "留空则使用最新值。"
+        }
+      }
+    },
+    "conjur_self_hosted": {
+      "label": "CyberArk Conjur · 自托管",
+      "choice_label": "自托管",
+      "choice_description": "部署在你自己服务器上的 Conjur Open Source 或 Conjur Enterprise。",
+      "fields": {
+        "url": {
+          "label": "Conjur 地址",
+          "help": "你的 Conjur 服务器地址，例如 https://conjur.example.com 或 https://conjur.example.com:8443。仅支持 HTTPS。",
+          "placeholder": "https://conjur.example.com"
+        },
+        "account": {
+          "label": "账户",
+          "help": "Conjur 账户名称，在安装 Conjur 时设置。"
+        }
+      },
+      "auth": {
+        "oidc": {
+          "label": "OIDC 用户（在此设备上登录）",
+          "help": "每位成员通过 Conjur 的 OIDC 认证器使用你的身份提供商登录。",
+          "fields": {
+            "serviceId": {
+              "label": "认证器服务 ID",
+              "help": "authn-oidc 认证器的服务 ID，即其名称中 authn-oidc/ 之后的部分，例如 postman。",
+              "placeholder": "postman"
+            }
+          }
+        }
+      },
+      "reference": {
+        "variableId": {
+          "label": "变量 ID",
+          "help": "变量在 Conjur 策略中的完整 ID，例如 myapp/db/password。",
+          "placeholder": "myapp/db/password"
+        },
+        "version": {
+          "label": "版本",
+          "help": "留空则使用最新值。"
+        }
+      }
+    },
+    "groups": {
+      "conjur": {
+        "label": "CyberArk Conjur",
+        "question": "你的 Conjur 运行在哪里？"
+      }
+    },
     "gsm": {
       "label": "Google Secret Manager",
       "fields": {
@@ -249,7 +415,7 @@
           "label": "Google 用户（在此设备上登录）",
           "clientId": {
             "label": "自定义 OAuth 客户端 ID",
-            "help": "使用你自己的“Desktop app”类型 Google OAuth 客户端。如果留空，将在可用时使用 Postman 的客户端。"
+            "help": "使用你自己的“Desktop app”类型 Google OAuth 客户端。"
           },
           "clientSecret": {
             "label": "自定义 OAuth 客户端密钥",
@@ -584,6 +750,7 @@
       "hashicorp_vault": "HashiCorp Vault",
       "secrets_manager": "AWS Secrets Manager",
       "1password_vault": "1Password 账户",
+      "cyberark_conjur": "CyberArk Conjur",
       "google_secret_manager": "Google Secret Manager"
     },
     "provider_menu": {
@@ -720,13 +887,14 @@
   "container_main": {
     "error": {
       "message": "出了点问题。",
-      "key_mismatch": "此设备上存储的密钥是用另一个保险库密钥加密的，Postman 无法打开。数据并未被删除。可刷新后重试，或清空后用当前密钥重新开始。"
+      "key_mismatch": "此设备上存储的密钥是用另一个保险库密钥加密的，Postman 无法打开。数据并未被删除。可输入加密时使用的保险库密钥来打开，或刷新后重试，或清空后用当前密钥重新开始。"
     },
     "button": {
       "refresh": "刷新",
       "clear_vault": "清空保险库",
       "settings": "设置",
-      "set_up_hashicorp": "设置 HashiCorp 集成"
+      "set_up_hashicorp": "设置 HashiCorp 集成",
+      "enter_vault_key": "输入保险库密钥"
     },
     "empty_vault": {
       "heading": "嘘…这本应该是个秘密…",
@@ -953,7 +1121,9 @@
   },
   "clear_vault_confirmation_modal": {
     "heading": "清除保险库？",
-    "description": "清除保险库将永久删除本地保险库中的数据。在继续之前，请确保您已备份所有重要信息。"
+    "description": "清除保险库将永久删除本地保险库中的数据。在继续之前，请确保您已备份所有重要信息。",
+    "description_with_count_one": "清空保险库将永久删除此设备上存储的 {count} 个密钥。此操作无法撤销。",
+    "description_with_count_other": "清空保险库将永久删除此设备上存储的 {count} 个密钥。此操作无法撤销。"
   },
   "export_modal": {
     "heading": "导出保险库",
@@ -1092,6 +1262,7 @@
       "domains_placeholder": "api.example.com, *.internal.example.com",
       "edit_subtitle": "更新此密钥。更改将应用于所有使用它的地方。",
       "edit_title": "编辑密钥",
+      "key_already_exists": "名为“{key}”的密钥已存在。",
       "key_label": "键",
       "key_placeholder": "例如 stripe_secret_key",
       "key_value_required": "键和密钥值均为必填项。",
@@ -1294,6 +1465,18 @@
       "older_version": "此计算机上的保险库以旧格式保存，当前版本的 Postman 无法打开。没有任何内容被删除。",
       "read_error": "Postman 无法读取此计算机上的保险库文件。没有任何内容被删除。请刷新后重试。",
       "damaged": "此计算机上的保险库文件已损坏，Postman 无法打开。没有任何内容被删除。请刷新后重试，或清除它以重新开始。"
+    }
+  },
+  "enter_vault_key_modal": {
+    "heading": "输入保险库密钥",
+    "description": "输入加密这些密钥时使用的保险库密钥。你的密钥会保留在此设备上，不会被更改。仅当该保险库密钥仍是你账户当前登记的密钥时才有效。如果你此后重置过保险库密钥，这些密钥将无法打开。",
+    "placeholder": "保险库密钥",
+    "submit": "解锁",
+    "cancel": "取消",
+    "error": {
+      "invalid_key": "该保险库密钥与你账户登记的密钥不匹配，无法打开这些密钥。请检查后重试。如果你此后重置过保险库密钥，较早的密钥将无法恢复。",
+      "cannot_decrypt": "该保险库密钥已被接受，但无法打开此设备上的密钥。你的密钥未被更改。",
+      "unknown": "无法解锁你的密钥，请重试。"
     }
   }
 }

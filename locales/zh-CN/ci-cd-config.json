@@ -1,0 +1,9 @@
+{
+  "command_box": {
+    "instruction_text": "复制此命令并粘贴到您的构建配置文件中",
+    "copy_button": {
+      "label": "复制命令",
+      "copied": "已复制"
+    }
+  }
+}

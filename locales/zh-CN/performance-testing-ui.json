@@ -299,7 +299,8 @@
       "internal_pool_forbidden": "您的团队无权在此工作区中使用内部预发布运行器。请选择其他出口选项。",
       "internal_pool_unavailable": "内部预发布运行器暂时不可用。请稍后重试，或选择其他出口选项。",
       "local_values_policy_prohibited": "您的团队或工作区策略禁止发送一个或多个设备值。请检查变量设置后再重新开始运行。",
-      "local_values_disabled": "你的团队未开启从此设备发送值的功能。请重新开始运行以仅使用共享值。"
+      "local_values_disabled": "你的团队未开启从此设备发送值的功能。请重新开始运行以仅使用共享值。",
+      "create_in_progress": "你的账户正在启动另一个性能测试。请查看你的运行记录，如果没有找到，请稍后重试。"
     },
     "local_values": {
       "errors": {
@@ -738,5 +739,12 @@
   },
   "run_report": {
     "actions_menu_button_label": "查看更多操作"
+  },
+  "perf_test_usage": {
+    "filters": {
+      "billing_period_select": {
+        "label": "计费周期："
+      }
+    }
   }
 }

@@ -492,6 +492,9 @@
       "copy_failed_toast": "複製到剪貼簿失敗",
       "code_block": {
         "header": {
+          "language_select": {
+            "label": "程式碼語言"
+          },
           "options": {
             "wrap_button": {
               "tooltip": "換行程式碼"
@@ -563,7 +566,8 @@
               "add_note": "新增備註",
               "hide_diff": "隱藏此變更的差異",
               "show_diff": "向所有使用者顯示差異"
-            }
+            },
+            "actions_menu_label": "條目操作"
           },
           "tag": {
             "placeholder": "新增標籤",

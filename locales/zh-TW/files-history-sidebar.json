@@ -55,6 +55,10 @@
   "error_rejected": "遠端儲存庫有你本地尚未包含的提交。請先在終端中合併或變基，然後再推送。",
   "error_not_fast_forward": "你的分支和遠端儲存庫都有改動。請在終端中進行合併或變基。",
   "error_local_changes": "拉取會覆蓋你尚未提交的檔案。請先提交它們。",
+  "error_mixed_line_endings": "{name} 混用了多種換行符。請在文字編輯器中解決其衝突。",
+  "error_not_utf8_text": "{name} 不是 UTF-8 文字。請在文字編輯器中解決其衝突。",
+  "error_incomplete_conflict": "{name} 中的某個衝突缺少標記。請在文字編輯器中解決。",
+  "error_changed_on_disk": "{name} 在解決衝突期間發生了變化，因此未被覆蓋。在它之前已解決的檔案保持已解決狀態。請重試。",
   "error_no_upstream": "此分支尚未推送，因此沒有可拉取的內容。",
   "create_pr": "建立 PR",
   "createPr_failed": "無法開啟拉取請求頁面",
@@ -65,9 +69,12 @@
   "push_tooltip_title": "{count, plural, one {# 個提交待推送到 {branch}} other {# 個提交待推送到 {branch}}}",
   "push_tooltip_more": "{count, plural, one {以及另外 # 個} other {以及另外 # 個}}",
   "push_disabled_diverged": "你的分支和遠端儲存庫都有改動。請先在終端中合併它們。",
-  "diverged_notice": "{branch} 與其遠端分支都有新的改動（{ahead} 個待推送，{behind} 個待拉取）。請先在終端中合併或變基，然後再推送。",
   "partially_staged_tooltip": "此檔案的部分內容已在別處暫存。在此提交將包含其全部更改。",
-  "conflicted_tooltip": "此檔案存在合併衝突。請先解決衝突再提交。",
+  "conflicted_tooltip": "合併衝突",
+  "conflict_accept_all_current": "全部接受目前更改",
+  "conflict_accept_all_incoming": "全部接受傳入更改",
+  "conflict_accept_all_both": "接受兩者",
+  "resolve_conflicts_failed": "無法解決衝突",
   "panel_title": "檔案",
   "panel_title_with_count": "檔案（{count}）",
   "open_file": "開啟檔案",
@@ -90,5 +97,6 @@
   "busy_push": "請等待推送完成。",
   "busy_pull": "請等待拉取完成。",
   "busy_fetch": "請等待獲取完成。",
-  "busy_discard": "請等待放棄操作完成。"
+  "busy_discard": "請等待放棄操作完成。",
+  "busy_resolve_conflicts": "請等待衝突解決完成。"
 }

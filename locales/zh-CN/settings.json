@@ -289,6 +289,10 @@
       "label": "导入数据",
       "description": "导入 Postman 数据转储。这可能会覆盖现有数据。",
       "upload_files_label": "导入数据文件",
+      "import_target": "文件将导入到 {name}。",
+      "no_workspace_tooltip": "未找到活动工作区",
+      "no_workspace_message": "请打开一个工作区以导入数据。文件将导入到当前打开的工作区。",
+      "go_to_workspaces": "前往工作区",
       "format_not_recognised_error": "导入时出错：格式无法识别",
       "import_conflict_modal": {
         "environment_already_exists": "环境 <0>{name}</0> 已存在。",

@@ -306,6 +306,7 @@
     "menu": {
       "search_placeholder": "搜索...",
       "no_results": "没有结果",
+      "request_group": "请求",
       "no_permission_error": "您没有执行该操作所需的权限。",
       "collection_create_error": "创建集合时出现问题。",
       "button_aria_label": "新建"

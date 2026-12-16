@@ -1,0 +1,12 @@
+{
+  "compare_all_features": "比较所有功能",
+  "tier_current": "当前",
+  "capability_value_free": "免费",
+  "capability_value_usage_based": "按用量计费",
+  "step_copy_command": "复制命令",
+  "step_copy_command_label": "复制命令：{command}",
+  "step_copied": "已复制",
+  "load_error_title": "无法加载此页面",
+  "load_error_description": "请检查网络连接后重试。",
+  "load_error_retry": "重新加载"
+}

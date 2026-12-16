@@ -42,7 +42,12 @@
         "team_docs": {
           "button": {
             "claim": "认领文档站点",
-            "view_docs": "查看文档"
+            "view_docs": "查看文档",
+            "ask": "请管理员认领",
+            "asked": "已通知管理员"
+          },
+          "ask_error": {
+            "generic": "无法联系你的管理员，请重试。"
           },
           "claim_error": {
             "not_admin": "只有团队管理员可以认领这些文档。",
@@ -53,12 +58,14 @@
           "live_badge": "已上线",
           "ready": {
             "title": "你的文档站点已就绪",
-            "description": "由 Fern 根据你的集合构建。认领后即可自定义、发布并据为己有。"
+            "description": "由 Fern 根据你的集合构建。认领后即可自定义、发布并据为己有。",
+            "ask_description": "由 Fern 根据你的集合构建。只有管理员可以认领它以进行自定义和发布。"
           },
           "links": {
             "edit_styling": "编辑样式",
             "view_dashboard": "查看仪表板",
-            "settings": "设置"
+            "settings": "设置",
+            "connect_repository": "连接仓库"
           },
           "sync": {
             "syncing": "正在同步…",
@@ -67,11 +74,15 @@
             "last_synced_hours": "{count, plural, one {# 小时前已同步} other {# 小时前已同步}}",
             "last_synced_days": "{count, plural, =1 {昨天已同步} other {# 天前已同步}}",
             "last_synced_months": "{count, plural, =1 {上个月已同步} other {# 个月前已同步}}",
-            "last_synced_years": "{count, plural, =1 {去年已同步} other {# 年前已同步}}"
+            "last_synced_years": "{count, plural, =1 {去年已同步} other {# 年前已同步}}",
+            "stopped": "同步已停止：已在其他位置发布"
           }
         },
         "popover": {
-          "postman_company": "Postman 旗下公司"
+          "postman_company": "Postman 旗下公司",
+          "legacy_docs": "旧版文档",
+          "postman_docs": "Postman 文档",
+          "back_to_fern_docs": "Fern 文档"
         },
         "features": {
           "branded": "带品牌、可自定义的开发者文档",
@@ -239,7 +250,12 @@
   "fern_team_docs_notification": {
     "button": {
       "claim_docs": "认领你的文档",
-      "view_docs": "查看文档"
+      "view_docs": "查看文档",
+      "ask": "请管理员认领",
+      "asked": "已通知管理员"
+    },
+    "ask_error": {
+      "generic": "无法联系你的管理员，请重试。"
     },
     "claim_error": {
       "not_allowed": "只有管理员或团队公共工作区的编辑者才能认领这些文档。",
@@ -277,10 +293,12 @@
       "heading": "无法开始认领",
       "body": "我们这边出了点问题，请稍后重试。"
     },
+    "ask_failed": "无法联系你的管理员，请稍后重试。",
     "button": {
       "view_docs": "查看文档",
       "ask_admin": "联系管理员",
       "ask_admin_soon": "即将推出",
+      "asked_admin": "已通知管理员",
       "try_again": "重试"
     }
   }

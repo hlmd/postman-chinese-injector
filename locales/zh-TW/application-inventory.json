@@ -12,6 +12,12 @@
       "e2e": "E2E",
       "unit": "單元"
     },
+    "trend": {
+      "covered_label": "已覆蓋功能",
+      "values_label": "{title}數值",
+      "date_label": "日期",
+      "coverage_label": "覆蓋率"
+    },
     "metric": {
       "lines": "行",
       "branches": "分支",
@@ -21,7 +27,12 @@
     },
     "stat_card": {
       "covered_of_total_label": "已覆蓋 {covered} / {total}",
-      "final_description": "行、語句、函式和分支覆蓋率的平均值"
+      "final_description": "行、語句、函式和分支覆蓋率的平均值",
+      "final_tooltip": "現有行、語句、函式和分支覆蓋率百分比的平均值。",
+      "lines_tooltip": "單元測試和元件測試覆蓋的行百分比。",
+      "branches_tooltip": "單元測試和元件測試覆蓋的分支百分比。",
+      "statements_tooltip": "單元測試和元件測試覆蓋的語句百分比。",
+      "functions_tooltip": "單元測試和元件測試覆蓋的函式百分比。"
     },
     "as_of": {
       "commit": "截至 {branch} 上的提交 {sha}，{time}",
@@ -42,16 +53,47 @@
       "empty_title": "未找到小組",
       "empty_description": "此分支上還沒有小組報告單元覆蓋率。",
       "unassigned_note": "不屬於任何小組：已覆蓋 {pct} 的行（{covered} / {total}）。",
-      "no_data_folders": "{count, plural, one {# 個資料夾無覆蓋率資料} other {# 個資料夾無覆蓋率資料}}"
+      "no_data_folders": "{count, plural, one {# 個資料夾無覆蓋率資料} other {# 個資料夾無覆蓋率資料}}",
+      "codeowners_column": "程式碼負責人",
+      "header_info_label": "關於{column}的更多資訊",
+      "codeowners_tooltip": "負責所報告檔案的程式碼負責人或小組。",
+      "lines_pct_tooltip": "單元測試和元件測試覆蓋的行百分比。",
+      "statements_pct_tooltip": "單元測試和元件測試覆蓋的語句百分比。",
+      "functions_pct_tooltip": "單元測試和元件測試覆蓋的函式百分比。",
+      "branches_pct_tooltip": "單元測試和元件測試覆蓋的分支百分比。",
+      "final_tooltip": "現有行、語句、函式和分支覆蓋率百分比的平均值。"
     },
     "unit": {
       "heading": "單元和元件覆蓋率",
-      "trend_title": "按月綜合覆蓋率",
-      "trend_subtitle": "每月月末情況：該月最新報告中行、語句、函式和分支覆蓋率的平均值。",
+      "trend_title": "覆蓋率趨勢",
+      "trend_subtitle": "每月最新報告中的綜合覆蓋率。",
       "trend_empty": "暫無月度歷史記錄。",
       "trend_bar_label": "{month}：{pct}",
-      "description": "按小組統計的單元測試和元件測試的行、語句、函式和分支覆蓋率。",
-      "squads_heading": "小組"
+      "description": "按程式碼負責人統計的單元測試和元件測試的行、語句、函式和分支覆蓋率。",
+      "squads_heading": "程式碼負責人",
+      "group": {
+        "all": "所有程式碼負責人",
+        "count": "· {count, plural, one {# 個程式碼負責人} other {# 個程式碼負責人}}",
+        "coverage_title": "{group}單元覆蓋率",
+        "add": "建立程式碼負責人分組",
+        "modal_title": "建立標籤",
+        "modal_description": "選擇用於單元和元件覆蓋率的程式碼負責人。有權訪問此應用的所有人都可以使用此分組。",
+        "name_label": "標籤名稱",
+        "search_label": "篩選程式碼負責人",
+        "search_placeholder": "篩選程式碼負責人…",
+        "select_all": "選擇所有程式碼負責人",
+        "squads_label": "此分組中的程式碼負責人",
+        "no_matches": "沒有與搜尋匹配的程式碼負責人。",
+        "cancel": "取消",
+        "create": "建立標籤",
+        "create_error": "無法建立分組。請重試或換一個名稱。",
+        "trend_unavailable": "此分組暫無覆蓋率歷史記錄。",
+        "picker_error": "無法載入全部程式碼負責人，請重試。",
+        "required": "（必填）",
+        "name_placeholder": "例如：Payments",
+        "name_required": "請輸入此程式碼負責人分組的名稱。",
+        "selection_required": "請為此分組至少選擇一個程式碼負責人。"
+      }
     },
     "error": {
       "title": "覆蓋率載入失敗",
@@ -78,28 +120,22 @@
         "stale_label": "此快照已超過 {days} 天。報告可能已停止更新。"
       },
       "stat": {
-        "coverage": "功能覆蓋率",
-        "features": "功能",
-        "covered": "已覆蓋",
-        "areas_to_test": "待測試區域",
-        "missing": "缺失",
-        "quarantined": "已隔離",
+        "coverage": "目前 E2E 覆蓋率",
         "covered_to_test": "已覆蓋 {covered} / {features} 個功能 · {toTest} 個待測試"
       },
       "trend": {
-        "title": "每週功能覆蓋率",
-        "subtitle": "全公司範圍，每週一個柱形。",
+        "title": "覆蓋率趨勢",
+        "subtitle": "來自最新報告的每週快照。",
         "empty": "暫無每週歷史記錄。",
-        "bar_label": "{week} 當週：{pct}"
+        "bar_label": "{week} 當週：{pct}",
+        "company_signals_note": "全公司客戶痛點歷史",
+        "unavailable": "小組覆蓋率歷史記錄暫不可用。下方顯示全公司的客戶痛點。"
       },
       "squads": {
         "heading": "投入方向",
         "squad_column": "小組",
         "coverage_column": "覆蓋率",
         "areas_to_test_column": "待測試區域",
-        "missing_column": "缺失",
-        "quarantined_column": "已隔離",
-        "tier_column": "層級",
         "rank_column": "#",
         "view_features_label": "檢視 {squad} 的功能",
         "empty_title": "此快照中沒有小組",
@@ -108,6 +144,13 @@
         "coverage_cell": "{covered}/{features}",
         "incidents_column": "事故",
         "cue_column": "升級（CUE）",
+        "header_info_label": "關於{column}的更多資訊",
+        "rank_tooltip": "報告給出的投入排名：1 表示根據覆蓋率和未解決的客戶痛點應最先關注的小組。短橫線表示報告未對此小組排名。",
+        "squad_tooltip": "E2E 報告中的團隊或產品領域。選擇小組名稱可檢視其功能和建議的測試工作。",
+        "coverage_tooltip": "在小組已註冊的功能中，至少有一個有效端到端規範的功能數。80% 及以上為健康；50–79% 為需改進；低於 50% 為嚴重。",
+        "areas_to_test_tooltip": "仍需有效端到端規範的已註冊功能。條形圖將此小組的數量與表中最大數量進行比較。",
+        "incidents_tooltip": "報告時間範圍內與此小組關聯的未解決 incident.io 事故。為空表示未報告任何事故。",
+        "cue_tooltip": "與此小組關聯的影響客戶的升級。在有相關資訊時，“企業”顯示由企業客戶提出的佔比。",
         "fully_covered_heading": "已完全覆蓋",
         "fully_covered_chip": "{squad} {covered}/{features}",
         "no_features_note": "{count, plural, one {# 個小組} other {# 個小組}}尚未註冊任何功能：{squads}。"
@@ -177,7 +220,15 @@
         "evidence_link": "{label} — {title}",
         "action_suggested": "建議",
         "action_suggested_tip": "根據規範匹配自動建議。編輯 feature-registry.csv 以進行調整。",
-        "action_none": "在 feature-registry.csv 中新增指導"
+        "action_none": "在 feature-registry.csv 中新增指導",
+        "header_info_label": "關於{column}的更多資訊",
+        "feature_tooltip": "E2E 報告中的產品領域，附帶其登入檔描述和 ID。",
+        "squad_tooltip": "負責此功能的程式碼負責人或小組。",
+        "sources_tooltip": "發現該功能的位置：程式碼、文件或產品更新。",
+        "spec_status_tooltip": "是否存在有效的 E2E 規範、僅存在已跳過的規範，或沒有規範。",
+        "priority_tooltip": "報告根據風險和客戶證據為此區域給出的優先順序。",
+        "evidence_tooltip": "與此功能關聯的客戶痛點訊號。未解決的項仍需關注。",
+        "suggested_action_tooltip": "E2E 報告針對此區域建議的測試工作。"
       },
       "error": {
         "title": "端到端覆蓋率載入失敗",
@@ -200,7 +251,7 @@
       },
       "signals": {
         "trend_title": "客戶痛點趨勢",
-        "trend_subtitle": "每週訊號量 · 3 個月內共 {total} 個訊號",
+        "trend_subtitle": "每週訊號量 · 所選時段內共 {total} 個訊號",
         "chart_label": "過去 {weeks} 周按來源統計的每週訊號量",
         "chart_week_row": "{week} 當週：{total} 個訊號，其中企業版 {enterprise} 個",
         "momentum_signals": "訊號 · 近 4 周",
@@ -220,7 +271,9 @@
         "source_jira": "Jira 工單",
         "source_jira_cue": "CUE 客戶升級",
         "source_other": "訊號",
-        "trend_company_wide": " · 全公司"
+        "trend_company_wide": " · 全公司",
+        "trend_snapshot_subtitle": "每週快照量 · 所選時段內共 {total} 個訊號",
+        "trend_snapshot_note": "每週報告中存在的訊號，而非當周新產生的訊號。"
       },
       "invest": {
         "owner": "負責人 {owner}",
@@ -230,7 +283,7 @@
         "ranking_info_label": "小組排名方式",
         "signals_info": "過去約 3 個月內與各小組關聯的客戶痛點訊號：incident.io 事故和 CUE 客戶升級（括號內為企業版層級的佔比）。這些是總量，而不僅僅是目前未解決的數量。",
         "footnote": "覆蓋率 = 至少有一個正在執行（未跳過）規範的功能數 / 負責的功能數，四捨五入到整數百分比。80% 及以上為健康，50% 及以上為需改進，否則為嚴重。CUE 顯示升級總數，括號內為企業版層級的佔比。",
-        "hidden_note": "已隱藏 {count, plural, one {# 個} other {# 個}}沒有負責人或沒有規範/訊號的小組。",
+        "hidden_note": "{count, plural, one {# 個} other {# 個}}沒有負責人或沒有規範/訊號的小組{count, plural, one {已} other {已}}隱藏。",
         "open_squad_row": "開啟 {squad}"
       },
       "em": {
@@ -264,13 +317,35 @@
         "kpi_open_resolved": "未解決 · {resolved} 個已解決",
         "features_summary": "負責 {owned} 個 · {covered} 個有有效規範 · {toTest} 個待測試",
         "features_summary_skipped": " · {count} 個已跳過的規範檔案",
-        "features_none": "此團隊尚未負責任何登入檔功能。"
+        "features_none": "此團隊尚未負責任何登入檔功能。",
+        "kpi_coverage_tooltip": "在此小組已註冊的功能中，具有有效 E2E 規範的功能數。",
+        "kpi_high_priority_tooltip": "目前報告中標記為 P0 或 P1 的待測試區域。",
+        "kpi_enterprise_tooltip": "來自企業帳戶的客戶升級。大號數字為仍未解決的數量。",
+        "kpi_incidents_tooltip": "與此小組關聯的事故。大號數字為仍未解決的數量。"
       },
       "org": {
         "group_label": "組織篩選",
         "all": "所有小組",
         "count": "· {count, plural, one {# 個小組} other {# 個小組}}",
         "coverage_title": "{org} E2E 覆蓋率"
+      },
+      "group": {
+        "add": "建立小組分組",
+        "modal_title": "建立標籤",
+        "modal_description": "為此 E2E 報告選擇小組。有權訪問此應用的所有人都可以使用此分組。",
+        "name_label": "標籤名稱",
+        "search_label": "篩選小組",
+        "search_placeholder": "篩選小組…",
+        "select_all": "選擇所有小組",
+        "squads_label": "此分組中的小組",
+        "no_matches": "沒有與搜尋匹配的小組。",
+        "cancel": "取消",
+        "create": "建立標籤",
+        "create_error": "無法建立分組。請重試或換一個名稱。",
+        "required": "（必填）",
+        "name_placeholder": "例如：Payments",
+        "name_required": "請輸入此分組的名稱。",
+        "selection_required": "請為此分組至少選擇一個小組。"
       }
     },
     "subtitle": {

@@ -94,7 +94,8 @@
         "environment": "环境",
         "document": "文档",
         "mock": "代码模拟服务器",
-        "dataset": "数据集"
+        "dataset": "数据集",
+        "monitor": "监控"
       },
       "featured_label": "精选",
       "trending_label": "流行趋势",
@@ -136,7 +137,8 @@
           "environment": "Environment",
           "document": "文档",
           "mock": "Code Mock",
-          "dataset": "数据集"
+          "dataset": "数据集",
+          "monitor": "监控"
         }
       }
     }

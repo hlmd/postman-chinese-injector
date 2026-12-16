@@ -892,6 +892,14 @@
         },
         "secrets_plain": "CI 密钥"
       },
+      "step_publish": {
+        "title": "发布分支",
+        "body": "此仓库还没有任何分支。请发布一个分支，以便工作流有分支可运行。",
+        "cta": "发布",
+        "input_label": "要发布的分支",
+        "error": "无法发布 {branch}。",
+        "no_commits": "此仓库还没有任何提交。请先提交，然后再发布。"
+      },
       "step_workflow": {
         "title": "添加工作流配置",
         "title_pipeline": "添加流水线配置",
@@ -957,7 +965,6 @@
       "dataset": "数据集",
       "flow": "流程",
       "mock": "模拟",
-      "simulation": "仿真",
       "specification": "API 规范",
       "document": "文档",
       "sdk": "SDK",

@@ -1,0 +1,35 @@
+{
+  "review": {
+    "heading": "升級集合",
+    "alpha": "內測版",
+    "description": "您即將升級 <bold>{name}</bold>。升級後，它可以容納 gRPC、GraphQL、WebSocket 及其他請求。",
+    "irreversible": "升級無法撤銷。",
+    "checking": "正在檢查此集合…",
+    "consequence_forks": "此集合的復刻將不再接收其更改，直到其所有者升級它們。",
+    "consequence_fork_parent": "如果此集合是復刻，您將無法從其父集合拉取更改，也無法合併到父集合。",
+    "consequence_features": "部分功能在升級後的集合中暫不可用。",
+    "blocked": "此集合包含連結的請求，暫時無法升級。升級後的集合不支援連結的請求。",
+    "backup_title": "請先下載備份",
+    "backup_body": "此升級處於內測階段，可能會出錯。要恢復原始內容，請將備份檔案匯入 Postman。",
+    "backup_action": "下載備份",
+    "confirm_label": "請輸入 <bold>{name}</bold> 以確認",
+    "review": "檢視升級",
+    "cancel": "取消",
+    "close": "關閉",
+    "confirm": "升級集合",
+    "pending": "正在升級集合。在狀態檢查完成前，請保持此視窗開啟。",
+    "failed": "Postman 無法確認升級結果。您的工作不會丟失。請先檢查集合再重試。",
+    "preview_only": "內部預覽。這是一次模擬升級，Postman 並未更改此集合。升級後端尚未就緒。"
+  },
+  "save": {
+    "review": "檢視升級",
+    "destination_hint": "要將此請求儲存到此處，請先升級集合。",
+    "description": "要將此請求儲存到此處，請先升級集合。繼續之前請先檢視升級內容。",
+    "batch_description": "要將這些請求儲存到此處，請先升級集合。繼續之前請先檢視升級內容。",
+    "no_permission": "您需要此集合的編輯權限才能升級它。請選擇其他集合。"
+  },
+  "blocked": {
+    "drop": "要將此請求移動到此處，請先升級集合。",
+    "paste": "要將此請求貼上到此處，請先升級集合。您的剪貼簿內容不變。"
+  }
+}

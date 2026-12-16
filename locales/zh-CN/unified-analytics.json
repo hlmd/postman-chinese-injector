@@ -444,7 +444,8 @@
       "billing_cycle": "{cycle}计费",
       "renews": "{date} 续订",
       "export": {
-        "auto_flex_csv": "下载 Auto-Flex 用户（CSV）"
+        "auto_flex_csv": "Auto-Flex 用户（CSV）",
+        "menu_label": "导出"
       }
     },
     "billed": {
@@ -462,31 +463,7 @@
     },
     "overall_seat_usage": {
       "title": "整体席位使用情况",
-      "legend": {
-        "total": "席位总数",
-        "occupied": "已占用席位"
-      }
-    },
-    "overage": {
-      "title": "超额设置",
-      "tooltip": "各资源的超额设置",
-      "tooltip_aria": "有关超额设置的信息",
-      "error": "超额设置加载失败",
-      "empty": "暂无超额设置",
-      "columns": {
-        "resource": "资源",
-        "allowed": "允许超额"
-      }
-    },
-    "additional_blocks": {
-      "title": "附加资源包",
-      "error": "附加资源包加载失败",
-      "empty": "暂无附加资源包",
-      "columns": {
-        "resource": "资源",
-        "quantity": "数量",
-        "additional_calls_or_domains": "额外的调用次数或域名"
-      }
+      "row_aria": "{month}：已占用 {occupied} / {total} 个席位"
     },
     "auto_flex": {
       "summary": {
@@ -502,21 +479,76 @@
         "error": "新增用户加载失败",
         "empty": "暂无用户",
         "csv_filename": "Last_Auto-Flex_cycle_Users_added.csv"
+      },
+      "cards": {
+        "start": "周期开始",
+        "end": "周期结束",
+        "users_added": "新增用户",
+        "last_cycle": "上个周期"
       }
     },
     "meter_usage": {
       "monitor_requests": "监控请求",
       "mock_requests": "模拟请求",
       "non_deleted_integrations": "未删除的集成",
-      "postman_api": "Postman API",
+      "postman_api": "Postman API 调用",
       "custom_domains": "自定义域名",
-      "legend": {
-        "limit": "限额",
-        "usage": "用量"
+      "row_aria": "{month}：{usage} / {limit}",
+      "row_aria_over": "{month}：{usage} / {limit}，已超出上限"
+    },
+    "metrics": {
+      "title": "指标",
+      "error": "加载失败",
+      "open_details": "打开{metric}详情",
+      "occupied_seats": "已占用席位",
+      "unbilled_seats": "未计费席位",
+      "of_limit": "/ {limit}",
+      "since": "自 {month} 以来 {change}",
+      "left": "剩余 {count}",
+      "projection": "预计 {date} 前约 {value}",
+      "percent_occupied": "已占用 {percent}%",
+      "unbilled_note": "将计入您的下一次 Auto-Flex 续费",
+      "over": "超出上限 {count}"
+    },
+    "detail": {
+      "aria_label": "{metric}详情",
+      "close": "关闭详情",
+      "over_hint": "超出：已超过上限或当前正在产生费用。",
+      "over_time": "{metric}随时间变化",
+      "percent_of_limit": "占上限的百分比",
+      "this_cycle": "本周期",
+      "seats_occupied_percent": "占用率",
+      "seats_unoccupied": "未占用席位",
+      "descriptions": {
+        "occupied_seats": "您的团队成员当前占用的已计费席位。",
+        "unbilled_seats": "通过 Auto-Flex 添加但尚未计费的席位，将计入您的下一次续费。下方的周期日期和用户对应最近一个完整的 Auto-Flex 周期。",
+        "monitor_request_runs": "每个计费周期内的监控请求运行次数，与套餐上限对比。",
+        "mock_usage": "每个计费周期内的模拟服务器请求数，与套餐上限对比。",
+        "api_usage": "每个计费周期内的 Postman API 调用次数，与套餐上限对比。",
+        "integrations": "未删除的集成数量，与套餐上限对比。",
+        "custom_domains": "正在使用的自定义域名数量，与套餐上限对比。"
       },
-      "tooltip": {
-        "cycle": "周期：{range}"
-      }
+      "left": "剩余",
+      "over_by": "超出",
+      "on_pace": "预计达到",
+      "on_pace_hint": "截至 {date}",
+      "info_aria": "关于{metric}",
+      "left_hint": "距离上限",
+      "over_by_hint": "超过上限",
+      "occupancy_hint": "占已计费席位",
+      "unoccupied_hint": "未使用"
+    },
+    "plan": {
+      "title": "套餐",
+      "blocks": "额外额度包",
+      "blocks_value": "{count}",
+      "blocks_added": "（+{added}）",
+      "blocks_none": "无",
+      "overage": "按量付费",
+      "overage_on": "开启",
+      "overage_off": "关闭",
+      "unavailable": "不可用",
+      "manage": "在资源使用情况中管理"
     }
   },
   "feature_usage": {

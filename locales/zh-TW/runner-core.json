@@ -144,6 +144,7 @@
     "request_could_not_be_sent": "請求無法傳送"
   },
   "results_request_details": {
+    "close_button_label": "關閉請求詳情",
     "copy_full_body": "複製完整正文",
     "copied_full_body": "已複製完整正文（{total, number} 個字元）。",
     "copy_full_body_failed": "無法將完整正文複製到剪貼簿。",

@@ -1,11 +1,16 @@
 {
   "fern_docs_sign_in": {
-    "status": {
-      "signing_in": "正在登录文档…"
+    "page": {
+      "heading": "登录以查看此文档",
+      "description": "<bold>{host}</bold> 为私有文档。请使用你的 Postman 账户登录后阅读。",
+      "sign_in_button": "使用 Postman 登录",
+      "signed_in_as": "你已以 {email} 身份登录 Postman。<switch>切换账户</switch>"
     },
     "error": {
       "no_access": "你无权访问这些文档",
-      "invalid_link": "此登录链接无效。",
+      "no_access_description": "请让工作区管理员为你授予访问权限。",
+      "invalid_link": "此登录链接无效",
+      "invalid_link_description": "请返回文档并从那里登录。",
       "failed": "无法登录这些文档，请稍后重试。"
     }
   }

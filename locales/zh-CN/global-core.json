@@ -167,5 +167,11 @@
   "http_method_dropdown": {
     "open_dropdown": "打开下拉菜单",
     "close_dropdown": "关闭下拉菜单"
+  },
+  "dropdown_button": {
+    "more_options": "更多选项"
+  },
+  "breadcrumb": {
+    "show_hidden_items": "显示隐藏的路径项"
   }
 }

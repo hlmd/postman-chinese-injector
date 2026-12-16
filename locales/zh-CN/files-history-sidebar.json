@@ -55,6 +55,10 @@
   "error_rejected": "远程仓库有你本地尚未包含的提交。请先在终端中合并或变基，然后再推送。",
   "error_not_fast_forward": "你的分支和远程仓库都有改动。请在终端中进行合并或变基。",
   "error_local_changes": "拉取会覆盖你尚未提交的文件。请先提交它们。",
+  "error_mixed_line_endings": "{name} 混用了多种换行符。请在文本编辑器中解决其冲突。",
+  "error_not_utf8_text": "{name} 不是 UTF-8 文本。请在文本编辑器中解决其冲突。",
+  "error_incomplete_conflict": "{name} 中的某个冲突缺少标记。请在文本编辑器中解决。",
+  "error_changed_on_disk": "{name} 在解决冲突期间发生了变化，因此未被覆盖。在它之前已解决的文件保持已解决状态。请重试。",
   "error_no_upstream": "此分支尚未推送，因此没有可拉取的内容。",
   "create_pr": "创建 PR",
   "createPr_failed": "无法打开拉取请求页面",
@@ -65,9 +69,12 @@
   "push_tooltip_title": "{count, plural, one {# 个提交待推送到 {branch}} other {# 个提交待推送到 {branch}}}",
   "push_tooltip_more": "{count, plural, one {以及另外 # 个} other {以及另外 # 个}}",
   "push_disabled_diverged": "你的分支和远程仓库都有改动。请先在终端中合并它们。",
-  "diverged_notice": "{branch} 与其远程分支都有新的改动（{ahead} 个待推送，{behind} 个待拉取）。请先在终端中合并或变基，然后再推送。",
   "partially_staged_tooltip": "此文件的部分内容已在别处暂存。在此提交将包含其全部更改。",
-  "conflicted_tooltip": "此文件存在合并冲突。请先解决冲突再提交。",
+  "conflicted_tooltip": "合并冲突",
+  "conflict_accept_all_current": "全部接受当前更改",
+  "conflict_accept_all_incoming": "全部接受传入更改",
+  "conflict_accept_all_both": "接受两者",
+  "resolve_conflicts_failed": "无法解决冲突",
   "panel_title": "文件",
   "panel_title_with_count": "文件（{count}）",
   "open_file": "打开文件",
@@ -90,5 +97,6 @@
   "busy_push": "请等待推送完成。",
   "busy_pull": "请等待拉取完成。",
   "busy_fetch": "请等待获取完成。",
-  "busy_discard": "请等待放弃操作完成。"
+  "busy_discard": "请等待放弃操作完成。",
+  "busy_resolve_conflicts": "请等待冲突解决完成。"
 }

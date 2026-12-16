@@ -84,6 +84,10 @@
     "empty_state": {
       "description": "输入 URL 或命令以从服务加载支持的工具、提示和资源。",
       "cta": "加载功能"
+    },
+    "skills": {
+      "tab": "技能",
+      "empty": "此服务器上未找到技能"
     }
   },
   "connect_button": {
@@ -333,6 +337,42 @@
         "not_supported": "不支持",
         "unavailable": "不可用"
       }
+    }
+  },
+  "skills": {
+    "preview": {
+      "origin": "由此 MCP 服务器在 {uri} 提供",
+      "dynamic": "此技能为动态生成，服务器不发布摘要，因此无法验证其文件。",
+      "allowed_tools": "此技能请求 allowed-tools：{tools}。对于通过 MCP 提供的技能，除非用户批准，否则宿主必须忽略此项。",
+      "limit_resources": "此技能列出了 {count} 个文件，超过了所有宿主都必须接受的 {limit} 个上限。",
+      "limit_size": "此技能的文件总计 {size} 字节，超过了所有宿主都必须接受的 {limit} 字节上限。",
+      "frontmatter": "前置元数据",
+      "files": "文件",
+      "files_count": "{count, plural, one {# 个文件} other {# 个文件}}",
+      "files_shown": "显示 {count} 个文件中的 {shown} 个",
+      "summary": "{total} 个文件中有 {matched} 个与清单匹配",
+      "summary_failed": "{count} 个失败",
+      "stale_manifest": "如果你在服务器上修改了此文件，请再次发送 skills/get 以刷新清单。",
+      "recheck": "重新检查",
+      "recheck_tooltip": "从服务器重新读取所显示的文件，并与此 skills/get 结果进行核对",
+      "load_more": "加载{count, plural, one {另外 # 个文件} other {另外 # 个文件}}",
+      "unverified_content": "{reason}。以下是服务器返回的内容。",
+      "skill_content": "SKILL.md",
+      "back_to_skill": "返回 SKILL.md",
+      "media_not_loaded": "图片或视频未加载：{name}",
+      "size": "{size} 字节"
+    },
+    "status": {
+      "pending": "未检查",
+      "checking": "正在检查…",
+      "verified": "与清单匹配",
+      "unverifiable": "无法验证（动态技能）",
+      "read_error": "读取失败：{message}",
+      "unlisted": "未列在该技能的文件中",
+      "missing_content": "服务器未返回此文件的内容",
+      "size": "大小不匹配：应为 {expected} 字节，实际为 {actual}",
+      "digest": "摘要不匹配：实际为 {actual}",
+      "frontmatter": "前置元数据与技能条目不匹配"
     }
   },
   "scripts": {

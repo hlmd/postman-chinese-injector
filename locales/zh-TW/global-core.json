@@ -167,5 +167,11 @@
   "http_method_dropdown": {
     "open_dropdown": "開啟下拉選單",
     "close_dropdown": "關閉下拉選單"
+  },
+  "dropdown_button": {
+    "more_options": "更多選項"
+  },
+  "breadcrumb": {
+    "show_hidden_items": "顯示隱藏的路徑項"
   }
 }

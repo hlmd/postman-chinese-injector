@@ -289,6 +289,10 @@
       "label": "匯入資料",
       "description": "匯入 Postman 資料轉儲。這可能會覆蓋現有資料。",
       "upload_files_label": "匯入資料檔案",
+      "import_target": "檔案將匯入到 {name}。",
+      "no_workspace_tooltip": "未找到活動工作區",
+      "no_workspace_message": "請開啟一個工作區以匯入資料。檔案將匯入到目前開啟的工作區。",
+      "go_to_workspaces": "前往工作區",
       "format_not_recognised_error": "匯入時出錯：格式無法識別",
       "import_conflict_modal": {
         "environment_already_exists": "環境 <0>{name}</0> 已存在。",

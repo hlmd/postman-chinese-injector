@@ -1,0 +1,9 @@
+{
+  "command_box": {
+    "instruction_text": "複製此命令並貼上到您的構建配置檔案中",
+    "copy_button": {
+      "label": "複製命令",
+      "copied": "已複製"
+    }
+  }
+}

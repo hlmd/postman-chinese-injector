@@ -533,6 +533,22 @@
     "success": "整合已成功刪除。",
     "error": "刪除整合時出錯，請重試。"
   },
+  "runLog": {
+    "title": "整合執行日誌",
+    "subtitle": "顯示最近 20 次執行整合的嘗試",
+    "refresh": "重新整理執行日誌",
+    "refresh_error": "獲取執行日誌時出錯，請稍後重試。",
+    "empty": "未找到執行日誌",
+    "columns": {
+      "time": "時間",
+      "status": "狀態"
+    },
+    "entity": "<label>{label}：</label>{name}",
+    "details_label": "檢視失敗詳情",
+    "trace_id": "跟蹤 ID：{traceId}",
+    "copy": "複製",
+    "copied": "已複製"
+  },
   "integrationSections": {
     "actions": {
       "connect": "新增整合",

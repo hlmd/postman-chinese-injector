@@ -1,0 +1,12 @@
+{
+  "compare_all_features": "比較所有功能",
+  "tier_current": "目前",
+  "capability_value_free": "免費",
+  "capability_value_usage_based": "按用量計費",
+  "step_copy_command": "複製命令",
+  "step_copy_command_label": "複製命令：{command}",
+  "step_copied": "已複製",
+  "load_error_title": "無法載入此頁面",
+  "load_error_description": "請檢查網路連線後重試。",
+  "load_error_retry": "重新載入"
+}

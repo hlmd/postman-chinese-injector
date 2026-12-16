@@ -306,6 +306,7 @@
     "menu": {
       "search_placeholder": "搜尋...",
       "no_results": "沒有結果",
+      "request_group": "請求",
       "no_permission_error": "您沒有執行該操作所需的權限。",
       "collection_create_error": "建立集合時出現問題。",
       "button_aria_label": "新增"

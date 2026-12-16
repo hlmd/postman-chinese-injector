@@ -299,7 +299,8 @@
       "internal_pool_forbidden": "您的團隊無權在此工作區中使用內部預發布執行器。請選擇其他出口選項。",
       "internal_pool_unavailable": "內部預發布執行器暫時不可用。請稍後重試，或選擇其他出口選項。",
       "local_values_policy_prohibited": "您的團隊或工作區策略禁止傳送一個或多個裝置值。請檢查變數設定後再重新開始執行。",
-      "local_values_disabled": "你的團隊未開啟從此裝置傳送值的功能。請重新開始執行以僅使用共享值。"
+      "local_values_disabled": "你的團隊未開啟從此裝置傳送值的功能。請重新開始執行以僅使用共享值。",
+      "create_in_progress": "你的帳戶正在啟動另一個性能測試。請檢視你的執行記錄，如果沒有找到，請稍後重試。"
     },
     "local_values": {
       "errors": {
@@ -738,5 +739,12 @@
   },
   "run_report": {
     "actions_menu_button_label": "檢視更多操作"
+  },
+  "perf_test_usage": {
+    "filters": {
+      "billing_period_select": {
+        "label": "計費週期："
+      }
+    }
   }
 }

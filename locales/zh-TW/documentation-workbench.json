@@ -42,7 +42,12 @@
         "team_docs": {
           "button": {
             "claim": "認領文件站點",
-            "view_docs": "檢視文件"
+            "view_docs": "檢視文件",
+            "ask": "請管理員認領",
+            "asked": "已通知管理員"
+          },
+          "ask_error": {
+            "generic": "無法聯絡你的管理員，請重試。"
           },
           "claim_error": {
             "not_admin": "只有團隊管理員可以認領這些文件。",
@@ -53,12 +58,14 @@
           "live_badge": "已上線",
           "ready": {
             "title": "你的文件站點已就緒",
-            "description": "由 Fern 根據你的集合構建。認領後即可自訂、發布並據為己有。"
+            "description": "由 Fern 根據你的集合構建。認領後即可自訂、發布並據為己有。",
+            "ask_description": "由 Fern 根據你的集合構建。只有管理員可以認領它以進行自訂和發布。"
           },
           "links": {
             "edit_styling": "編輯樣式",
             "view_dashboard": "檢視儀表板",
-            "settings": "設定"
+            "settings": "設定",
+            "connect_repository": "連線儲存庫"
           },
           "sync": {
             "syncing": "正在同步…",
@@ -67,11 +74,15 @@
             "last_synced_hours": "{count, plural, one {# 小時前已同步} other {# 小時前已同步}}",
             "last_synced_days": "{count, plural, =1 {昨天已同步} other {# 天前已同步}}",
             "last_synced_months": "{count, plural, =1 {上個月已同步} other {# 個月前已同步}}",
-            "last_synced_years": "{count, plural, =1 {去年已同步} other {# 年前已同步}}"
+            "last_synced_years": "{count, plural, =1 {去年已同步} other {# 年前已同步}}",
+            "stopped": "同步已停止：已在其他位置發布"
           }
         },
         "popover": {
-          "postman_company": "Postman 旗下公司"
+          "postman_company": "Postman 旗下公司",
+          "legacy_docs": "舊版文件",
+          "postman_docs": "Postman 文件",
+          "back_to_fern_docs": "Fern 文件"
         },
         "features": {
           "branded": "帶品牌、可自訂的開發者文件",
@@ -239,7 +250,12 @@
   "fern_team_docs_notification": {
     "button": {
       "claim_docs": "認領你的文件",
-      "view_docs": "檢視文件"
+      "view_docs": "檢視文件",
+      "ask": "請管理員認領",
+      "asked": "已通知管理員"
+    },
+    "ask_error": {
+      "generic": "無法聯絡你的管理員，請重試。"
     },
     "claim_error": {
       "not_allowed": "只有管理員或團隊公共工作區的編輯者才能認領這些文件。",
@@ -277,10 +293,12 @@
       "heading": "無法開始認領",
       "body": "我們這邊出了點問題，請稍後重試。"
     },
+    "ask_failed": "無法聯絡你的管理員，請稍後重試。",
     "button": {
       "view_docs": "檢視文件",
       "ask_admin": "聯絡管理員",
       "ask_admin_soon": "即將推出",
+      "asked_admin": "已通知管理員",
       "try_again": "重試"
     }
   }

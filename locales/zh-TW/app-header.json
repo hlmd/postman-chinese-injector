@@ -77,6 +77,8 @@
     "no_workspaces_found": "未找到工作區",
     "recently_visited": "最近訪問過",
     "more_workspaces": "更多工作空間",
+    "workspace_list_label": "工作區列表",
+    "loading_label": "正在載入...",
     "multi_partner_mode": {
       "on": "多夥伴"
     }
@@ -110,6 +112,10 @@
     "button_text": {
       "unstar": "取消星標",
       "star": "加星標"
+    },
+    "aria_label": {
+      "unstar_workspace": "取消收藏工作區 {workspaceName}",
+      "star_workspace": "收藏工作區 {workspaceName}"
     }
   },
   "workspace_preview_popover": {
@@ -636,6 +642,7 @@
         "code_mock": "程式碼模擬伺服器",
         "flow": "流程",
         "dataset": "資料集",
+        "monitor": "監控",
         "team": "發布者",
         "folder": "資料夾",
         "spec": "規範",
@@ -649,6 +656,7 @@
         "code_mock_plural": "Code Mock",
         "flow_plural": "流量",
         "dataset_plural": "資料集",
+        "monitor_plural": "監控",
         "team_plural": "團隊",
         "folder_plural": "資料夾",
         "spec_plural": "規範"

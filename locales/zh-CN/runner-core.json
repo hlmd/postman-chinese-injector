@@ -144,6 +144,7 @@
     "request_could_not_be_sent": "请求无法发送"
   },
   "results_request_details": {
+    "close_button_label": "关闭请求详情",
     "copy_full_body": "复制完整正文",
     "copied_full_body": "已复制完整正文（{total, number} 个字符）。",
     "copy_full_body_failed": "无法将完整正文复制到剪贴板。",

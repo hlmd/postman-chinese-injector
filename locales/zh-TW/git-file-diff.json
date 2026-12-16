@@ -11,13 +11,20 @@
   "file_not_shown_encoding": "此檔案不是 UTF-8 文字，無法顯示。",
   "file_not_shown_too_large": "此檔案過大，無法顯示。",
   "breadcrumb_label": "已更改的檔案",
-  "discard_all": "全部放棄",
-  "discard_all_tooltip": "將此檔案恢復到上次提交的版本",
+  "discard": "放棄",
+  "discard_tooltip": "將此檔案恢復到上次提交的版本",
   "discard_confirm_title": "要放棄對 {name} 的更改嗎？",
   "discard_confirm_body": "檔案將恢復到上次提交的版本。此操作無法在 Postman 中撤銷。",
   "discard_confirm_body_new": "此檔案尚未被 git 跟蹤，因此將被刪除。此操作無法在 Postman 中撤銷。",
   "discard_confirm_action": "放棄",
   "discard_cancel": "取消",
   "discard_failed": "無法放棄更改",
-  "save_failed": "無法儲存你的更改"
+  "save_failed": "無法儲存你的更改",
+  "conflicts_count": "{count, plural, one {# 個衝突} other {# 個衝突}}",
+  "conflict_previous": "上一個衝突",
+  "conflict_next": "下一個衝突",
+  "conflict_accept_all_current": "全部接受目前更改",
+  "conflict_accept_all_incoming": "全部接受傳入更改",
+  "conflict_accept_all_both": "接受兩者",
+  "conflict_stray_markers": "此檔案中仍有未構成完整衝突的衝突標記行。請刪除這些行或補全缺失的標記，然後儲存。"
 }
