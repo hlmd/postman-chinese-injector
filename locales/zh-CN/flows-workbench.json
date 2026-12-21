@@ -10,6 +10,9 @@
       "view_logs_label": "查看日志"
     }
   },
+  "block_menu": {
+    "integration_icon_alt": "{name} 徽标"
+  },
   "block_status_panel": {
     "pin_button": {
       "pin_label": "固定",
@@ -18,6 +21,17 @@
   },
   "copy_button": {
     "label": "复制"
+  },
+  "data_viewer": {
+    "bar_chart": {
+      "name": "{axes, select, both {按 {x_axis} 统计 {y_axis} 的柱状图} y {{y_axis} 的柱状图} x {按 {x_axis} 统计的柱状图} other {柱状图}}"
+    },
+    "gauge_chart": {
+      "name": "仪表盘，显示 {value}，范围 {min} 至 {max}"
+    },
+    "line_chart": {
+      "name": "{axes, select, both {按 {x_axis} 统计 {y_axis} 的折线图} y {{y_axis} 的折线图} x {按 {x_axis} 统计的折线图} other {折线图}}"
+    }
   },
   "deployments": {
     "actions_menu_button": {
@@ -32,6 +46,9 @@
         "label": "重新生成令牌"
       }
     }
+  },
+  "minimap": {
+    "label": "小地图"
   },
   "modal_header": {
     "close_button": {

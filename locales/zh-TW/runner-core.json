@@ -50,6 +50,15 @@
         "title": "雲端測試已啟動",
         "description": "你的雲端測試已啟動，但無法開啟。你可以在執行歷史中開啟它。"
       }
+    },
+    "load_collection": {
+      "title": "無法載入此集合",
+      "description": "請檢查網路連線後重試。大型集合可能需要更長的載入時間。",
+      "retry": "重試",
+      "unavailable": {
+        "title": "找不到此集合",
+        "description": "它可能已被刪除，或連結有誤。"
+      }
     }
   },
   "run_completion": {
@@ -90,7 +99,25 @@
     "local_file_hint": "此檔案僅儲存在你的計算機上。將其儲存為資料集，即可隨處複用，並使用 SQL 篩選、排序和清理行。",
     "save_as_dataset": "儲存為資料集",
     "reading_datafile": "正在讀取資料檔案",
-    "no_views_cta": "暫無檢視。<cta>建立一個</cta>",
+    "add_view_from_file": "從 CSV 或 JSON 檔案新增檢視",
+    "no_views_cta": "此資料集中還沒有檢視。<br/>立即從 CSV 或 JSON <cta>建立一個</cta>。",
+    "datasets_empty": {
+      "description": "使用資料集為集合執行建立可複用的測試資料。每一行作為一次迭代執行。",
+      "points": {
+        "start": "從 CSV 或 JSON 檔案開始，或連線即時資料庫。",
+        "reuse": "在集合執行、監控和效能測試中複用同一份資料。",
+        "shape": "使用 SQL 整理和構建資料結構。"
+      },
+      "learn_more": "瞭解更多"
+    },
+    "quick_create": {
+      "creating": "正在建立資料集",
+      "creating_view": "正在建立檢視",
+      "created_title": "成功",
+      "created_description": "資料集已建立",
+      "view_created_description": "檢視已建立",
+      "unsupported_file": "僅支援新增 CSV、JSON 和 NDJSON 檔案。"
+    },
     "column_type_select_aria_label": "{columnName} 型別",
     "file_type_select_aria_label": "檔案型別"
   },

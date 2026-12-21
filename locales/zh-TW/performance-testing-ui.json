@@ -14,6 +14,14 @@
       "install_in_terminal": "在終端中安裝",
       "run_in_terminal": "在終端中執行",
       "add_api_key_tooltip": "新增 API Key 後才能執行此命令",
+      "invalid_load": {
+        "virtual_users_not_whole_number": "請在“虛擬使用者數”中輸入整數以使用此命令",
+        "virtual_users_min": "虛擬使用者數至少為 {count} 才能使用此命令",
+        "virtual_users_max": "使用 Postman CLI 時，虛擬使用者數不能超過 {count}",
+        "duration_not_whole_number": "請在“測試時長”中輸入整數以使用此命令",
+        "duration_min": "測試時長至少為 {count, plural, one {# 分鐘} other {# 分鐘}}才能使用此命令",
+        "duration_max": "使用 Postman CLI 時，測試時長不能超過 {count, plural, one {# 分鐘} other {# 分鐘}}"
+      },
       "setup_collection_omitted": "此命令未包含初始化集合，因為 Postman CLI 只能執行已同步到 Postman 的集合。",
       "teardown_collection_omitted": "此命令未包含清理集合，因為 Postman CLI 只能執行已同步到 Postman 的集合。",
       "load_shape": {
@@ -723,16 +731,17 @@
     },
     "egress_local_hint": "出口路由僅適用於雲端執行。",
     "ci_cd": {
-      "toggle_button": "新增到 CI/CD",
-      "panel_aria_label": "新增到 CI/CD",
+      "description": "使用 Postman CLI 在每次構建時執行此測試。<Link><Text>閱讀設定指南</Text></Link>",
+      "open_button": "新增到 CI/CD",
+      "close_tooltip": "關閉",
       "install": {
         "heading": "安裝 Postman CLI",
-        "description": "在執行該命令的機器上<Link><Text>安裝 Postman CLI</Text></Link>。",
+        "description": "在執行流水線的機器上執行此命令，或檢視<Link><Text>其他安裝方式</Text></Link>。",
         "copy_tooltip": "複製安裝命令"
       },
       "run": {
-        "heading": "執行命令",
-        "docs_link": "在 CI/CD 流水線中執行效能測試",
+        "heading": "將執行命令新增到流水線",
+        "description": "將此命令複製到流水線的測試步驟中。它會按上方設定執行此測試。",
         "copy_tooltip": "複製執行命令"
       }
     }

@@ -66,6 +66,9 @@
     "export": {
       "label": "匯出"
     },
+    "view_in_files": {
+      "label": "開啟檔案"
+    },
     "manage_roles": {
       "label": "管理角色"
     },

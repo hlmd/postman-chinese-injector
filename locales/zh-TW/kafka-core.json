@@ -189,7 +189,7 @@
       "hex": "十六進位制"
     },
     "headers": "請求頭",
-    "ack": "Ack",
+    "ack": "確認",
     "generate": "根據 Schema 生成",
     "beautify": "美化",
     "generate_tooltip": "使用根據關聯 Schema 構建的範例替換該值",

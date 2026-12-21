@@ -92,11 +92,14 @@
     "run_limit_error": {
       "title": "監控已暫停",
       "free_body": "你已達到免費計劃的上限。請升級以恢復監控。",
+      "sales_led_body": "你的團隊已達到監控數量上限。請聯絡銷售以增加額度。",
       "paid_manage_body": "請開啟按量付費或購買額度包以恢復監控。",
-      "paid_upgrade_body": "升級計劃以執行更多監控。",
+      "paid_blocks_body": "請購買額度包以恢復監控。",
       "paid_ask_admin_body": "請聯絡管理員開啟按量付費或購買額度包以恢復監控。",
+      "paid_ask_admin_blocks_body": "請聯絡管理員購買額度包以恢復監控。",
       "upgrade": "升級",
       "manage": "管理",
+      "contact_sales": "聯絡銷售",
       "upgrade_heading": "升級以保持監控持續執行",
       "manage_modal": {
         "title": "管理帳單",
@@ -110,7 +113,32 @@
           "title": "購買額度包",
           "point_1": "通過監控額度包提高團隊的每月上限。",
           "point_2": "新增到訂閱中的額度包將隨計劃一併計費。"
+        },
+        "description_with_count": "由於已達到套餐上限，{count, plural, one {# 個監控} other {# 個監控}}已暫停。請選擇如何繼續監控。"
+      },
+      "header_pill": {
+        "label": "恢復 {count, plural, one {# 個監控} other {# 個監控}}",
+        "tooltip": {
+          "paid_manage": "由於你已達到套餐上限，監控已暫停。請開啟按量付費或購買額度包以恢復監控。",
+          "paid_upgrade": "由於你已達到套餐上限，監控已暫停。請購買額度包以恢復監控。",
+          "paid_member": "由於你的團隊已達到套餐上限，監控已暫停。請聯絡管理員以恢復監控。",
+          "paid_member_blocks": "由於你的團隊已達到套餐上限，監控已暫停。請聯絡管理員購買額度包。",
+          "free_upgrade": "由於你已達到免費套餐上限，監控已暫停。請升級以恢復監控。",
+          "free_member": "由於你的團隊已達到免費套餐上限，監控已暫停。請聯絡管理員升級。",
+          "sales_led": "由於你的團隊已達到套餐上限，監控已暫停。請聯絡銷售以增加額度。"
         }
+      },
+      "contact_admin_modal": {
+        "paid_title": "聯絡管理員",
+        "paid_description": "由於你的團隊已達到套餐上限，監控已暫停。請聯絡擁有帳單角色的管理員執行以下任一操作：",
+        "paid_blocks_description": "由於你的團隊已達到套餐上限，監控已暫停。請聯絡擁有帳單角色的管理員：",
+        "free_title": "聯絡管理員升級",
+        "free_description": "由於你的團隊已達到免費套餐上限，監控已暫停。只有團隊管理員才能升級套餐。",
+        "payg_title": "開啟按量付費",
+        "payg_description": "在超出團隊每月上限後繼續執行監控。額外用量將在帳單週期結束時計費。",
+        "blocks_title": "購買額度包",
+        "blocks_description": "通過監控額度包提高團隊的每月上限。額度包隨套餐一起計費。",
+        "find_admin": "查詢管理員"
       }
     },
     "user_visible_action": {
@@ -147,6 +175,10 @@
       "finished_failure": "{entityType, select, monitor {Monitor} schedule {日程} other {{entityType}}} 執行完成 - 檢查失敗的測試。",
       "finished_error": "{entityType, select, monitor {Monitor} schedule {日程} other {{entityType}}} 執行失敗。",
       "finished_abort": "{entityType, select, monitor {Monitor} schedule {日程} other {{entityType}}} 執行超時。",
+      "finished_abort_result_undelivered": "{entityType, select, monitor {監控} schedule {計劃} other {{entityType}}}執行已完成，但無法獲取其結果。",
+      "finished_abort_unresponsive": "{entityType, select, monitor {監控} schedule {計劃} other {{entityType}}}執行因無回應而超時。",
+      "finished_abort_not_started": "{entityType, select, monitor {監控} schedule {計劃} other {{entityType}}}執行在啟動前超時。",
+      "finished_abort_unexpected_error": "{entityType, select, monitor {監控} schedule {計劃} other {{entityType}}}執行因意外錯誤而失敗。",
       "finished_abort_invalid_resource": "關聯的集合或環境不可訪問或已被刪除。",
       "finished_abort_deleted_collection": "關聯的集合已被刪除。",
       "finished_abort_deleted_environment": "關聯的環境已被刪除。",
@@ -281,7 +313,12 @@
       "clear_filters_description": "清除篩選條件以檢視監控執行情況",
       "all_requests": "請求",
       "all_regions": "地區",
-      "all_runners": "執行器"
+      "all_runners": "執行器",
+      "go_to": {
+        "placeholder": "跳轉到",
+        "reset_button": "重置",
+        "apply_button": "應用"
+      }
     },
     "monitor_action_error": {
       "create": "無法建立監控",
@@ -595,11 +632,17 @@
       "accepted_formats": "CSV、JSON",
       "select_from_computer": "從計算機中選擇",
       "new_dataset_no_permission": "你沒有在此工作區中建立資料集的權限。",
-      "no_datasets": "此工作區中還沒有資料集。",
-      "no_views": "還沒有檢視。",
-      "create_view": "新增一個",
+      "add_view_from_file": "從 CSV 或 JSON 檔案新增檢視",
+      "no_views_cta": "此資料集中還沒有檢視。<br/>立即從 CSV 或 JSON <cta>建立一個</cta>。",
       "open_in_tab": "在新標籤頁中開啟",
       "dataset_create_failed": "資料集建立失敗，請重試。",
+      "creating_dataset": "正在建立資料集",
+      "creating_view": "正在建立檢視",
+      "created_title": "成功",
+      "created_description": "資料集已建立",
+      "view_created_description": "檢視已建立",
+      "dataset_file_too_large": "此檔案過大，無法儲存為資料集。請選擇小於 {limitMb} MB 的檔案。",
+      "unsupported_dataset_file": "僅支援新增 CSV、JSON 和 NDJSON 檔案。",
       "strategy_label": "迭代策略",
       "strategy_tooltip": "集合執行多少次，以及檢視的資料行用盡後，剩餘迭代如何取數。",
       "run_label": "執行",
@@ -701,7 +744,7 @@
     "checks_info_many": "將作為測試新增到每個請求中。任一檢查項失敗，監控執行即失敗。",
     "status_code_check": "狀態碼為",
     "response_time_check": "回應時間低於",
-    "response_time_unit": "ms",
+    "response_time_unit": "毫秒",
     "whole_number_error": "請輸入整數",
     "cancel": "取消",
     "confirm": "確認",

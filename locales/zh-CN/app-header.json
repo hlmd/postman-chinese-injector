@@ -119,6 +119,11 @@
     }
   },
   "workspace_preview_popover": {
+    "created_by_label": "创建者",
+    "owned_by_label": "所有者",
+    "private_user": "私密用户",
+    "creator_profile_link_aria_label": "打开 {name} 的个人资料",
+    "own_profile_link_aria_label": "打开你的个人资料",
     "partner_workspace_banner": {
       "default": "合作伙伴可以访问此工作区",
       "multi_partner_workspace": "与多个组织的合作伙伴共享"
@@ -465,6 +470,12 @@
       "all_invited": "所有 Git 合作者都已被邀请！",
       "people_with_access": "有访问权限的人",
       "show_all": "显示全部"
+    },
+    "upgrade_banner": {
+      "description": "只有 Team 套餐才能邀请他人并协作。",
+      "upgrade_button_label": "查看 Team 套餐",
+      "invite_disabled_tooltip": "升级套餐即可邀请他人协作。",
+      "live_session_disabled_tooltip": "升级套餐即可开始实时会话。"
     }
   },
   "move_to_invite": {

@@ -95,6 +95,8 @@
         "document": "文档",
         "mock": "代码模拟服务器",
         "dataset": "数据集",
+        "datasource": "数据源",
+        "view": "视图",
         "monitor": "监控"
       },
       "featured_label": "精选",
@@ -138,6 +140,8 @@
           "document": "文档",
           "mock": "Code Mock",
           "dataset": "数据集",
+          "datasource": "数据源",
+          "view": "视图",
           "monitor": "监控"
         }
       }

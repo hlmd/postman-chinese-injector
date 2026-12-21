@@ -47,7 +47,7 @@
     "entity_id_info": "該實體是 Postman 生成的 SAML 請求的發出者，也是任何入站 SAML 回應的預期受眾。",
     "login_url": "登入URL",
     "login_url_info": "用於啟動單點登入的快捷方式 URL。",
-    "acs_url": "ACS URL",
+    "acs_url": "ACS 地址",
     "acs_url_info": "SAML 斷言消費者服務 (ACS) URL 是通過 HTTP POST 呼叫將 SAML 斷言傳送到的位置。",
     "download_encryption_cert": "下載加密證書",
     "download_encryption_cert_tooltip": "公鑰證書，用於對 SAML 斷言進行數字加密。",

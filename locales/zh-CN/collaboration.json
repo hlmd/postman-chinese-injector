@@ -215,8 +215,17 @@
     }
   },
   "workspace_updates": {
+    "update_card": {
+      "creator_profile_link_aria_label": "打开 {name} 的个人资料",
+      "slack_icon_alt": "Slack"
+    },
+    "update_comment": {
+      "commenter_profile_link_aria_label": "打开 {name} 的个人资料"
+    },
     "create_update": {
-      "update_type_aria_label": "动态类型"
+      "update_type_aria_label": "动态类型",
+      "description_placeholder": "为你的动态添加简短描述...",
+      "description_aria_label": "动态描述"
     },
     "create_update_modal": {
       "heading": "发布更新",

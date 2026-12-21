@@ -130,6 +130,7 @@
     "dropdown": {
       "internal": {
         "team_label": "{name} 中的所有人",
+        "team_label_without_name": "您團隊中的所有人",
         "personal_label": "僅限您和受邀人員"
       },
       "public": {
@@ -143,7 +144,75 @@
       "review_their_prefix": "檢視他們的",
       "review_request_link": "請求。"
     },
-    "view_in_settings": "在設定中檢視"
+    "view_in_settings": "在設定中檢視",
+    "access_menu": {
+      "options": {
+        "invited_people": "僅受邀人員",
+        "invited_partners": "僅受邀合作伙伴"
+      },
+      "workspace_types": {
+        "internal": "內部工作區",
+        "public": "公共工作區",
+        "partner": "合作伙伴工作區"
+      },
+      "confirm_public": {
+        "title": "將此工作區設為公開？",
+        "body": "允許<strong>網際網路上的任何人</strong>訪問此工作區後，其所有內容都將公開可見。您可以隨時更改工作區訪問權限。",
+        "confirm": "將工作區設為公開"
+      },
+      "confirm_promote": {
+        "title": "允許受邀合作伙伴訪問？",
+        "body": "您將成為<1><0>合作伙伴經理</0></1>，並可管理合作伙伴訪問權限。",
+        "confirm": "允許合作伙伴訪問"
+      },
+      "confirm_partner": {
+        "title": "允許受邀合作伙伴訪問？",
+        "body": "您邀請的合作伙伴將能夠訪問此工作區。您可以隨時更改工作區訪問權限。",
+        "confirm": "允許合作伙伴訪問"
+      },
+      "confirm_leave_public": {
+        "title": "移除公開訪問權限？",
+        "body": "<strong>網際網路上的任何人</strong>都將無法再訪問此工作區。您可以隨時更改工作區訪問權限。",
+        "confirm": "移除公開訪問權限"
+      },
+      "confirm_leave_partner": {
+        "title": "停止與合作伙伴共享？",
+        "body": "合作伙伴將無法再訪問此工作區。您可以隨時更改工作區訪問權限。",
+        "confirm": "更改訪問權限"
+      },
+      "request": {
+        "public": {
+          "title": "申請將此工作區設為公開",
+          "body": "要允許<strong>網際網路上的任何人</strong>訪問此工作區，您需要獲得一位社群經理的批准。",
+          "note_placeholder": "簡要說明您為何要將此工作區設為公開…",
+          "sent": "社群經理回覆後，您將收到通知。"
+        },
+        "partner": {
+          "title": "申請與合作伙伴共享此工作區",
+          "body": "要與<strong>受邀合作伙伴</strong>共享此工作區，您需要獲得一位合作伙伴經理的批准。",
+          "note_placeholder": "簡要說明您為何要與合作伙伴共享此工作區…",
+          "sent": "合作伙伴經理回覆後，您將收到通知。"
+        },
+        "team": {
+          "title": "申請讓 {team} 中的所有人獲得訪問權限",
+          "body": "要讓<strong>{team} 中的所有人</strong>訪問此工作區，您需要獲得一位稽核者的批准。",
+          "meanwhile_squad": "在此期間，<strong>{squad} 中的所有人</strong>將獲得訪問權限。",
+          "meanwhile_squad_unnamed": "在此期間，<strong>您團隊中的所有人</strong>將獲得訪問權限。",
+          "note_placeholder": "簡要說明 {team} 中的所有人為何需要訪問權限…",
+          "sent": "稽核者回復後，您將收到通知。"
+        },
+        "note_label": "審批申請備註",
+        "submit": "提交申請"
+      },
+      "cancel": "取消",
+      "remove_access": "移除訪問權限",
+      "note_too_long": "備註最多隻能包含 {limit} 個字元。",
+      "remove_partners": {
+        "title": "移除所有合作伙伴？",
+        "body": "{count, plural, one {<strong># 個合作伙伴</strong>有權訪問此工作區。} other {<strong># 個合作伙伴</strong>有權訪問此工作區。}}在工作區移入您的團隊之前，合作伙伴將被移除並失去訪問權限。",
+        "confirm": "更改訪問權限"
+      }
+    }
   },
   "description_new": {
     "heading": "工作區描述",
@@ -188,7 +257,8 @@
           "title": "無法選擇環境",
           "description": "只是網路故障，請重試。"
         }
-      }
+      },
+      "remove_pin_label": "取消固定 {name}"
     },
     "pinned_document": {
       "pin_button": "將文件固定到概覽",
@@ -205,7 +275,10 @@
           "title": "無法新增 README",
           "description": "只是線路出了點小問題，請重試。"
         }
-      }
+      },
+      "open_button": "開啟文件",
+      "edit_button": "編輯文件",
+      "change_button": "更改固定的文件"
     },
     "environment": {
       "no_environment": "無環境",
@@ -469,6 +542,7 @@
       "disconnect_to_change": "斷開連線以進行更改",
       "pending_visibility_request_tooltip": "存在待處理的可見性更改請求時，您無法執行此操作。",
       "remove_partners_checkbox_label": "移除所有合作伙伴",
+      "remove_partners_info_text": "更改此工作區的型別之前，應先移除其中的所有合作伙伴。",
       "remove_git_connection": {
         "info_text_with_repo": "此工作區已連線到 Git 儲存庫 {repoName}。合作伙伴工作區和公共工作區不支援 Git 連線，因此該連線將被移除。",
         "info_text_without_repo": "此工作區已連線到本地資料夾。合作伙伴工作區和公共工作區不支援資料夾連線，因此該連線將被移除。",
@@ -641,6 +715,8 @@
       "manage_access_label": "管理訪問權限",
       "can_access_label": "可以訪問",
       "select_role_aria_label": "選擇角色",
+      "select_role_aria_label_for_squad": "選擇小組的角色",
+      "select_role_aria_label_for_org": "選擇組織的角色",
       "role_dropdown_aria_label": "更改 {memberName} 的角色，目前為 {currentRole}",
       "user_list_label": "{firstUser}、{secondUser} 及{count, plural, =1 {另外 # 人} other {另外 # 人}}",
       "show_more": "展開",
@@ -861,6 +937,7 @@
       }
     },
     "access_requests": {
+      "requester_profile_link_aria_label": "開啟 {name} 的個人資料",
       "approve_cta": "批准",
       "deny_cta": "拒絕",
       "info_text": "<boldText>{name}</boldText> 請求成為此工作區的<boldText>{requested_role}</boldText>。",
@@ -890,6 +967,9 @@
       "info_text": "is requesting to make this a <1>{visibility}</1> workspace.",
       "ex_team_member_info_text": "<0>一位前團隊成員曾請求將此工作區的可見性更改為<1>{visibility}</1></0>",
       "ex_team_member_name": "前團隊成員",
+      "requester_profile_link_aria_label": "開啟 {name} 的個人資料",
+      "ex_team_member_profile_link_aria_label": "開啟前團隊成員的個人資料",
+      "show_more_notes": "顯示更多",
       "team_visibility_change_text": "您團隊的資料也將被公開。",
       "approve_cta": "批准",
       "deny_cta": "拒絕",
@@ -959,13 +1039,18 @@
       },
       "primary_action_text": "應用主題",
       "secondary_action_text": "重置為預設值",
-      "thumbnail_label": "預覽"
+      "thumbnail_label": "預覽",
+      "preview_switch": {
+        "light": "以淺色模式預覽",
+        "dark": "以深色模式預覽"
+      }
     }
   },
   "workspace_rfa": {
     "modal": {
       "workspace_rfa_title": "申請編輯？",
       "entity_rfa_title": "申請編輯？",
+      "loading": "正在載入…",
       "info_text": "工作區管理員將稽核您編輯此工作區中資源的請求，一旦獲批，您將成為編輯者。",
       "partner_workspace_info_text": "工作區管理員將稽核此請求，一旦獲批，您即可在此工作區中建立、編輯、復刻和匯出資源",
       "entity_info_text": "您編輯此 {entityType} 的請求將被稽核，一旦獲批，您將成為編輯者。",

@@ -23,5 +23,11 @@
     "copy_link": "複製連結",
     "redeploy": "重新部署",
     "delete": "刪除"
+  },
+  "preview_card": {
+    "status": {
+      "live": "執行中",
+      "idle": "空閒"
+    }
   }
 }

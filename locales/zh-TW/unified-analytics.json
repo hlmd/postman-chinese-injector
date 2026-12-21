@@ -502,7 +502,7 @@
       "open_details": "開啟{metric}詳情",
       "occupied_seats": "已佔用席位",
       "unbilled_seats": "未計費席位",
-      "of_limit": "/ {limit}",
+      "usage_of_limit": "<value>{usage}</value> <limit>/ {limit}</limit>",
       "since": "自 {month} 以來 {change}",
       "left": "剩餘 {count}",
       "projection": "預計 {date} 前約 {value}",
@@ -517,8 +517,8 @@
       "over_time": "{metric}隨時間變化",
       "percent_of_limit": "占上限的百分比",
       "this_cycle": "本週期",
-      "seats_occupied_percent": "佔用率",
-      "seats_unoccupied": "未佔用席位",
+      "billed_seat_occupancy": "計費席位佔用",
+      "unoccupied_billed_seats": "未佔用的計費席位",
       "descriptions": {
         "occupied_seats": "您的團隊成員目前佔用的已計費席位。",
         "unbilled_seats": "通過 Auto-Flex 新增但尚未計費的席位，將計入您的下一次續費。下方的週期日期和使用者對應最近一個完整的 Auto-Flex 週期。",
@@ -528,15 +528,10 @@
         "integrations": "未刪除的整合數量，與套餐上限對比。",
         "custom_domains": "正在使用的自訂域名數量，與套餐上限對比。"
       },
-      "left": "剩餘",
-      "over_by": "超出",
-      "on_pace": "預計達到",
-      "on_pace_hint": "截至 {date}",
-      "info_aria": "關於{metric}",
-      "left_hint": "距離上限",
-      "over_by_hint": "超過上限",
-      "occupancy_hint": "佔已計費席位",
-      "unoccupied_hint": "未使用"
+      "remaining_allowance": "剩餘額度",
+      "limit_overage": "超出上限",
+      "projected_by_date": "預計至 {date}",
+      "info_aria": "關於{metric}"
     },
     "plan": {
       "title": "套餐",

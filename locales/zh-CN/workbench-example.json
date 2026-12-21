@@ -429,6 +429,10 @@
         "clear_response": "清除响应",
         "add_to_jira_cloud": "添加到 Jira Cloud"
       },
+      "update_example_toast": {
+        "success": "示例已更新。",
+        "error": "无法更新示例。请重试。"
+      },
       "disable_save_response_reason": {
         "activeSSEStream": "请先关闭流以保存响应。",
         "no_permission": "您需要拥有该集合的编辑者权限才能保存示例。",

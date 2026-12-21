@@ -95,6 +95,8 @@
         "document": "文件",
         "mock": "程式碼模擬伺服器",
         "dataset": "資料集",
+        "datasource": "資料來源",
+        "view": "檢視",
         "monitor": "監控"
       },
       "featured_label": "精選",
@@ -138,6 +140,8 @@
           "document": "文件",
           "mock": "Code Mock",
           "dataset": "資料集",
+          "datasource": "資料來源",
+          "view": "檢視",
           "monitor": "監控"
         }
       }

@@ -7,5 +7,6 @@
   "copy": "複製",
   "paste": "貼上",
   "select_all": "選擇全部",
-  "open_request": "開啟請求"
+  "open_in_workbench": "在工作臺中開啟",
+  "view_in_files_not_found": "找不到此項對應的檔案"
 }

@@ -67,7 +67,7 @@
     },
     "input_label": {
       "local_file": "檔案",
-      "remote_file": "URL"
+      "remote_file": "地址"
     },
     "segment_label": {
       "username": "使用者名稱",
@@ -146,7 +146,7 @@
     },
     "location": {
       "file_label": "檔案",
-      "url_label": "URL",
+      "url_label": "地址",
       "connection_label": "連線字串",
       "url_placeholder": "https://example.com/data.csv",
       "choose_file": "選擇檔案",
@@ -666,6 +666,7 @@
       }
     },
     "tabs": {
+      "docs": "文件",
       "query": "查詢",
       "authorization": "身份驗證",
       "visualize": "視覺化",
@@ -699,6 +700,13 @@
       "title": "出錯了",
       "description": "{region} 遇到意外錯誤。你的請求未受影響，請重試。",
       "region_fallback": "檢視",
+      "regions": {
+        "data_request": "資料請求",
+        "docs_editor": "文件編輯器",
+        "query_editor": "查詢編輯器",
+        "response_pane": "回應面板",
+        "visualize_editor": "視覺化編輯器"
+      },
       "try_again": "重試"
     },
     "response": {

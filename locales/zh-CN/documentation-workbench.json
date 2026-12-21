@@ -37,7 +37,12 @@
           "offline_tooltip": "你当前处于离线状态",
           "claim": "认领文档站点",
           "live": "文档站点已上线",
-          "publish": "发布文档站点"
+          "publish": "发布文档站点",
+          "view_site": {
+            "team": "查看团队站点",
+            "workspace": "查看 {workspaceName} 站点",
+            "workspace_unnamed": "查看工作区站点"
+          }
         },
         "team_docs": {
           "button": {
@@ -66,6 +71,13 @@
             "view_dashboard": "查看仪表板",
             "settings": "设置",
             "connect_repository": "连接仓库"
+          },
+          "site_picker": {
+            "label": "站点：",
+            "button_label": "站点：{site}",
+            "team": "团队站点",
+            "workspace": "{workspaceName} 站点",
+            "workspace_unnamed": "工作区站点"
           },
           "sync": {
             "syncing": "正在同步…",

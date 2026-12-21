@@ -343,7 +343,8 @@
     "loading": "載入中...",
     "error": "發生錯誤",
     "retry": "重試",
-    "clear": "清除"
+    "clear": "清除",
+    "view_in_files": "開啟檔案"
   },
   "empty_state": {
     "title": "該面板中沒有專案",

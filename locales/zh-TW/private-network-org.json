@@ -43,7 +43,9 @@
       "lastUpdated": "最後更新",
       "viewWorkspace": "檢視工作區",
       "defaultUser": "使用者",
-      "defaultRequester": "請求者"
+      "defaultRequester": "請求者",
+      "profile_link_label": "開啟 {name} 的個人資料",
+      "profile_link_label_unnamed": "開啟個人資料"
     },
     "item": {
       "approve": "批准",

@@ -1,0 +1,12 @@
+{
+  "issue_form": {
+    "topic": {
+      "label": "<strong>你遇到了什么问题？</strong>（必填）",
+      "placeholder": "问题标题"
+    },
+    "description": {
+      "label": "<strong>描述你的问题</strong>（必填）",
+      "placeholder": "添加问题的详细信息，包括截图、版本等..."
+    }
+  }
+}

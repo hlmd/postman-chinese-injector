@@ -1,11 +1,34 @@
 {
   "initializing": {
-    "confirming_connect_message": "正在检查你的 Wiz 连接…",
     "loading_posture_message": "正在加载你的安全态势…"
   },
   "at_risk_services": {
     "owner_filter": {
       "label": "负责人"
     }
+  },
+  "overview_trend_cards": {
+    "kev_exposure": "KEV 暴露",
+    "vulnerability_findings": "漏洞发现",
+    "exposed_secrets": "已暴露的密钥",
+    "open_kev_exposure": "未解决的 KEV 暴露",
+    "open_vulnerability_findings": "未解决的漏洞发现",
+    "open_exposed_secrets": "未解决的已暴露密钥"
+  },
+  "vulnerabilities_page": {
+    "severity_donut_title": "按严重程度划分的当前状态",
+    "trend_card_title": "过去 7 天的漏洞"
+  },
+  "secrets_page": {
+    "severity_donut_title": "按严重程度划分的当前状态",
+    "trend_card_title": "过去 7 天的密钥暴露"
+  },
+  "trend_card": {
+    "show_series_label": "显示{series}",
+    "hide_series_label": "隐藏{series}"
+  },
+  "severity_donut": {
+    "show_severity_label": "显示{severity}",
+    "hide_severity_label": "隐藏{severity}"
   }
 }

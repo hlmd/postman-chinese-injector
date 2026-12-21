@@ -7,5 +7,6 @@
   "copy": "复制",
   "paste": "粘贴",
   "select_all": "选择全部",
-  "open_request": "打开请求"
+  "open_in_workbench": "在工作台中打开",
+  "view_in_files_not_found": "找不到此项对应的文件"
 }

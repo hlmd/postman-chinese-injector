@@ -90,7 +90,7 @@
           },
           "company_systems": {
             "label": "公司系统处理工作区创建",
-            "helper_text": "只有选定的人员和组可以直接在 Postman 中创建工作区。"
+            "helper_text": "选择可以直接在 Postman 中创建工作区的人员和群组。"
           }
         }
       },
@@ -102,11 +102,12 @@
         "label": "选择人员和组"
       },
       "allowed_members": {
-        "label": "选择人员和组"
+        "label": "选择人员和组",
+        "helper_text": "超级管理员仍可创建工作区，因为他们通过角色继承了该权限。"
       },
       "custom_message": {
         "label": "自定义消息",
-        "helper_text": "当组织成员尝试在 Postman 中创建工作区时向其显示。",
+        "helper_text": "当{lower}成员尝试在 Postman 中创建工作区时显示。",
         "placeholder": "解释为何禁止创建工作区，以及用户可以在哪里请求创建工作区..."
       },
       "save": "保存更改",
@@ -539,15 +540,51 @@
     "team_discovery": {
       "title": "使这个团队可以被发现",
       "description": "@{domain} 的人可以看到这个团队和请求来加入。",
+      "all_domains": {
+        "title": "让所有团队可被发现",
+        "description": "来自任一已验证域名的任何人都可以看到此团队并申请加入。",
+        "enabled_count": "已为 {count}/{total} 个域名开启团队发现"
+      },
+      "apply_to_individual": "应用到单个团队",
+      "domain_toggle_aria_label": "@{domain} 的团队发现",
+      "confirm_modal": {
+        "enable": {
+          "heading": "为所有域名开启此团队的团队发现？",
+          "body": "此设置将应用于团队的全部 {count, plural, one {# 个域名} other {# 个域名}}。邮箱匹配的任何人都可以看到此团队并申请加入。你可以随时关闭此功能。"
+        },
+        "disable": {
+          "heading": "为所有域名关闭团队发现？",
+          "body": "此设置将应用于团队的全部 {count, plural, one {# 个域名} other {# 个域名}}。邮箱匹配的人员将无法再找到此团队，且所有域名的自动加入都将关闭。你可以随时重新开启。"
+        }
+      },
+      "toast": {
+        "domain_enabled": {
+          "title": "团队发现已开启",
+          "description": "来自 @{domain} 的人员现在可以看到此团队并申请加入。"
+        },
+        "domain_disabled": {
+          "title": "团队发现已关闭",
+          "description": "来自 @{domain} 的人员将无法再找到或自动加入此团队。"
+        },
+        "all_enabled": {
+          "title": "已为所有域名开启团队发现",
+          "description": "来自已验证域名的人员现在可以看到此团队并申请加入。"
+        },
+        "all_disabled": {
+          "title": "已为所有域名关闭团队发现",
+          "description": "来自已验证域名的人员将无法再找到或自动加入此团队。"
+        }
+      },
       "auto_join": {
         "title": "允许人们自动加入此团队",
         "description": "来自 @{domain} 的人可以通过团队发现自动加入这个团队。",
         "settings": "团队加入设置",
         "domain_toggle_aria_label": "@{domain} 的自动加入",
+        "apply_to_individual": "应用到单个团队",
         "all_domains": {
           "title": "允许所有域名自动加入",
           "title_single_domain": "允许你的域名自动加入",
-          "description": "来自你任一已验证域名的用户，都可以通过团队发现自动加入本团队。你也可以为每个域名单独设置是否允许自动加入。",
+          "description": "来自任一已验证域名的任何人都可以通过团队发现自动加入此团队。",
           "description_single_domain": "来自你已验证域名的用户，可以通过团队发现自动加入本团队。",
           "enabled_count": "{total} 个域名中已有 {count} 个开启自动加入"
         },
@@ -658,7 +695,8 @@
       "type_filter_status": "状态",
       "type_filter_default": "普通",
       "action_edit": "编辑",
-      "action_delete": "删除"
+      "action_delete": "删除",
+      "row_actions_label": "{tagName} 的更多操作"
     },
     "create_modal": {
       "heading": "创建标签",

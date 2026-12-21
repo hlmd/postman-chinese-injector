@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "cost_label": "升级费用",
+    "calculating_label": "计算中…"
+  },
+  "ineligible": {
+    "banner_title": "此套餐变更需要协助",
+    "default_reason": "请联系我们的支持团队进行此变更。",
+    "tooltip": "此套餐变更需要协助。请联系支持团队以继续。"
+  },
+  "error": {
+    "banner_title": "无法加载升级预览",
+    "default_reason": "计算升级费用时出错。请重试。",
+    "tooltip": "无法加载升级预览。请重试。"
+  },
+  "due_now_label": "当前应付",
+  "item_unit_subtext": "{quantity} × {amount}/月",
+  "renewal_sentence_with_date": "你的续订日期保持不变：{renewalDate}。你将保留预付期限，只需支付 Team 套餐的差价。",
+  "renewal_sentence_without_date": "你将保留预付期限，只需支付 Team 套餐的差价。",
+  "full_cycle_note": "以上金额涵盖你剩余的整个计费周期。"
+}

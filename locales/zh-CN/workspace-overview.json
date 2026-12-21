@@ -130,6 +130,7 @@
     "dropdown": {
       "internal": {
         "team_label": "{name} 中的所有人",
+        "team_label_without_name": "您团队中的所有人",
         "personal_label": "仅限您和受邀人员"
       },
       "public": {
@@ -143,7 +144,75 @@
       "review_their_prefix": "查看他们的",
       "review_request_link": "请求。"
     },
-    "view_in_settings": "在设置中查看"
+    "view_in_settings": "在设置中查看",
+    "access_menu": {
+      "options": {
+        "invited_people": "仅受邀人员",
+        "invited_partners": "仅受邀合作伙伴"
+      },
+      "workspace_types": {
+        "internal": "内部工作区",
+        "public": "公共工作区",
+        "partner": "合作伙伴工作区"
+      },
+      "confirm_public": {
+        "title": "将此工作区设为公开？",
+        "body": "允许<strong>互联网上的任何人</strong>访问此工作区后，其所有内容都将公开可见。您可以随时更改工作区访问权限。",
+        "confirm": "将工作区设为公开"
+      },
+      "confirm_promote": {
+        "title": "允许受邀合作伙伴访问？",
+        "body": "您将成为<1><0>合作伙伴经理</0></1>，并可管理合作伙伴访问权限。",
+        "confirm": "允许合作伙伴访问"
+      },
+      "confirm_partner": {
+        "title": "允许受邀合作伙伴访问？",
+        "body": "您邀请的合作伙伴将能够访问此工作区。您可以随时更改工作区访问权限。",
+        "confirm": "允许合作伙伴访问"
+      },
+      "confirm_leave_public": {
+        "title": "移除公开访问权限？",
+        "body": "<strong>互联网上的任何人</strong>都将无法再访问此工作区。您可以随时更改工作区访问权限。",
+        "confirm": "移除公开访问权限"
+      },
+      "confirm_leave_partner": {
+        "title": "停止与合作伙伴共享？",
+        "body": "合作伙伴将无法再访问此工作区。您可以随时更改工作区访问权限。",
+        "confirm": "更改访问权限"
+      },
+      "request": {
+        "public": {
+          "title": "申请将此工作区设为公开",
+          "body": "要允许<strong>互联网上的任何人</strong>访问此工作区，您需要获得一位社区经理的批准。",
+          "note_placeholder": "简要说明您为何要将此工作区设为公开…",
+          "sent": "社区经理回复后，您将收到通知。"
+        },
+        "partner": {
+          "title": "申请与合作伙伴共享此工作区",
+          "body": "要与<strong>受邀合作伙伴</strong>共享此工作区，您需要获得一位合作伙伴经理的批准。",
+          "note_placeholder": "简要说明您为何要与合作伙伴共享此工作区…",
+          "sent": "合作伙伴经理回复后，您将收到通知。"
+        },
+        "team": {
+          "title": "申请让 {team} 中的所有人获得访问权限",
+          "body": "要让<strong>{team} 中的所有人</strong>访问此工作区，您需要获得一位审核者的批准。",
+          "meanwhile_squad": "在此期间，<strong>{squad} 中的所有人</strong>将获得访问权限。",
+          "meanwhile_squad_unnamed": "在此期间，<strong>您团队中的所有人</strong>将获得访问权限。",
+          "note_placeholder": "简要说明 {team} 中的所有人为何需要访问权限…",
+          "sent": "审核者回复后，您将收到通知。"
+        },
+        "note_label": "审批申请备注",
+        "submit": "提交申请"
+      },
+      "cancel": "取消",
+      "remove_access": "移除访问权限",
+      "note_too_long": "备注最多只能包含 {limit} 个字符。",
+      "remove_partners": {
+        "title": "移除所有合作伙伴？",
+        "body": "{count, plural, one {<strong># 个合作伙伴</strong>有权访问此工作区。} other {<strong># 个合作伙伴</strong>有权访问此工作区。}}在工作区移入您的团队之前，合作伙伴将被移除并失去访问权限。",
+        "confirm": "更改访问权限"
+      }
+    }
   },
   "description_new": {
     "heading": "工作区描述",
@@ -188,7 +257,8 @@
           "title": "无法选择环境",
           "description": "只是网络故障，请重试。"
         }
-      }
+      },
+      "remove_pin_label": "取消固定 {name}"
     },
     "pinned_document": {
       "pin_button": "将文档固定到概览",
@@ -205,7 +275,10 @@
           "title": "无法添加 README",
           "description": "只是线路出了点小问题，请重试。"
         }
-      }
+      },
+      "open_button": "打开文档",
+      "edit_button": "编辑文档",
+      "change_button": "更改固定的文档"
     },
     "environment": {
       "no_environment": "无环境",
@@ -469,6 +542,7 @@
       "disconnect_to_change": "断开连接以进行更改",
       "pending_visibility_request_tooltip": "存在待处理的可见性更改请求时，您无法执行此操作。",
       "remove_partners_checkbox_label": "移除所有合作伙伴",
+      "remove_partners_info_text": "更改此工作区的类型之前，应先移除其中的所有合作伙伴。",
       "remove_git_connection": {
         "info_text_with_repo": "此工作区已连接到 Git 仓库 {repoName}。合作伙伴工作区和公共工作区不支持 Git 连接，因此该连接将被移除。",
         "info_text_without_repo": "此工作区已连接到本地文件夹。合作伙伴工作区和公共工作区不支持文件夹连接，因此该连接将被移除。",
@@ -641,6 +715,8 @@
       "manage_access_label": "管理访问权限",
       "can_access_label": "可以访问",
       "select_role_aria_label": "选择角色",
+      "select_role_aria_label_for_squad": "选择小组的角色",
+      "select_role_aria_label_for_org": "选择组织的角色",
       "role_dropdown_aria_label": "更改 {memberName} 的角色，当前为 {currentRole}",
       "user_list_label": "{firstUser}、{secondUser} 及{count, plural, =1 {另外 # 人} other {另外 # 人}}",
       "show_more": "展开",
@@ -861,6 +937,7 @@
       }
     },
     "access_requests": {
+      "requester_profile_link_aria_label": "打开 {name} 的个人资料",
       "approve_cta": "批准",
       "deny_cta": "拒绝",
       "info_text": "<boldText>{name}</boldText> 请求成为此工作区的<boldText>{requested_role}</boldText>。",
@@ -890,6 +967,9 @@
       "info_text": "is requesting to make this a <1>{visibility}</1> workspace.",
       "ex_team_member_info_text": "<0>一位前团队成员曾请求将此工作区的可见性更改为<1>{visibility}</1></0>",
       "ex_team_member_name": "前团队成员",
+      "requester_profile_link_aria_label": "打开 {name} 的个人资料",
+      "ex_team_member_profile_link_aria_label": "打开前团队成员的个人资料",
+      "show_more_notes": "显示更多",
       "team_visibility_change_text": "您团队的资料也将被公开。",
       "approve_cta": "批准",
       "deny_cta": "拒绝",
@@ -959,13 +1039,18 @@
       },
       "primary_action_text": "应用主题",
       "secondary_action_text": "重置为默认值",
-      "thumbnail_label": "预览"
+      "thumbnail_label": "预览",
+      "preview_switch": {
+        "light": "以浅色模式预览",
+        "dark": "以深色模式预览"
+      }
     }
   },
   "workspace_rfa": {
     "modal": {
       "workspace_rfa_title": "申请编辑？",
       "entity_rfa_title": "申请编辑？",
+      "loading": "正在加载…",
       "info_text": "工作区管理员将审核您编辑此工作区中资源的请求，一旦获批，您将成为编辑者。",
       "partner_workspace_info_text": "工作区管理员将审核此请求，一旦获批，您即可在此工作区中创建、编辑、复刻和导出资源",
       "entity_info_text": "您编辑此 {entityType} 的请求将被审核，一旦获批，您将成为编辑者。",

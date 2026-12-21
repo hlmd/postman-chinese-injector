@@ -357,5 +357,8 @@
   },
   "system_environment_selector": {
     "label": "系統環境"
+  },
+  "trend_overview": {
+    "title": "趨勢"
   }
 }

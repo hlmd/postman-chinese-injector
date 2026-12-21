@@ -7,6 +7,9 @@
     "untitled_fallback": "无标题任务"
   },
   "delete": {
-    "error_toast": "删除对话失败。"
+    "error_toast": "删除对话失败。",
+    "button": {
+      "aria_label": "删除对话"
+    }
   }
 }

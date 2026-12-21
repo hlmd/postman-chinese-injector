@@ -482,5 +482,20 @@
     },
     "linked_tag": "已关联（{count}）",
     "linked_requests_heading": "{count, plural, one {此请求有 <0># 个关联请求：</0>} other {此请求有 <0># 个关联请求：</0>}}"
+  },
+  "request_type_switcher": {
+    "type_label": {
+      "http": "HTTP",
+      "graphql": "GraphQL",
+      "ai": "AI",
+      "mcp": "MCP",
+      "grpc": "gRPC",
+      "websocket": "WebSocket",
+      "socketio": "Socket.IO",
+      "mqtt": "MQTT",
+      "data": "数据",
+      "kafka": "Kafka",
+      "folder": "文件夹"
+    }
   }
 }

@@ -60,6 +60,7 @@
     }
   },
   "run_status": {
+    "pending": "排隊中",
     "claimed": "已認領",
     "dispatched": "已分發",
     "completed": "已完成",

@@ -22,7 +22,7 @@
   "start_from_scratch": "或从头开始",
   "use_an_ai": "使用 AI 创建 API",
   "tags": {
-    "alpha": "Alpha"
+    "alpha": "内测版"
   },
   "collection_template": {
     "title": "推荐模板",

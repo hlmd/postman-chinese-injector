@@ -50,6 +50,15 @@
         "title": "云端测试已启动",
         "description": "你的云端测试已启动，但无法打开。你可以在运行历史中打开它。"
       }
+    },
+    "load_collection": {
+      "title": "无法加载此集合",
+      "description": "请检查网络连接后重试。大型集合可能需要更长的加载时间。",
+      "retry": "重试",
+      "unavailable": {
+        "title": "找不到此集合",
+        "description": "它可能已被删除，或链接有误。"
+      }
     }
   },
   "run_completion": {
@@ -90,7 +99,25 @@
     "local_file_hint": "此文件仅存储在你的计算机上。将其保存为数据集，即可随处复用，并使用 SQL 筛选、排序和清理行。",
     "save_as_dataset": "保存为数据集",
     "reading_datafile": "正在读取数据文件",
-    "no_views_cta": "暂无视图。<cta>创建一个</cta>",
+    "add_view_from_file": "从 CSV 或 JSON 文件添加视图",
+    "no_views_cta": "此数据集中还没有视图。<br/>立即从 CSV 或 JSON <cta>创建一个</cta>。",
+    "datasets_empty": {
+      "description": "使用数据集为集合运行创建可复用的测试数据。每一行作为一次迭代运行。",
+      "points": {
+        "start": "从 CSV 或 JSON 文件开始，或连接实时数据库。",
+        "reuse": "在集合运行、监控和性能测试中复用同一份数据。",
+        "shape": "使用 SQL 整理和构建数据结构。"
+      },
+      "learn_more": "了解更多"
+    },
+    "quick_create": {
+      "creating": "正在创建数据集",
+      "creating_view": "正在创建视图",
+      "created_title": "成功",
+      "created_description": "数据集已创建",
+      "view_created_description": "视图已创建",
+      "unsupported_file": "仅支持添加 CSV、JSON 和 NDJSON 文件。"
+    },
     "column_type_select_aria_label": "{columnName} 类型",
     "file_type_select_aria_label": "文件类型"
   },

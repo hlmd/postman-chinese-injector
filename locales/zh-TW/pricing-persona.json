@@ -1,6 +1,7 @@
 {
+  "page_title": "定價",
   "compare_all_features": "比較所有功能",
-  "tier_current": "目前",
+  "tier_current": "目前套餐",
   "capability_value_free": "免費",
   "capability_value_usage_based": "按用量計費",
   "step_copy_command": "複製命令",
@@ -8,5 +9,238 @@
   "step_copied": "已複製",
   "load_error_title": "無法載入此頁面",
   "load_error_description": "請檢查網路連線後重試。",
-  "load_error_retry": "重新載入"
+  "load_error_retry": "重新載入",
+  "tabs": {
+    "human_label": "套餐",
+    "human_description": "適用於個人和團隊",
+    "agent_label": "智慧體用量",
+    "agent_description": "面向智慧體的按用量計費"
+  },
+  "agent": {
+    "summary_body": "雲端用量會先從套餐包含的額度中扣除（如適用），然後使用 Postman 積分單位（PCU）。PCU 與 Postman AI 積分相互獨立。",
+    "summary_note": "1 PCU = $1 · 本地工作免費",
+    "tier": {
+      "free_title": "免費套餐",
+      "paid_title": "付費套餐",
+      "free_allowance": "一次性額度",
+      "paid_allowance": "Solo、Team 或 Enterprise 套餐的一次性團隊額度",
+      "setup_cta": "檢視設定說明",
+      "free_allowance_order_feature": "先使用免費套餐包含的額度（如適用）。",
+      "free_usage_feature": "使用 PCU 支付計量的上下文、模擬和驗證功能。",
+      "free_topup_feature": "新增支付卡即可按每 PCU $1 的價格購買更多。",
+      "paid_allowance_order_feature": "先使用套餐包含的額度（如適用）。",
+      "paid_balance_feature": "團隊及其智慧體共享同一 PCU 餘額。",
+      "paid_context_feature": "使用來自您的儲存庫和工作區（包括團隊的）的上下文。",
+      "paid_topup_feature": "按每 PCU $1 的價格購買更多。"
+    },
+    "capabilities": {
+      "intro": "計量功能的費率在扣除套餐包含的額度後適用。",
+      "footnote": "人員和智慧體的 PCU 費率相同。1 PCU = $1。",
+      "context_subtitle": "瞭解您的 API 及其依賴。",
+      "simulation_subtitle": "使用模擬服務和模擬進行測試。",
+      "verification_subtitle": "在發布前後檢查變更。",
+      "security_subtitle": "管理憑據並檢測洩露的金鑰。",
+      "context_graph": {
+        "title": "Context Graph",
+        "caption": "檢視一項變更可能如何影響其他儲存庫。"
+      },
+      "workspace_context": {
+        "title": "工作區上下文與歷史記錄",
+        "caption": "無需消耗模型 token 查詢，即可瞭解變更內容及原因。"
+      },
+      "orbit": {
+        "title": "Orbit",
+        "caption": "查詢公共 API 並瞭解如何呼叫。"
+      },
+      "local_mocks": {
+        "title": "本地模擬",
+        "caption": "在 API 尚未實現前就基於其進行開發。"
+      },
+      "mock_scenarios": {
+        "title": "本地模擬場景和模擬",
+        "caption": "測試回應緩慢、失敗或受速率限制的依賴。"
+      },
+      "hosted_mock_servers": {
+        "title": "託管模擬伺服器",
+        "caption": "通過固定 URL 與團隊、CI 和其他智慧體共享模擬服務。"
+      },
+      "deployed_simulations": {
+        "title": "已部署的模擬",
+        "caption": "在 CI 中或為團隊執行模擬服務與真實服務的組合。"
+      },
+      "test_runs": {
+        "title": "測試執行與規範檢查",
+        "caption": "在提交 PR 前，使用團隊的測試和 API 契約檢查變更。"
+      },
+      "playwright": {
+        "title": "Playwright",
+        "caption": "在瀏覽器中測試使用者流程。"
+      },
+      "cloud_performance_tests": {
+        "title": "雲端效能測試",
+        "caption": "測試 API 在負載下的效能表現。"
+      },
+      "monitoring": {
+        "title": "監控",
+        "caption": "在發布後檢測故障。"
+      },
+      "automation_flows": {
+        "title": "自動化流程",
+        "caption": "執行定時的多步驟檢查。"
+      },
+      "run_history": {
+        "title": "執行歷史記錄",
+        "caption": "檢視執行了什麼、針對哪個版本以及在哪個環境中執行。"
+      },
+      "local_vault": {
+        "title": "本地保險庫",
+        "caption": "呼叫 API 時不向智慧體暴露金鑰。"
+      },
+      "shared_vault": {
+        "title": "共享保險庫",
+        "caption": "讓團隊的智慧體使用共享憑據，而不暴露金鑰。"
+      },
+      "secret_scanner": {
+        "title": "金鑰掃描器",
+        "caption": "檢測程式碼或聊天中的金鑰。"
+      }
+    },
+    "buy_pcu": {
+      "description": "按需購買 PCU，每個 $1，無需訂閱。團隊成員和智慧體共享餘額。"
+    },
+    "setup": {
+      "title": "設定您的智慧體",
+      "subtitle": "您的智慧體可以執行以下三條命令。",
+      "install": {
+        "title": "安裝 Postman 工具",
+        "description": "安裝 Postman CLI，或將 Postman 外掛新增到您的程式設計智慧體中。"
+      },
+      "init": {
+        "title": "設定您的儲存庫",
+        "description": "在儲存庫中執行 Postman 設定，無需帳戶。"
+      },
+      "signup": {
+        "title": "註冊免費帳戶",
+        "description": "在瀏覽器中完成註冊，以保留您的工作並一次性獲得 50 PCU。"
+      }
+    },
+    "stack": {
+      "description": "控制智慧體可以訪問哪些 API、花費多少以及如何執行。",
+      "footer": "探索完整的智慧體技術棧：",
+      "cards": {
+        "passport": {
+          "question": "誰可以訪問您的 API？",
+          "description": "為人員和智慧體管理 API 訪問權限，無需在開發者機器上儲存 API 金鑰。"
+        },
+        "fabric": {
+          "question": "智慧體可以呼叫什麼，又花費多少？",
+          "description": "對 AI、MCP 和 API 流量應用身份和訪問策略。為 AI 用量設定預算和支出控制。"
+        },
+        "astropods": {
+          "question": "如何大規模執行智慧體？",
+          "description": "藉助執行時控制、可觀測性和防護機制執行生產環境智慧體。"
+        },
+        "fern": {
+          "question": "智慧體如何使用您的 API？",
+          "description": "為開發者和智慧體提供易於發現的 API 文件、型別化 SDK 和 CLI。"
+        }
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "items": {
+        "what_are_pcu": {
+          "question": "什麼是 Postman 積分單位（PCU）？",
+          "answer": "PCU 用於支付人員和智慧體的 Postman 計量用量。您的團隊共享同一餘額，並先使用套餐包含的額度（如適用）。1 PCU = $1。可將其用於計量的上下文、模擬和驗證功能的任意組合。"
+        },
+        "what_costs_pcu": {
+          "question": "哪些操作免費，哪些需要計量？",
+          "answer": "本地工作免費。計量功能包括 Context Graph 查詢、託管模擬伺服器、已部署的模擬、監控、雲端效能測試和自動化流程。功能表列出了費率、包含的額度（如適用）以及付費套餐要求。"
+        },
+        "agents_need_seat": {
+          "question": "智慧體需要席位嗎？",
+          "answer": "不需要。人員在 Postman 應用中使用席位。智慧體先使用套餐包含的額度（如適用），計量用量再使用 PCU。"
+        },
+        "pay_for_ai_model": {
+          "question": "我需要為智慧體的 AI 模型向 Postman 付費嗎？",
+          "answer": "不需要。您的智慧體自帶模型，例如 Claude 或 OpenAI 的模型。PCU 用於支付 Postman 計量用量，與 Postman AI 積分相互獨立。"
+        },
+        "pcu_refresh": {
+          "question": "包含的 PCU 會續期嗎？",
+          "answer": "不會。免費帳戶一次性獲得 50 PCU。Solo、Team 和 Enterprise 套餐每個團隊一次性獲得 200 PCU。套餐包含的每月額度仍會每月續期。"
+        },
+        "team_share_pcu": {
+          "question": "我的團隊可以共享 PCU 嗎？",
+          "answer": "可以。PCU 歸屬於您的團隊。人員和智慧體從同一餘額中扣除。"
+        },
+        "pcu_run_out": {
+          "question": "團隊的 PCU 用完後會怎樣？",
+          "answer": "本地工作可繼續進行。Postman 會告知您的智慧體該呼叫的費用以及可用的下一步操作，例如新增支付卡或升級到付費套餐。"
+        },
+        "agents_use_allowances": {
+          "question": "智慧體會共享我團隊的套餐額度嗎？",
+          "answer": "會。人員和智慧體共享套餐包含的額度。在額度適用的情況下，用量會先從額度中扣除，然後再使用 PCU。"
+        },
+        "api_mcp_cost": {
+          "question": "使用 Postman API 或 MCP 伺服器會消耗 PCU 嗎？",
+          "answer": "通過 Postman API 或 MCP 伺服器管理工作區、集合和環境不消耗 PCU，但有速率限制。計量功能按功能表中的費率計費。"
+        },
+        "stop_overspending": {
+          "question": "如何控制智慧體的支出？",
+          "answer": "每個智慧體都有預算。免費帳戶預設設有支出上限。"
+        }
+      }
+    }
+  },
+  "plan_cards": {
+    "solo": "獨立構建和測試 API。",
+    "team": "在共享工作區中協作構建 API。",
+    "enterprise": "在整個組織內管理 API、訪問權限和治理。"
+  },
+  "add_ons": {
+    "simple_security_nav": "為團隊啟用單點登入（SSO）",
+    "advanced_security_nav": "管理安全、訪問權限與合規",
+    "premium_support_nav": "獲取 24/7 優先支援",
+    "buy_button": "購買附加元件",
+    "buy_monitoring_button": "購買監控請求"
+  },
+  "resources": {
+    "pay_as_you_go_note": "您的帳單管理員可以啟用按用量付費。如需 Enterprise 批次定價，請聯絡銷售團隊。",
+    "ai": {
+      "nav": "使用 AI 構建、測試和除錯 API",
+      "description": "付費套餐每月包含 AI 積分。",
+      "feature_tests": "使用 AI 生成 API 測試和文件",
+      "feature_debug": "除錯請求並瞭解 API 行為",
+      "feature_workflows": "使用自然語言構建 API 工作流"
+    },
+    "monitoring": {
+      "nav": "定時執行 API 測試並接收失敗告警",
+      "description": "定時執行 API 測試，並在失敗時接收告警。",
+      "feature_endpoints": "監控 API 端點",
+      "feature_api": "監控整個 API",
+      "feature_codes": "監控 HTTP 回應碼",
+      "feature_latency": "監控延遲",
+      "billing_note": "未使用的請求不會結轉到下期。僅付費套餐可用。"
+    },
+    "insights": {
+      "nav": "分析 API 流量、用量和效能",
+      "description": "跟蹤 API 流量，發現緩慢或失敗的端點。",
+      "feature_volume": "分析請求量和 API 流量",
+      "feature_failures": "識別緩慢或失敗的端點",
+      "feature_consumers": "瞭解使用方如何使用您的 API",
+      "helper": "僅 Enterprise 套餐可用"
+    },
+    "performance": {
+      "name": "效能測試",
+      "nav": "測試 API 在負載下的效能",
+      "description": "模擬流量以檢視 API 在負載下的效能表現。付費套餐每月包含虛擬使用者時數（VUH）。1 VUH 表示 1 個虛擬使用者執行 1 小時。"
+    },
+    "flows": {
+      "nav": "構建並執行自動化 API 工作流",
+      "description": "在 Postman 流程中執行 API 工作流和整合。每月包含的積分：Free：25，Solo：50，Team：100，Enterprise：500。",
+      "feature_builder": "使用視覺化構建器跨系統構建 API 工作流",
+      "feature_metered": "流程執行計量操作時消耗積分",
+      "helper": "額外積分每 1,000 個 $1。Solo、Team 和 Enterprise 套餐可使用按用量付費，預設關閉。可通過銷售團隊獲取 Enterprise 批次定價。"
+    }
+  }
 }

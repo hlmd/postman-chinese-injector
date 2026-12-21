@@ -43,7 +43,9 @@
       "lastUpdated": "最后更新",
       "viewWorkspace": "查看工作区",
       "defaultUser": "用户",
-      "defaultRequester": "请求者"
+      "defaultRequester": "请求者",
+      "profile_link_label": "打开 {name} 的个人资料",
+      "profile_link_label_unnamed": "打开个人资料"
     },
     "item": {
       "approve": "批准",

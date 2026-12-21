@@ -12,6 +12,7 @@
     "placeholder": {
       "no_description": "尚未添加描述。",
       "default": "添加 {entityName} 描述"
-    }
+    },
+    "label": "{entityType, select, workspace {工作区描述} collection {集合描述} folder {文件夹描述} other {描述}}"
   }
 }

@@ -215,8 +215,17 @@
     }
   },
   "workspace_updates": {
+    "update_card": {
+      "creator_profile_link_aria_label": "開啟 {name} 的個人資料",
+      "slack_icon_alt": "Slack"
+    },
+    "update_comment": {
+      "commenter_profile_link_aria_label": "開啟 {name} 的個人資料"
+    },
     "create_update": {
-      "update_type_aria_label": "動態型別"
+      "update_type_aria_label": "動態型別",
+      "description_placeholder": "為你的動態新增簡短描述...",
+      "description_aria_label": "動態描述"
     },
     "create_update_modal": {
       "heading": "發布更新",

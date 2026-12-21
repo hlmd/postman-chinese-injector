@@ -137,6 +137,7 @@
     "identifier_tooltip": "出於安全原因，您的 API 金鑰已被遮蔽。您只能在生成後立即檢視未遮蔽的 API 金鑰。"
   },
   "api_key_dropdown": {
+    "trigger_label": "{apiKeyName} 的更多操作",
     "options": {
       "regenerate": "重新生成",
       "rename": "重新命名",

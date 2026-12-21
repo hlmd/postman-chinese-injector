@@ -67,6 +67,8 @@
     "forks_tooltip": "分叉",
     "create_fork_tab": "创建Fork",
     "created_success": "Fork 创建",
+    "creator_profile_link_aria_label": "打开 {name} 的个人资料",
+    "creator_profile_link_aria_label_unnamed": "打开创建者的个人资料",
     "error": {
       "title": "分叉正在进行中",
       "info": "{model} 正在后台被分叉。请稍后检查 {model} 列表以查看 fork。",

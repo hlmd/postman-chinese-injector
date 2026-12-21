@@ -440,6 +440,7 @@
   },
   "share_entity": {
     "heading": "分享 {entity}",
+    "save_first_tooltip": "请先保存再分享。",
     "close_aria_label": "关闭",
     "entities": {
       "element": {
@@ -668,6 +669,7 @@
       "permission_not_available": "您没有权限执行此操作",
       "new_tag": "新"
     },
+    "loading": "加载中…",
     "loading_modal_error": {
       "heading": "无法加载",
       "description": "只是一根电线有问题。尝试重新加载。",

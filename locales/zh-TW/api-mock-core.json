@@ -3,7 +3,8 @@
     "header": {
       "text": "模擬伺服器",
       "new_button": "新的",
-      "tooltip": "建立模擬伺服器"
+      "tooltip": "建立模擬伺服器",
+      "unsupported_type_tooltip": "此型別的集合不支援模擬伺服器。"
     },
     "list": {
       "connection_error_state": {

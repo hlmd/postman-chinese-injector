@@ -1,0 +1,8 @@
+{
+  "load_error": {
+    "toast_title": "無法載入續訂詳情。",
+    "toast_description": "請重試或聯絡 support@postman.com",
+    "banner_text": "無法載入你的續訂詳情，請重試。",
+    "retry_button_label": "重試"
+  }
+}

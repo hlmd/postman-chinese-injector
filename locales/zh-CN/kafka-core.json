@@ -189,7 +189,7 @@
       "hex": "十六进制"
     },
     "headers": "请求头",
-    "ack": "Ack",
+    "ack": "确认",
     "generate": "根据 Schema 生成",
     "beautify": "美化",
     "generate_tooltip": "使用根据关联 Schema 构建的示例替换该值",

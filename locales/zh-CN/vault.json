@@ -124,7 +124,7 @@
         "blocked_tooltip": "您的浏览器拦截了登录窗口。点击以打开。",
         "desktop_app_only": "仅在桌面应用中可用",
         "update_desktop_agent": "更新 Desktop Agent 以登录",
-        "update_postman": "请更新 Postman 以登录 {provider}",
+        "update_postman": "请更新 Postman 以登录",
         "use_desktop_agent": "使用 Desktop Agent 登录"
       },
       "discovery": {
@@ -340,7 +340,7 @@
             "help": "你为 Postman 创建的 OAuth2 Client 应用的应用程序 ID（Settings → General）。"
           },
           "scope": {
-            "label": "Scope",
+            "label": "作用域",
             "help": "你在该应用的 Scope 标签页中添加的 Scope 名称。"
           }
         }
@@ -435,6 +435,86 @@
         "selector": {
           "label": "字段选择器",
           "help": "对于 JSON 密钥，填写指向单个字段的 JSON Pointer（例如 /password）。留空则使用整个值。"
+        }
+      }
+    },
+    "aws": {
+      "label": "AWS Secrets Manager",
+      "fields": {
+        "region": {
+          "label": "区域",
+          "help": "Postman 从 AWS STS 获取临时凭据时使用的 AWS 区域，通常为您的密钥所在区域。每个密钥自身的区域取自其 ARN。"
+        },
+        "partition": {
+          "label": "AWS 分区"
+        }
+      },
+      "auth": {
+        "access_key": {
+          "label": "IAM 访问密钥（代入角色）",
+          "when": "供监控、定时集合运行、CI 和 Postman CLI 使用。Postman 仅使用访问密钥来代入角色，然后以该角色而非成员的权限读取密钥。",
+          "roleArn": {
+            "label": "IAM 角色 ARN",
+            "help": "Postman 用于读取密钥而代入的角色。其信任策略必须仅允许此访问密钥对应的 IAM 用户。"
+          },
+          "externalId": {
+            "label": "外部 ID",
+            "help": "可选。该角色信任策略所要求的 sts:ExternalId。"
+          },
+          "accessKeyId": {
+            "label": "访问密钥 ID"
+          },
+          "secretAccessKey": {
+            "label": "秘密访问密钥"
+          }
+        },
+        "oidc_web_identity": {
+          "label": "企业登录（OIDC，在此设备上）",
+          "when": "成员在应用中使用关联的密钥时使用。每位成员通过您的身份提供商登录，并以其映射到的 IAM 角色读取密钥。",
+          "issuer": {
+            "label": "OIDC 颁发者地址",
+            "help": "您的身份提供商的颁发者地址，与注册为 IAM OIDC 身份提供商的地址相同。Postman 会通过 /.well-known/openid-configuration 发现其端点。"
+          },
+          "clientId": {
+            "label": "OIDC 客户端 ID",
+            "help": "在您的身份提供商处为 Postman 注册的公共（PKCE）应用的客户端 ID。它还必须是 IAM OIDC 身份提供商的受众之一。"
+          },
+          "roleArn": {
+            "label": "IAM 角色 ARN",
+            "help": "成员登录后代入的角色。其信任策略必须允许来自您的 OIDC 身份提供商的 sts:AssumeRoleWithWebIdentity。"
+          },
+          "scopes": {
+            "label": "附加作用域",
+            "help": "可选的额外 OIDC 作用域，以空格分隔。始终会请求 'openid'；添加 'offline_access' 可让成员在 AWS 会话过期后保持登录状态。"
+          },
+          "sessionDuration": {
+            "label": "会话时长",
+            "help": "每位成员的 AWS 凭据在应用刷新前的有效时长。不得超过该角色的最长会话时长。"
+          }
+        }
+      },
+      "reference": {
+        "secretArn": {
+          "label": "密钥 ARN",
+          "help": "从 AWS 控制台中该密钥的页面复制密钥 ARN。"
+        },
+        "versionBy": {
+          "label": "要读取的版本",
+          "current": "最新（AWSCURRENT）",
+          "stage": "暂存标签",
+          "id": "版本 ID"
+        },
+        "versionStage": {
+          "label": "版本阶段",
+          "help": "暂存标签，例如 AWSPREVIOUS，或您的团队添加的标签。"
+        },
+        "versionId": {
+          "label": "版本 ID",
+          "help": "固定到某个版本。密钥轮换时它不会改变。"
+        },
+        "selector": {
+          "label": "字段选择器",
+          "help": "对于 JSON 密钥，指向单个字段的 JSON Pointer（例如 /password）。留空则使用整个值。"
         }
       }
     },
@@ -687,8 +767,8 @@
       },
       "connecting": {
         "content": "{provider} 设置应该在您的浏览器中打开。",
-        "paste_in": "并将其粘贴进去。",
-        "if_not": "如果不，"
+        "copy_instruction": "如果没有，请<1>复制链接</1>并粘贴。",
+        "copied": "已复制"
       },
       "documentation": {
         "title": "查看文档"

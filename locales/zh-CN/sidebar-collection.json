@@ -343,7 +343,8 @@
     "loading": "加载中...",
     "error": "发生错误",
     "retry": "重试",
-    "clear": "清除"
+    "clear": "清除",
+    "view_in_files": "打开文件"
   },
   "empty_state": {
     "title": "该面板中没有项目",

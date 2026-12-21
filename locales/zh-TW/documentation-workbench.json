@@ -37,7 +37,12 @@
           "offline_tooltip": "你目前處於離線狀態",
           "claim": "認領文件站點",
           "live": "文件站點已上線",
-          "publish": "發布文件站點"
+          "publish": "發布文件站點",
+          "view_site": {
+            "team": "檢視團隊站點",
+            "workspace": "檢視 {workspaceName} 站點",
+            "workspace_unnamed": "檢視工作區站點"
+          }
         },
         "team_docs": {
           "button": {
@@ -66,6 +71,13 @@
             "view_dashboard": "檢視儀表板",
             "settings": "設定",
             "connect_repository": "連線儲存庫"
+          },
+          "site_picker": {
+            "label": "站點：",
+            "button_label": "站點：{site}",
+            "team": "團隊站點",
+            "workspace": "{workspaceName} 站點",
+            "workspace_unnamed": "工作區站點"
           },
           "sync": {
             "syncing": "正在同步…",

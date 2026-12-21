@@ -71,6 +71,16 @@
     "otherTeamUsers_other": "+{count} 位其他团队成员",
     "disconnectSuccess": "{appName} 已成功断开连接。",
     "disconnectError": "断开 {appName} 连接失败，请重试。",
+    "filters": {
+      "createdBy": {
+        "placeholder": "按用户搜索",
+        "emptyStateMessage": "没有匹配的团队成员"
+      }
+    },
+    "emptyState": {
+      "title": "未找到结果",
+      "description": "请尝试调整筛选条件。"
+    },
     "table": {
       "name": "名称",
       "team": "团队",
@@ -79,6 +89,28 @@
       "disconnect": "断开连接"
     },
     "wiz": {
+      "connectModal": {
+        "heading": "连接 Wiz",
+        "lead": "要连接 Wiz，请<docs_link>在 Wiz 中创建服务账号</docs_link>，并将凭据粘贴到下方。",
+        "clientIdLabel": "客户端 ID",
+        "clientIdPlaceholder": "输入您的 Wiz 客户端 ID",
+        "clientIdRequired": "请输入客户端 ID",
+        "clientSecretLabel": "客户端密钥",
+        "clientSecretPlaceholder": "输入您的 Wiz 客户端密钥",
+        "clientSecretRequired": "请输入客户端密钥",
+        "tokenUrlLabel": "身份验证地址",
+        "tokenUrlPlaceholder": "例如 https://auth.app.wiz.io/oauth/token",
+        "tokenUrlRequired": "请输入身份验证地址",
+        "apiEndpointLabel": "API 端点地址",
+        "apiEndpointPlaceholder": "例如 https://api.us1.app.wiz.io/graphql",
+        "apiEndpointRequired": "请输入 API 端点地址",
+        "connect": "连接",
+        "cancel": "取消",
+        "connectSuccess": "Wiz 连接成功",
+        "connectForbidden": "您需要是团队管理员才能连接此集成。",
+        "connectErrorTitle": "无法连接到 Wiz",
+        "connectErrorFallback": "凭据无效。请检查所有字段后重试。"
+      },
       "disconnectModal": {
         "heading": "断开 Wiz 连接？",
         "body": "断开连接将永久删除团队已存储的安全态势数据及相关发现项，且无法撤销。重新连接后将重新开始一次安全扫描。",
@@ -155,7 +187,7 @@
     },
     "gateway": {
       "connectedBadge": "已连接",
-      "authTitle": "{appName} - ({authLabel})",
+      "authTitle": "{appName} -（{authLabel}）",
       "tableDescription": "云连接器让团队可以把 API 引入 API Catalog。API 规范随后会带着元数据（包括关联的环境和集群）出现在 API Catalog 中，并自动生成集合，便于在 Postman 中继续开发 API。",
       "authLabel": {
         "accessKey": "Access Key 身份验证",
@@ -654,5 +686,42 @@
       "description": "迷路了？试试用搜索找到你需要的内容，或<homeButton />。",
       "go_home": "返回首页"
     }
+  },
+  "microsoftTeamsWorkflowModal": {
+    "createHeading": "添加 Microsoft Teams 集成",
+    "editHeading": "编辑 Microsoft Teams 集成",
+    "nicknameLabel": "昵称",
+    "nicknamePlaceholder": "为此集成输入昵称",
+    "nicknameRequired": "请输入昵称",
+    "workspaceLabel": "工作区",
+    "workspacePlaceholder": "选择工作区",
+    "monitorLabel": "选择监控",
+    "monitorPlaceholder": "选择监控",
+    "urlLabel": "工作流地址",
+    "urlPlaceholder": "例如 https://prod-11.westus.logic.azure.com:443/workflows/62e087f1b9d04",
+    "urlHelper": "Microsoft Teams 中用于决定通知发布位置的工作流。<docs_link>了解如何设置工作流</docs_link>",
+    "urlRequired": "请输入 URL",
+    "urlInsecure": "请使用安全的工作流地址",
+    "urlDeprecatedCreate": "Office 365 连接器已弃用。请添加合适的工作流地址以设置监控通知。",
+    "urlDeprecatedEdit": "Office 365 连接器已弃用。请添加合适的工作流地址以恢复监控通知。",
+    "frequencyLabel": "配置何时通知监控运行结果",
+    "frequencyAllRuns": "所有已完成的监控运行均发送通知",
+    "frequencyOnlyFailures": "失败时及之后首次成功时发送通知",
+    "notificationLimitMessage": "连续失败 <limit_input /> 次后停止通知",
+    "notificationLimitAriaLabel": "停止通知前的连续失败次数",
+    "notificationLimitError": "请输入 1 到 {max} 之间的值",
+    "cancel": "取消",
+    "submitCreate": "添加集成",
+    "submitEdit": "保存更改",
+    "loadError": "无法加载此集成。请重试。",
+    "retry": "重试",
+    "createSuccessTitle": "已添加集成",
+    "createSuccessDescription": "已添加新的 Microsoft Teams 集成。",
+    "createErrorTitle": "无法添加集成",
+    "createErrorDescription": "添加新集成时出错。",
+    "editSuccessTitle": "更改已保存",
+    "editSuccessDescription": "您已更新 {name} 集成。",
+    "editErrorTitle": "无法保存更改",
+    "editErrorDescription": "目前似乎无法完成此操作。请稍后重试。"
   }
 }

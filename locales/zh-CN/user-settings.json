@@ -10,6 +10,16 @@
     "subheading": "加入团队即可访问 API 资源并立即开始与您的队友协作。",
     "no_teams": "您还不是任何团队的一员。"
   },
+  "postman_api_keys": {
+    "unnamed_key": "未命名密钥",
+    "row_menu": {
+      "trigger_label": "{apiKeyName} 的更多操作",
+      "upgrade": "升级",
+      "regenerate": "重新生成",
+      "rename": "重命名",
+      "delete": "删除"
+    }
+  },
   "edit_user_profile": {
     "edit_cover_photo": "编辑封面照片",
     "edit_profile_photo": "编辑头像"

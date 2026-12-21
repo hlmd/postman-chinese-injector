@@ -9,6 +9,9 @@
   },
   "modal": {
     "heading": "新增到 Jira Cloud",
+    "loading": {
+      "label": "正在載入問題表單"
+    },
     "jira_action": {
       "title": "選擇選項",
       "create": "建立新問題",

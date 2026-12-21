@@ -78,7 +78,8 @@
     "errors": {
       "data_missing": "elicitation 请求无效：缺少数据。",
       "schema_or_url_missing": "elicitation 请求无效：缺少 Schema 或 URL。"
-    }
+    },
+    "withdrawn": "服务器已不再需要此输入。"
   },
   "cartographer": {
     "empty_state": {
@@ -373,6 +374,53 @@
       "size": "大小不匹配：应为 {expected} 字节，实际为 {actual}",
       "digest": "摘要不匹配：实际为 {actual}",
       "frontmatter": "前置元数据与技能条目不匹配"
+    }
+  },
+  "tasks": {
+    "tab_label": "任务",
+    "status": {
+      "working": "运行中",
+      "input_required": "需要输入",
+      "completed": "已完成",
+      "completed_with_error": "工具错误",
+      "failed": "失败",
+      "cancelled": "已取消"
+    },
+    "preview": {
+      "title": "任务",
+      "polling": "正在检查更新…",
+      "input_required": "服务器需要输入才能继续，请在下方回答。",
+      "input_required_timeline": "服务器需要输入才能继续，请在时间线中回答其请求。",
+      "error": "已停止跟踪此任务：{message}",
+      "failed": "任务失败：{message}",
+      "cancel_failed": "服务器未取消该任务，它可能仍在运行：{message}",
+      "disconnected": "连接已关闭。",
+      "result": "结果",
+      "structured_content": "结构化内容",
+      "task_id": "任务 ID",
+      "tool": "工具",
+      "created_at": "创建时间",
+      "last_updated_at": "最后更新",
+      "ttl": "保留时长",
+      "ttl_unlimited": "无限制",
+      "poll_interval": "轮询间隔",
+      "duration": {
+        "milliseconds": "{value, number} 毫秒",
+        "seconds": "{value, number} 秒",
+        "minutes": "{value, number} 分钟",
+        "hours": "{value, number} 小时",
+        "days": "{value, number} 天"
+      },
+      "cancel": "取消任务",
+      "open_in_tasks": "在任务中打开"
+    },
+    "pane": {
+      "empty": "暂无任务。此服务器以任务方式运行的工具调用会显示在这里。你也可以通过任务 ID 跟踪任务。",
+      "no_selection": "选择一个任务以查看详情。",
+      "track_placeholder": "任务 ID",
+      "track": "跟踪",
+      "already_tracked": "此任务已在列表中。",
+      "track_disconnected": "连接到服务器以跟踪任务"
     }
   },
   "scripts": {

@@ -78,7 +78,8 @@
     "errors": {
       "data_missing": "elicitation 請求無效：缺少資料。",
       "schema_or_url_missing": "elicitation 請求無效：缺少 Schema 或 URL。"
-    }
+    },
+    "withdrawn": "伺服器已不再需要此輸入。"
   },
   "cartographer": {
     "empty_state": {
@@ -373,6 +374,53 @@
       "size": "大小不匹配：應為 {expected} 位元組，實際為 {actual}",
       "digest": "摘要不匹配：實際為 {actual}",
       "frontmatter": "前置後設資料與技能條目不匹配"
+    }
+  },
+  "tasks": {
+    "tab_label": "任務",
+    "status": {
+      "working": "執行中",
+      "input_required": "需要輸入",
+      "completed": "已完成",
+      "completed_with_error": "工具錯誤",
+      "failed": "失敗",
+      "cancelled": "已取消"
+    },
+    "preview": {
+      "title": "任務",
+      "polling": "正在檢查更新…",
+      "input_required": "伺服器需要輸入才能繼續，請在下方回答。",
+      "input_required_timeline": "伺服器需要輸入才能繼續，請在時間線中回答其請求。",
+      "error": "已停止跟蹤此任務：{message}",
+      "failed": "任務失敗：{message}",
+      "cancel_failed": "伺服器未取消該任務，它可能仍在執行：{message}",
+      "disconnected": "連線已關閉。",
+      "result": "結果",
+      "structured_content": "結構化內容",
+      "task_id": "任務 ID",
+      "tool": "工具",
+      "created_at": "建立時間",
+      "last_updated_at": "最後更新",
+      "ttl": "保留時長",
+      "ttl_unlimited": "無限制",
+      "poll_interval": "輪詢間隔",
+      "duration": {
+        "milliseconds": "{value, number} 毫秒",
+        "seconds": "{value, number} 秒",
+        "minutes": "{value, number} 分鐘",
+        "hours": "{value, number} 小時",
+        "days": "{value, number} 天"
+      },
+      "cancel": "取消任務",
+      "open_in_tasks": "在任務中開啟"
+    },
+    "pane": {
+      "empty": "暫無任務。此伺服器以任務方式執行的工具呼叫會顯示在這裡。你也可以通過任務 ID 跟蹤任務。",
+      "no_selection": "選擇一個任務以檢視詳情。",
+      "track_placeholder": "任務 ID",
+      "track": "跟蹤",
+      "already_tracked": "此任務已在列表中。",
+      "track_disconnected": "連線到伺服器以跟蹤任務"
     }
   },
   "scripts": {

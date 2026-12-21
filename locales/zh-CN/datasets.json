@@ -67,7 +67,7 @@
     },
     "input_label": {
       "local_file": "文件",
-      "remote_file": "URL"
+      "remote_file": "地址"
     },
     "segment_label": {
       "username": "用户名",
@@ -146,7 +146,7 @@
     },
     "location": {
       "file_label": "文件",
-      "url_label": "URL",
+      "url_label": "地址",
       "connection_label": "连接字符串",
       "url_placeholder": "https://example.com/data.csv",
       "choose_file": "选择文件",
@@ -666,6 +666,7 @@
       }
     },
     "tabs": {
+      "docs": "文档",
       "query": "查询",
       "authorization": "身份验证",
       "visualize": "可视化",
@@ -699,6 +700,13 @@
       "title": "出错了",
       "description": "{region} 遇到意外错误。你的请求未受影响，请重试。",
       "region_fallback": "视图",
+      "regions": {
+        "data_request": "数据请求",
+        "docs_editor": "文档编辑器",
+        "query_editor": "查询编辑器",
+        "response_pane": "响应面板",
+        "visualize_editor": "可视化编辑器"
+      },
       "try_again": "重试"
     },
     "response": {

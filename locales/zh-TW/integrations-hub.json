@@ -71,6 +71,16 @@
     "otherTeamUsers_other": "+{count} 位其他團隊成員",
     "disconnectSuccess": "{appName} 已成功斷開連線。",
     "disconnectError": "斷開 {appName} 連線失敗，請重試。",
+    "filters": {
+      "createdBy": {
+        "placeholder": "按使用者搜尋",
+        "emptyStateMessage": "沒有匹配的團隊成員"
+      }
+    },
+    "emptyState": {
+      "title": "未找到結果",
+      "description": "請嘗試調整篩選條件。"
+    },
     "table": {
       "name": "名稱",
       "team": "團隊",
@@ -79,6 +89,28 @@
       "disconnect": "斷開連線"
     },
     "wiz": {
+      "connectModal": {
+        "heading": "連線 Wiz",
+        "lead": "要連線 Wiz，請<docs_link>在 Wiz 中建立服務帳號</docs_link>，並將憑據貼上到下方。",
+        "clientIdLabel": "客戶端 ID",
+        "clientIdPlaceholder": "輸入您的 Wiz 客戶端 ID",
+        "clientIdRequired": "請輸入客戶端 ID",
+        "clientSecretLabel": "客戶端金鑰",
+        "clientSecretPlaceholder": "輸入您的 Wiz 客戶端金鑰",
+        "clientSecretRequired": "請輸入客戶端金鑰",
+        "tokenUrlLabel": "身份驗證地址",
+        "tokenUrlPlaceholder": "例如 https://auth.app.wiz.io/oauth/token",
+        "tokenUrlRequired": "請輸入身份驗證地址",
+        "apiEndpointLabel": "API 端點地址",
+        "apiEndpointPlaceholder": "例如 https://api.us1.app.wiz.io/graphql",
+        "apiEndpointRequired": "請輸入 API 端點地址",
+        "connect": "連線",
+        "cancel": "取消",
+        "connectSuccess": "Wiz 連線成功",
+        "connectForbidden": "您需要是團隊管理員才能連線此整合。",
+        "connectErrorTitle": "無法連線到 Wiz",
+        "connectErrorFallback": "憑據無效。請檢查所有欄位後重試。"
+      },
       "disconnectModal": {
         "heading": "斷開 Wiz 連線？",
         "body": "斷開連線將永久刪除團隊已儲存的安全態勢資料及相關發現項，且無法撤銷。重新連線後將重新開始一次安全掃描。",
@@ -155,7 +187,7 @@
     },
     "gateway": {
       "connectedBadge": "已連線",
-      "authTitle": "{appName} - ({authLabel})",
+      "authTitle": "{appName} -（{authLabel}）",
       "tableDescription": "雲聯結器讓團隊可以把 API 引入 API Catalog。API 規範隨後會帶著後設資料（包括關聯的環境和叢集）出現在 API Catalog 中，並自動生成集合，便於在 Postman 中繼續開發 API。",
       "authLabel": {
         "accessKey": "Access Key 身份驗證",
@@ -654,5 +686,42 @@
       "description": "迷路了？試試用搜索找到你需要的內容，或<homeButton />。",
       "go_home": "返回首頁"
     }
+  },
+  "microsoftTeamsWorkflowModal": {
+    "createHeading": "新增 Microsoft Teams 整合",
+    "editHeading": "編輯 Microsoft Teams 整合",
+    "nicknameLabel": "暱稱",
+    "nicknamePlaceholder": "為此整合輸入暱稱",
+    "nicknameRequired": "請輸入暱稱",
+    "workspaceLabel": "工作區",
+    "workspacePlaceholder": "選擇工作區",
+    "monitorLabel": "選擇監控",
+    "monitorPlaceholder": "選擇監控",
+    "urlLabel": "工作流地址",
+    "urlPlaceholder": "例如 https://prod-11.westus.logic.azure.com:443/workflows/62e087f1b9d04",
+    "urlHelper": "Microsoft Teams 中用於決定通知發布位置的工作流。<docs_link>瞭解如何設定工作流</docs_link>",
+    "urlRequired": "請輸入 URL",
+    "urlInsecure": "請使用安全的工作流地址",
+    "urlDeprecatedCreate": "Office 365 聯結器已棄用。請新增合適的工作流地址以設定監控通知。",
+    "urlDeprecatedEdit": "Office 365 聯結器已棄用。請新增合適的工作流地址以恢復監控通知。",
+    "frequencyLabel": "配置何時通知監控執行結果",
+    "frequencyAllRuns": "所有已完成的監控執行均傳送通知",
+    "frequencyOnlyFailures": "失敗時及之後首次成功時傳送通知",
+    "notificationLimitMessage": "連續失敗 <limit_input /> 次後停止通知",
+    "notificationLimitAriaLabel": "停止通知前的連續失敗次數",
+    "notificationLimitError": "請輸入 1 到 {max} 之間的值",
+    "cancel": "取消",
+    "submitCreate": "新增整合",
+    "submitEdit": "儲存更改",
+    "loadError": "無法載入此整合。請重試。",
+    "retry": "重試",
+    "createSuccessTitle": "已新增整合",
+    "createSuccessDescription": "已新增新的 Microsoft Teams 整合。",
+    "createErrorTitle": "無法新增整合",
+    "createErrorDescription": "新增新整合時出錯。",
+    "editSuccessTitle": "更改已儲存",
+    "editSuccessDescription": "您已更新 {name} 整合。",
+    "editErrorTitle": "無法儲存更改",
+    "editErrorDescription": "目前似乎無法完成此操作。請稍後重試。"
   }
 }

@@ -1,0 +1,12 @@
+{
+  "generate_collection": {
+    "tooltip": {
+      "specification_errors": "此规范存在错误。请先修复，否则集合可能生成失败或不完整。"
+    }
+  },
+  "update_collection": {
+    "tooltip": {
+      "specification_errors": "此规范存在错误。请先修复，否则更新可能失败或不完整。"
+    }
+  }
+}

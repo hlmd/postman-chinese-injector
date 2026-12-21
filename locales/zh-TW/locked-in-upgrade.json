@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "cost_label": "升級費用",
+    "calculating_label": "計算中…"
+  },
+  "ineligible": {
+    "banner_title": "此套餐變更需要協助",
+    "default_reason": "請聯絡我們的支援團隊進行此變更。",
+    "tooltip": "此套餐變更需要協助。請聯絡支援團隊以繼續。"
+  },
+  "error": {
+    "banner_title": "無法載入升級預覽",
+    "default_reason": "計算升級費用時出錯。請重試。",
+    "tooltip": "無法載入升級預覽。請重試。"
+  },
+  "due_now_label": "目前應付",
+  "item_unit_subtext": "{quantity} × {amount}/月",
+  "renewal_sentence_with_date": "你的續訂日期保持不變：{renewalDate}。你將保留預付期限，只需支付 Team 套餐的差價。",
+  "renewal_sentence_without_date": "你將保留預付期限，只需支付 Team 套餐的差價。",
+  "full_cycle_note": "以上金額涵蓋你剩餘的整個計費週期。"
+}

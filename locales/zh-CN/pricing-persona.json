@@ -1,6 +1,7 @@
 {
+  "page_title": "定价",
   "compare_all_features": "比较所有功能",
-  "tier_current": "当前",
+  "tier_current": "当前套餐",
   "capability_value_free": "免费",
   "capability_value_usage_based": "按用量计费",
   "step_copy_command": "复制命令",
@@ -8,5 +9,238 @@
   "step_copied": "已复制",
   "load_error_title": "无法加载此页面",
   "load_error_description": "请检查网络连接后重试。",
-  "load_error_retry": "重新加载"
+  "load_error_retry": "重新加载",
+  "tabs": {
+    "human_label": "套餐",
+    "human_description": "适用于个人和团队",
+    "agent_label": "智能体用量",
+    "agent_description": "面向智能体的按用量计费"
+  },
+  "agent": {
+    "summary_body": "云端用量会先从套餐包含的额度中扣除（如适用），然后使用 Postman 积分单位（PCU）。PCU 与 Postman AI 积分相互独立。",
+    "summary_note": "1 PCU = $1 · 本地工作免费",
+    "tier": {
+      "free_title": "免费套餐",
+      "paid_title": "付费套餐",
+      "free_allowance": "一次性额度",
+      "paid_allowance": "Solo、Team 或 Enterprise 套餐的一次性团队额度",
+      "setup_cta": "查看设置说明",
+      "free_allowance_order_feature": "先使用免费套餐包含的额度（如适用）。",
+      "free_usage_feature": "使用 PCU 支付计量的上下文、模拟和验证功能。",
+      "free_topup_feature": "添加支付卡即可按每 PCU $1 的价格购买更多。",
+      "paid_allowance_order_feature": "先使用套餐包含的额度（如适用）。",
+      "paid_balance_feature": "团队及其智能体共享同一 PCU 余额。",
+      "paid_context_feature": "使用来自您的仓库和工作区（包括团队的）的上下文。",
+      "paid_topup_feature": "按每 PCU $1 的价格购买更多。"
+    },
+    "capabilities": {
+      "intro": "计量功能的费率在扣除套餐包含的额度后适用。",
+      "footnote": "人员和智能体的 PCU 费率相同。1 PCU = $1。",
+      "context_subtitle": "了解您的 API 及其依赖。",
+      "simulation_subtitle": "使用模拟服务和仿真进行测试。",
+      "verification_subtitle": "在发布前后检查变更。",
+      "security_subtitle": "管理凭据并检测泄露的密钥。",
+      "context_graph": {
+        "title": "Context Graph",
+        "caption": "查看一项变更可能如何影响其他仓库。"
+      },
+      "workspace_context": {
+        "title": "工作区上下文与历史记录",
+        "caption": "无需消耗模型 token 查询，即可了解变更内容及原因。"
+      },
+      "orbit": {
+        "title": "Orbit",
+        "caption": "查找公共 API 并了解如何调用。"
+      },
+      "local_mocks": {
+        "title": "本地模拟",
+        "caption": "在 API 尚未实现前就基于其进行开发。"
+      },
+      "mock_scenarios": {
+        "title": "本地模拟场景和仿真",
+        "caption": "测试响应缓慢、失败或受速率限制的依赖。"
+      },
+      "hosted_mock_servers": {
+        "title": "托管模拟服务器",
+        "caption": "通过固定 URL 与团队、CI 和其他智能体共享模拟服务。"
+      },
+      "deployed_simulations": {
+        "title": "已部署的仿真",
+        "caption": "在 CI 中或为团队运行模拟服务与真实服务的组合。"
+      },
+      "test_runs": {
+        "title": "测试运行与规范检查",
+        "caption": "在提交 PR 前，使用团队的测试和 API 契约检查变更。"
+      },
+      "playwright": {
+        "title": "Playwright",
+        "caption": "在浏览器中测试用户流程。"
+      },
+      "cloud_performance_tests": {
+        "title": "云端性能测试",
+        "caption": "测试 API 在负载下的性能表现。"
+      },
+      "monitoring": {
+        "title": "监控",
+        "caption": "在发布后检测故障。"
+      },
+      "automation_flows": {
+        "title": "自动化流程",
+        "caption": "运行定时的多步骤检查。"
+      },
+      "run_history": {
+        "title": "运行历史记录",
+        "caption": "查看运行了什么、针对哪个版本以及在哪个环境中运行。"
+      },
+      "local_vault": {
+        "title": "本地保险库",
+        "caption": "调用 API 时不向智能体暴露密钥。"
+      },
+      "shared_vault": {
+        "title": "共享保险库",
+        "caption": "让团队的智能体使用共享凭据，而不暴露密钥。"
+      },
+      "secret_scanner": {
+        "title": "密钥扫描器",
+        "caption": "检测代码或聊天中的密钥。"
+      }
+    },
+    "buy_pcu": {
+      "description": "按需购买 PCU，每个 $1，无需订阅。团队成员和智能体共享余额。"
+    },
+    "setup": {
+      "title": "设置您的智能体",
+      "subtitle": "您的智能体可以运行以下三条命令。",
+      "install": {
+        "title": "安装 Postman 工具",
+        "description": "安装 Postman CLI，或将 Postman 插件添加到您的编程智能体中。"
+      },
+      "init": {
+        "title": "设置您的仓库",
+        "description": "在仓库中运行 Postman 设置，无需账户。"
+      },
+      "signup": {
+        "title": "注册免费账户",
+        "description": "在浏览器中完成注册，以保留您的工作并一次性获得 50 PCU。"
+      }
+    },
+    "stack": {
+      "description": "控制智能体可以访问哪些 API、花费多少以及如何运行。",
+      "footer": "探索完整的智能体技术栈：",
+      "cards": {
+        "passport": {
+          "question": "谁可以访问您的 API？",
+          "description": "为人员和智能体管理 API 访问权限，无需在开发者机器上存储 API 密钥。"
+        },
+        "fabric": {
+          "question": "智能体可以调用什么，又花费多少？",
+          "description": "对 AI、MCP 和 API 流量应用身份和访问策略。为 AI 用量设置预算和支出控制。"
+        },
+        "astropods": {
+          "question": "如何大规模运行智能体？",
+          "description": "借助运行时控制、可观测性和防护机制运行生产环境智能体。"
+        },
+        "fern": {
+          "question": "智能体如何使用您的 API？",
+          "description": "为开发者和智能体提供易于发现的 API 文档、类型化 SDK 和 CLI。"
+        }
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "items": {
+        "what_are_pcu": {
+          "question": "什么是 Postman 积分单位（PCU）？",
+          "answer": "PCU 用于支付人员和智能体的 Postman 计量用量。您的团队共享同一余额，并先使用套餐包含的额度（如适用）。1 PCU = $1。可将其用于计量的上下文、模拟和验证功能的任意组合。"
+        },
+        "what_costs_pcu": {
+          "question": "哪些操作免费，哪些需要计量？",
+          "answer": "本地工作免费。计量功能包括 Context Graph 查询、托管模拟服务器、已部署的仿真、监控、云端性能测试和自动化流程。功能表列出了费率、包含的额度（如适用）以及付费套餐要求。"
+        },
+        "agents_need_seat": {
+          "question": "智能体需要席位吗？",
+          "answer": "不需要。人员在 Postman 应用中使用席位。智能体先使用套餐包含的额度（如适用），计量用量再使用 PCU。"
+        },
+        "pay_for_ai_model": {
+          "question": "我需要为智能体的 AI 模型向 Postman 付费吗？",
+          "answer": "不需要。您的智能体自带模型，例如 Claude 或 OpenAI 的模型。PCU 用于支付 Postman 计量用量，与 Postman AI 积分相互独立。"
+        },
+        "pcu_refresh": {
+          "question": "包含的 PCU 会续期吗？",
+          "answer": "不会。免费账户一次性获得 50 PCU。Solo、Team 和 Enterprise 套餐每个团队一次性获得 200 PCU。套餐包含的每月额度仍会每月续期。"
+        },
+        "team_share_pcu": {
+          "question": "我的团队可以共享 PCU 吗？",
+          "answer": "可以。PCU 归属于您的团队。人员和智能体从同一余额中扣除。"
+        },
+        "pcu_run_out": {
+          "question": "团队的 PCU 用完后会怎样？",
+          "answer": "本地工作可继续进行。Postman 会告知您的智能体该调用的费用以及可用的下一步操作，例如添加支付卡或升级到付费套餐。"
+        },
+        "agents_use_allowances": {
+          "question": "智能体会共享我团队的套餐额度吗？",
+          "answer": "会。人员和智能体共享套餐包含的额度。在额度适用的情况下，用量会先从额度中扣除，然后再使用 PCU。"
+        },
+        "api_mcp_cost": {
+          "question": "使用 Postman API 或 MCP 服务器会消耗 PCU 吗？",
+          "answer": "通过 Postman API 或 MCP 服务器管理工作区、集合和环境不消耗 PCU，但有速率限制。计量功能按功能表中的费率计费。"
+        },
+        "stop_overspending": {
+          "question": "如何控制智能体的支出？",
+          "answer": "每个智能体都有预算。免费账户默认设有支出上限。"
+        }
+      }
+    }
+  },
+  "plan_cards": {
+    "solo": "独立构建和测试 API。",
+    "team": "在共享工作区中协作构建 API。",
+    "enterprise": "在整个组织内管理 API、访问权限和治理。"
+  },
+  "add_ons": {
+    "simple_security_nav": "为团队启用单点登录（SSO）",
+    "advanced_security_nav": "管理安全、访问权限与合规",
+    "premium_support_nav": "获取 24/7 优先支持",
+    "buy_button": "购买附加组件",
+    "buy_monitoring_button": "购买监控请求"
+  },
+  "resources": {
+    "pay_as_you_go_note": "您的账单管理员可以启用按用量付费。如需 Enterprise 批量定价，请联系销售团队。",
+    "ai": {
+      "nav": "使用 AI 构建、测试和调试 API",
+      "description": "付费套餐每月包含 AI 积分。",
+      "feature_tests": "使用 AI 生成 API 测试和文档",
+      "feature_debug": "调试请求并了解 API 行为",
+      "feature_workflows": "使用自然语言构建 API 工作流"
+    },
+    "monitoring": {
+      "nav": "定时运行 API 测试并接收失败告警",
+      "description": "定时运行 API 测试，并在失败时接收告警。",
+      "feature_endpoints": "监控 API 端点",
+      "feature_api": "监控整个 API",
+      "feature_codes": "监控 HTTP 响应码",
+      "feature_latency": "监控延迟",
+      "billing_note": "未使用的请求不会结转到下期。仅付费套餐可用。"
+    },
+    "insights": {
+      "nav": "分析 API 流量、用量和性能",
+      "description": "跟踪 API 流量，发现缓慢或失败的端点。",
+      "feature_volume": "分析请求量和 API 流量",
+      "feature_failures": "识别缓慢或失败的端点",
+      "feature_consumers": "了解使用方如何使用您的 API",
+      "helper": "仅 Enterprise 套餐可用"
+    },
+    "performance": {
+      "name": "性能测试",
+      "nav": "测试 API 在负载下的性能",
+      "description": "模拟流量以查看 API 在负载下的性能表现。付费套餐每月包含虚拟用户时数（VUH）。1 VUH 表示 1 个虚拟用户运行 1 小时。"
+    },
+    "flows": {
+      "nav": "构建并运行自动化 API 工作流",
+      "description": "在 Postman 流程中运行 API 工作流和集成。每月包含的积分：Free：25，Solo：50，Team：100，Enterprise：500。",
+      "feature_builder": "使用可视化构建器跨系统构建 API 工作流",
+      "feature_metered": "流程运行计量操作时消耗积分",
+      "helper": "额外积分每 1,000 个 $1。Solo、Team 和 Enterprise 套餐可使用按用量付费，默认关闭。可通过销售团队获取 Enterprise 批量定价。"
+    }
+  }
 }

@@ -3,7 +3,8 @@
     "header": {
       "text": "模拟服务器",
       "new_button": "新的",
-      "tooltip": "创建模拟服务器"
+      "tooltip": "创建模拟服务器",
+      "unsupported_type_tooltip": "此类型的集合不支持模拟服务器。"
     },
     "list": {
       "connection_error_state": {

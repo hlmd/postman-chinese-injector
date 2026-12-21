@@ -1,4 +1,8 @@
 {
+  "editor": {
+    "aria_label": "訊息",
+    "placeholder": "描述你的需求。按 @ 新增上下文，按 / 使用技能。"
+  },
   "send_button": {
     "aria_label": "傳送訊息"
   },

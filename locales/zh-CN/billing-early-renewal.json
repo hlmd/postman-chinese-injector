@@ -1,0 +1,8 @@
+{
+  "load_error": {
+    "toast_title": "无法加载续订详情。",
+    "toast_description": "请重试或联系 support@postman.com",
+    "banner_text": "无法加载你的续订详情，请重试。",
+    "retry_button_label": "重试"
+  }
+}
